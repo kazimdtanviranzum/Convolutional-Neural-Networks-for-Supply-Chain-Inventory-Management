@@ -1,0 +1,7 @@
+setting,solver,scenarios,time_limit_s,gap_rel,integer_vars_per_solve,mean_build_ms,mean_solve_ms,p95_solve_ms,mean_ppo_ms,pct_optimal
+small_bernoulli,CBC (PuLP 3.3.2),10,2.0,0.0001,4,1.627,10.573,13.549,0.5135,100.0
+small_custom,CBC (PuLP 3.3.2),10,2.0,0.0001,4,1.529,9.327,11.9,0.4418,100.0
+large_5w,CBC (PuLP 3.3.2),10,2.0,0.0001,10,2.968,31.307,86.252,0.5147,100.0
+large_10w,CBC (PuLP 3.3.2),10,2.0,0.0001,20,5.156,554.909,2011.396,0.4685,100.0
+long_horizon_24,CBC (PuLP 3.3.2),10,2.0,0.0001,6,1.81,11.8,14.697,0.4933,100.0
+high_backorder,CBC (PuLP 3.3.2),10,2.0,0.0001,6,1.837,11.481,14.694,0.4879,100.0

@@ -1,0 +1,3001 @@
+setting,variant,N,episode,seed,cost
+large_5w,single (baseline),200,0,900000,2906.6400000000003
+large_5w,single (baseline),200,1,900001,3191.3399999999997
+large_5w,single (baseline),200,2,900002,3262.6400000000003
+large_5w,single (baseline),200,3,900003,1351.9899999999998
+large_5w,single (baseline),200,4,900004,2782.7400000000002
+large_5w,single (baseline),200,5,900005,1928.8899999999999
+large_5w,single (baseline),200,6,900006,1956.74
+large_5w,single (baseline),200,7,900007,3434.2900000000004
+large_5w,single (baseline),200,8,900008,2421.09
+large_5w,single (baseline),200,9,900009,2740.49
+large_5w,single (baseline),200,10,900010,2625.29
+large_5w,single (baseline),200,11,900011,1702.44
+large_5w,single (baseline),200,12,900012,1729.59
+large_5w,single (baseline),200,13,900013,3322.7900000000004
+large_5w,single (baseline),200,14,900014,2386.94
+large_5w,single (baseline),200,15,900015,2203.99
+large_5w,single (baseline),200,16,900016,2898.84
+large_5w,single (baseline),200,17,900017,2196.14
+large_5w,single (baseline),200,18,900018,2955.4400000000005
+large_5w,single (baseline),200,19,900019,1336.0899999999997
+large_5w,single (baseline),200,20,900020,2788.79
+large_5w,single (baseline),200,21,900021,3487.7400000000002
+large_5w,single (baseline),200,22,900022,3475.7
+large_5w,single (baseline),200,23,900023,2766.99
+large_5w,single (baseline),200,24,900024,2784.0899999999997
+large_5w,single (baseline),200,25,900025,1884.3399999999997
+large_5w,single (baseline),200,26,900026,1845.59
+large_5w,single (baseline),200,27,900027,2562.74
+large_5w,single (baseline),200,28,900028,2380.59
+large_5w,single (baseline),200,29,900029,1668.59
+large_5w,single (baseline),200,30,900030,3821.4000000000005
+large_5w,single (baseline),200,31,900031,3093.2400000000002
+large_5w,single (baseline),200,32,900032,3892.05
+large_5w,single (baseline),200,33,900033,3234.0999999999995
+large_5w,single (baseline),200,34,900034,2300.84
+large_5w,single (baseline),200,35,900035,1445.09
+large_5w,single (baseline),200,36,900036,1699.74
+large_5w,single (baseline),200,37,900037,3498.3400000000006
+large_5w,single (baseline),200,38,900038,2680.5899999999992
+large_5w,single (baseline),200,39,900039,2754.5400000000004
+large_5w,single (baseline),200,40,900040,2190.9399999999996
+large_5w,single (baseline),200,41,900041,2842.8
+large_5w,single (baseline),200,42,900042,2488.9900000000002
+large_5w,single (baseline),200,43,900043,3298.7900000000004
+large_5w,single (baseline),200,44,900044,1672.24
+large_5w,single (baseline),200,45,900045,1563.5
+large_5w,single (baseline),200,46,900046,3480.0900000000006
+large_5w,single (baseline),200,47,900047,2006.9399999999996
+large_5w,single (baseline),200,48,900048,1822.9399999999998
+large_5w,single (baseline),200,49,900049,2054.0899999999997
+large_5w,single (baseline),200,50,900050,3179.8399999999997
+large_5w,single (baseline),200,51,900051,1376.4899999999998
+large_5w,single (baseline),200,52,900052,1839.0899999999997
+large_5w,single (baseline),200,53,900053,1942.6399999999996
+large_5w,single (baseline),200,54,900054,2470.1400000000003
+large_5w,single (baseline),200,55,900055,1836.59
+large_5w,single (baseline),200,56,900056,3061.2400000000007
+large_5w,single (baseline),200,57,900057,2644.9900000000002
+large_5w,single (baseline),200,58,900058,2228.7499999999995
+large_5w,single (baseline),200,59,900059,2604.5900000000006
+large_5w,single (baseline),200,60,900060,3415.3
+large_5w,single (baseline),200,61,900061,1545.8899999999999
+large_5w,single (baseline),200,62,900062,1943.1399999999996
+large_5w,single (baseline),200,63,900063,3751.79
+large_5w,single (baseline),200,64,900064,1825.7899999999997
+large_5w,single (baseline),200,65,900065,1904.3999999999999
+large_5w,single (baseline),200,66,900066,2570.94
+large_5w,single (baseline),200,67,900067,2514.8399999999997
+large_5w,single (baseline),200,68,900068,3092.94
+large_5w,single (baseline),200,69,900069,1893.6399999999999
+large_5w,single (baseline),200,70,900070,2320.89
+large_5w,single (baseline),200,71,900071,2602.2400000000002
+large_5w,single (baseline),200,72,900072,3171.34
+large_5w,single (baseline),200,73,900073,2338.29
+large_5w,single (baseline),200,74,900074,2356.0899999999997
+large_5w,single (baseline),200,75,900075,4342.64
+large_5w,single (baseline),200,76,900076,1867.4399999999998
+large_5w,single (baseline),200,77,900077,2041.4399999999998
+large_5w,single (baseline),200,78,900078,2174.0899999999997
+large_5w,single (baseline),200,79,900079,3797.9400000000005
+large_5w,single (baseline),200,80,900080,2797.09
+large_5w,single (baseline),200,81,900081,2057.44
+large_5w,single (baseline),200,82,900082,1990.2899999999997
+large_5w,single (baseline),200,83,900083,2505.2400000000002
+large_5w,single (baseline),200,84,900084,1778.2899999999997
+large_5w,single (baseline),200,85,900085,2910.79
+large_5w,single (baseline),200,86,900086,3571.740000000001
+large_5w,single (baseline),200,87,900087,2586.74
+large_5w,single (baseline),200,88,900088,3255.790000000001
+large_5w,single (baseline),200,89,900089,2470.29
+large_5w,single (baseline),200,90,900090,1807.29
+large_5w,single (baseline),200,91,900091,2666.29
+large_5w,single (baseline),200,92,900092,3325.79
+large_5w,single (baseline),200,93,900093,1309.29
+large_5w,single (baseline),200,94,900094,2507.3899999999994
+large_5w,single (baseline),200,95,900095,2161.7999999999997
+large_5w,single (baseline),200,96,900096,3176.4400000000005
+large_5w,single (baseline),200,97,900097,2690.2900000000004
+large_5w,single (baseline),200,98,900098,3010.14
+large_5w,single (baseline),200,99,900099,2875.14
+large_5w,single (baseline),200,100,900100,2971.79
+large_5w,single (baseline),200,101,900101,2165.44
+large_5w,single (baseline),200,102,900102,2951.7900000000004
+large_5w,single (baseline),200,103,900103,2603.59
+large_5w,single (baseline),200,104,900104,3685.9400000000005
+large_5w,single (baseline),200,105,900105,1964.49
+large_5w,single (baseline),200,106,900106,2277.5899999999997
+large_5w,single (baseline),200,107,900107,2623.1400000000003
+large_5w,single (baseline),200,108,900108,3041.140000000001
+large_5w,single (baseline),200,109,900109,2444.7899999999995
+large_5w,single (baseline),200,110,900110,2718.39
+large_5w,single (baseline),200,111,900111,1582.0
+large_5w,single (baseline),200,112,900112,2694.1400000000003
+large_5w,single (baseline),200,113,900113,2715.7900000000004
+large_5w,single (baseline),200,114,900114,1064.14
+large_5w,single (baseline),200,115,900115,2781.9900000000002
+large_5w,single (baseline),200,116,900116,2094.2899999999995
+large_5w,single (baseline),200,117,900117,2016.7399999999998
+large_5w,single (baseline),200,118,900118,2564.4399999999996
+large_5w,single (baseline),200,119,900119,2611.84
+large_5w,single (baseline),200,120,900120,3821.59
+large_5w,single (baseline),200,121,900121,3121.9900000000002
+large_5w,single (baseline),200,122,900122,1654.09
+large_5w,single (baseline),200,123,900123,2645.79
+large_5w,single (baseline),200,124,900124,2165.99
+large_5w,single (baseline),200,125,900125,2443.9399999999996
+large_5w,single (baseline),200,126,900126,2113.24
+large_5w,single (baseline),200,127,900127,2009.6399999999994
+large_5w,single (baseline),200,128,900128,1439.84
+large_5w,single (baseline),200,129,900129,2965.9000000000005
+large_5w,single (baseline),200,130,900130,3322.5900000000006
+large_5w,single (baseline),200,131,900131,2405.9399999999996
+large_5w,single (baseline),200,132,900132,3129.05
+large_5w,single (baseline),200,133,900133,2741.4900000000002
+large_5w,single (baseline),200,134,900134,2380.4900000000002
+large_5w,single (baseline),200,135,900135,1576.0899999999997
+large_5w,single (baseline),200,136,900136,2535.64
+large_5w,single (baseline),200,137,900137,2219.4399999999996
+large_5w,single (baseline),200,138,900138,1334.2899999999997
+large_5w,single (baseline),200,139,900139,1444.4399999999998
+large_5w,single (baseline),200,140,900140,2185.64
+large_5w,single (baseline),200,141,900141,1794.4399999999998
+large_5w,single (baseline),200,142,900142,2818.59
+large_5w,single (baseline),200,143,900143,2736.29
+large_5w,single (baseline),200,144,900144,1680.1399999999996
+large_5w,single (baseline),200,145,900145,2573.9900000000002
+large_5w,single (baseline),200,146,900146,2630.9399999999996
+large_5w,single (baseline),200,147,900147,3574.9400000000005
+large_5w,single (baseline),200,148,900148,1559.9399999999996
+large_5w,single (baseline),200,149,900149,1925.6399999999996
+large_5w,single (baseline),200,150,900150,2179.74
+large_5w,single (baseline),200,151,900151,2181.94
+large_5w,single (baseline),200,152,900152,2759.94
+large_5w,single (baseline),200,153,900153,2248.94
+large_5w,single (baseline),200,154,900154,1719.7899999999995
+large_5w,single (baseline),200,155,900155,2920.94
+large_5w,single (baseline),200,156,900156,2176.1399999999994
+large_5w,single (baseline),200,157,900157,3713.4400000000005
+large_5w,single (baseline),200,158,900158,2566.7899999999995
+large_5w,single (baseline),200,159,900159,2048.09
+large_5w,single (baseline),200,160,900160,1922.6399999999999
+large_5w,single (baseline),200,161,900161,1846.4399999999996
+large_5w,single (baseline),200,162,900162,2001.9399999999998
+large_5w,single (baseline),200,163,900163,1691.6399999999996
+large_5w,single (baseline),200,164,900164,1368.59
+large_5w,single (baseline),200,165,900165,2610.7900000000004
+large_5w,single (baseline),200,166,900166,3022.4400000000005
+large_5w,single (baseline),200,167,900167,1330.84
+large_5w,single (baseline),200,168,900168,3132.6400000000003
+large_5w,single (baseline),200,169,900169,1948.0899999999997
+large_5w,single (baseline),200,170,900170,3256.4900000000002
+large_5w,single (baseline),200,171,900171,2353.44
+large_5w,single (baseline),200,172,900172,3855.5900000000006
+large_5w,single (baseline),200,173,900173,1978.4399999999996
+large_5w,single (baseline),200,174,900174,2842.4400000000005
+large_5w,single (baseline),200,175,900175,1673.29
+large_5w,single (baseline),200,176,900176,1805.6399999999999
+large_5w,single (baseline),200,177,900177,2859.79
+large_5w,single (baseline),200,178,900178,3980.09
+large_5w,single (baseline),200,179,900179,3682.0499999999993
+large_5w,single (baseline),200,180,900180,2262.7899999999995
+large_5w,single (baseline),200,181,900181,2569.7899999999995
+large_5w,single (baseline),200,182,900182,2251.94
+large_5w,single (baseline),200,183,900183,3121.7900000000004
+large_5w,single (baseline),200,184,900184,2440.9399999999996
+large_5w,single (baseline),200,185,900185,1942.4399999999996
+large_5w,single (baseline),200,186,900186,1544.5899999999997
+large_5w,single (baseline),200,187,900187,2670.4399999999996
+large_5w,single (baseline),200,188,900188,3287.6900000000005
+large_5w,single (baseline),200,189,900189,2672.1900000000005
+large_5w,single (baseline),200,190,900190,2336.44
+large_5w,single (baseline),200,191,900191,2524.94
+large_5w,single (baseline),200,192,900192,2803.9900000000002
+large_5w,single (baseline),200,193,900193,2460.7899999999995
+large_5w,single (baseline),200,194,900194,3626.8999999999996
+large_5w,single (baseline),200,195,900195,2972.94
+large_5w,single (baseline),200,196,900196,2190.99
+large_5w,single (baseline),200,197,900197,2575.4399999999996
+large_5w,single (baseline),200,198,900198,3017.2900000000004
+large_5w,single (baseline),200,199,900199,2372.9399999999996
+large_5w,single (baseline),200,200,900200,3582.4
+large_5w,single (baseline),200,201,900201,2554.9900000000002
+large_5w,single (baseline),200,202,900202,2084.54
+large_5w,single (baseline),200,203,900203,1953.8899999999999
+large_5w,single (baseline),200,204,900204,2191.79
+large_5w,single (baseline),200,205,900205,2277.7899999999995
+large_5w,single (baseline),200,206,900206,3694.79
+large_5w,single (baseline),200,207,900207,2948.2900000000004
+large_5w,single (baseline),200,208,900208,2146.94
+large_5w,single (baseline),200,209,900209,2769.7900000000004
+large_5w,single (baseline),200,210,900210,4206.89
+large_5w,single (baseline),200,211,900211,3080.49
+large_5w,single (baseline),200,212,900212,2372.24
+large_5w,single (baseline),200,213,900213,1601.6399999999996
+large_5w,single (baseline),200,214,900214,2130.0899999999997
+large_5w,single (baseline),200,215,900215,2321.94
+large_5w,single (baseline),200,216,900216,2143.7899999999995
+large_5w,single (baseline),200,217,900217,2616.64
+large_5w,single (baseline),200,218,900218,3026.2400000000002
+large_5w,single (baseline),200,219,900219,4520.9400000000005
+large_5w,single (baseline),200,220,900220,2689.69
+large_5w,single (baseline),200,221,900221,2268.9399999999996
+large_5w,single (baseline),200,222,900222,1353.2399999999998
+large_5w,single (baseline),200,223,900223,2381.95
+large_5w,single (baseline),200,224,900224,1804.2899999999997
+large_5w,single (baseline),200,225,900225,1754.4399999999998
+large_5w,single (baseline),200,226,900226,1401.29
+large_5w,single (baseline),200,227,900227,2091.79
+large_5w,single (baseline),200,228,900228,2267.24
+large_5w,single (baseline),200,229,900229,3177.2900000000004
+large_5w,single (baseline),200,230,900230,1951.79
+large_5w,single (baseline),200,231,900231,3127.2900000000004
+large_5w,single (baseline),200,232,900232,1599.4399999999998
+large_5w,single (baseline),200,233,900233,2012.2899999999997
+large_5w,single (baseline),200,234,900234,2767.44
+large_5w,single (baseline),200,235,900235,1919.2999999999997
+large_5w,single (baseline),200,236,900236,1231.09
+large_5w,single (baseline),200,237,900237,3941.59
+large_5w,single (baseline),200,238,900238,2629.1400000000003
+large_5w,single (baseline),200,239,900239,1586.89
+large_5w,single (baseline),200,240,900240,2383.44
+large_5w,single (baseline),200,241,900241,2070.74
+large_5w,single (baseline),200,242,900242,3103.2400000000007
+large_5w,single (baseline),200,243,900243,1930.7399999999998
+large_5w,single (baseline),200,244,900244,2434.24
+large_5w,single (baseline),200,245,900245,3355.64
+large_5w,single (baseline),200,246,900246,3031.79
+large_5w,single (baseline),200,247,900247,2838.5899999999992
+large_5w,single (baseline),200,248,900248,2299.59
+large_5w,single (baseline),200,249,900249,1673.1399999999996
+large_5w,ensemble mean (K=3),200,0,900000,3010.14
+large_5w,ensemble mean (K=3),200,1,900001,3305.4900000000002
+large_5w,ensemble mean (K=3),200,2,900002,3317.5900000000006
+large_5w,ensemble mean (K=3),200,3,900003,1209.74
+large_5w,ensemble mean (K=3),200,4,900004,2817.2400000000007
+large_5w,ensemble mean (K=3),200,5,900005,1862.4399999999996
+large_5w,ensemble mean (K=3),200,6,900006,1910.7399999999998
+large_5w,ensemble mean (K=3),200,7,900007,3457.2900000000004
+large_5w,ensemble mean (K=3),200,8,900008,2376.79
+large_5w,ensemble mean (K=3),200,9,900009,2893.1400000000003
+large_5w,ensemble mean (K=3),200,10,900010,2774.7900000000004
+large_5w,ensemble mean (K=3),200,11,900011,1700.74
+large_5w,ensemble mean (K=3),200,12,900012,1628.6399999999999
+large_5w,ensemble mean (K=3),200,13,900013,3324.4900000000002
+large_5w,ensemble mean (K=3),200,14,900014,2457.64
+large_5w,ensemble mean (K=3),200,15,900015,2225.29
+large_5w,ensemble mean (K=3),200,16,900016,2967.84
+large_5w,ensemble mean (K=3),200,17,900017,2253.64
+large_5w,ensemble mean (K=3),200,18,900018,2998.8900000000003
+large_5w,ensemble mean (K=3),200,19,900019,1303.2899999999997
+large_5w,ensemble mean (K=3),200,20,900020,2925.0900000000006
+large_5w,ensemble mean (K=3),200,21,900021,3560.140000000001
+large_5w,ensemble mean (K=3),200,22,900022,3639.2499999999995
+large_5w,ensemble mean (K=3),200,23,900023,2807.89
+large_5w,ensemble mean (K=3),200,24,900024,2844.14
+large_5w,ensemble mean (K=3),200,25,900025,1773.34
+large_5w,ensemble mean (K=3),200,26,900026,1871.1399999999996
+large_5w,ensemble mean (K=3),200,27,900027,2739.49
+large_5w,ensemble mean (K=3),200,28,900028,2417.64
+large_5w,ensemble mean (K=3),200,29,900029,1658.7899999999997
+large_5w,ensemble mean (K=3),200,30,900030,3961.9500000000003
+large_5w,ensemble mean (K=3),200,31,900031,3176.29
+large_5w,ensemble mean (K=3),200,32,900032,3938.9000000000005
+large_5w,ensemble mean (K=3),200,33,900033,3359.75
+large_5w,ensemble mean (K=3),200,34,900034,2370.69
+large_5w,ensemble mean (K=3),200,35,900035,1564.3399999999997
+large_5w,ensemble mean (K=3),200,36,900036,1632.44
+large_5w,ensemble mean (K=3),200,37,900037,3508.9900000000002
+large_5w,ensemble mean (K=3),200,38,900038,2683.9900000000002
+large_5w,ensemble mean (K=3),200,39,900039,2689.79
+large_5w,ensemble mean (K=3),200,40,900040,2329.79
+large_5w,ensemble mean (K=3),200,41,900041,2989.75
+large_5w,ensemble mean (K=3),200,42,900042,2497.94
+large_5w,ensemble mean (K=3),200,43,900043,3367.79
+large_5w,ensemble mean (K=3),200,44,900044,1753.59
+large_5w,ensemble mean (K=3),200,45,900045,1609.2899999999997
+large_5w,ensemble mean (K=3),200,46,900046,3459.6400000000003
+large_5w,ensemble mean (K=3),200,47,900047,1938.7899999999997
+large_5w,ensemble mean (K=3),200,48,900048,1799.09
+large_5w,ensemble mean (K=3),200,49,900049,2022.1399999999996
+large_5w,ensemble mean (K=3),200,50,900050,3292.2900000000004
+large_5w,ensemble mean (K=3),200,51,900051,1152.89
+large_5w,ensemble mean (K=3),200,52,900052,1481.74
+large_5w,ensemble mean (K=3),200,53,900053,2112.59
+large_5w,ensemble mean (K=3),200,54,900054,2514.44
+large_5w,ensemble mean (K=3),200,55,900055,1678.1399999999999
+large_5w,ensemble mean (K=3),200,56,900056,3088.4900000000002
+large_5w,ensemble mean (K=3),200,57,900057,2676.94
+large_5w,ensemble mean (K=3),200,58,900058,2382.29
+large_5w,ensemble mean (K=3),200,59,900059,2616.9400000000005
+large_5w,ensemble mean (K=3),200,60,900060,3528.4700000000003
+large_5w,ensemble mean (K=3),200,61,900061,1444.9399999999998
+large_5w,ensemble mean (K=3),200,62,900062,1906.9399999999996
+large_5w,ensemble mean (K=3),200,63,900063,3749.2400000000002
+large_5w,ensemble mean (K=3),200,64,900064,1838.1399999999999
+large_5w,ensemble mean (K=3),200,65,900065,1781.9399999999998
+large_5w,ensemble mean (K=3),200,66,900066,2606.29
+large_5w,ensemble mean (K=3),200,67,900067,2638.79
+large_5w,ensemble mean (K=3),200,68,900068,3033.7400000000002
+large_5w,ensemble mean (K=3),200,69,900069,1824.6399999999996
+large_5w,ensemble mean (K=3),200,70,900070,2494.24
+large_5w,ensemble mean (K=3),200,71,900071,2697.6400000000003
+large_5w,ensemble mean (K=3),200,72,900072,3191.79
+large_5w,ensemble mean (K=3),200,73,900073,2325.09
+large_5w,ensemble mean (K=3),200,74,900074,2517.09
+large_5w,ensemble mean (K=3),200,75,900075,4339.45
+large_5w,ensemble mean (K=3),200,76,900076,1855.09
+large_5w,ensemble mean (K=3),200,77,900077,1960.94
+large_5w,ensemble mean (K=3),200,78,900078,2257.14
+large_5w,ensemble mean (K=3),200,79,900079,3878.4400000000005
+large_5w,ensemble mean (K=3),200,80,900080,2902.29
+large_5w,ensemble mean (K=3),200,81,900081,2048.49
+large_5w,ensemble mean (K=3),200,82,900082,1954.0899999999997
+large_5w,ensemble mean (K=3),200,83,900083,2555.4900000000002
+large_5w,ensemble mean (K=3),200,84,900084,1590.8899999999999
+large_5w,ensemble mean (K=3),200,85,900085,2992.9900000000002
+large_5w,ensemble mean (K=3),200,86,900086,3656.4900000000007
+large_5w,ensemble mean (K=3),200,87,900087,2703.4400000000005
+large_5w,ensemble mean (K=3),200,88,900088,3381.4400000000005
+large_5w,ensemble mean (K=3),200,89,900089,2411.94
+large_5w,ensemble mean (K=3),200,90,900090,1703.7899999999997
+large_5w,ensemble mean (K=3),200,91,900091,2597.29
+large_5w,ensemble mean (K=3),200,92,900092,3337.29
+large_5w,ensemble mean (K=3),200,93,900093,1379.9899999999998
+large_5w,ensemble mean (K=3),200,94,900094,2420.49
+large_5w,ensemble mean (K=3),200,95,900095,2126.24
+large_5w,ensemble mean (K=3),200,96,900096,3407.29
+large_5w,ensemble mean (K=3),200,97,900097,2689.44
+large_5w,ensemble mean (K=3),200,98,900098,2918.9900000000002
+large_5w,ensemble mean (K=3),200,99,900099,2782.2900000000004
+large_5w,ensemble mean (K=3),200,100,900100,2974.34
+large_5w,ensemble mean (K=3),200,101,900101,2165.44
+large_5w,ensemble mean (K=3),200,102,900102,2987.9900000000002
+large_5w,ensemble mean (K=3),200,103,900103,2685.79
+large_5w,ensemble mean (K=3),200,104,900104,3524.09
+large_5w,ensemble mean (K=3),200,105,900105,1755.7899999999997
+large_5w,ensemble mean (K=3),200,106,900106,2220.0899999999997
+large_5w,ensemble mean (K=3),200,107,900107,2601.8399999999997
+large_5w,ensemble mean (K=3),200,108,900108,3020.4400000000005
+large_5w,ensemble mean (K=3),200,109,900109,2535.0899999999997
+large_5w,ensemble mean (K=3),200,110,900110,2754.59
+large_5w,ensemble mean (K=3),200,111,900111,1455.2899999999997
+large_5w,ensemble mean (K=3),200,112,900112,2554.44
+large_5w,ensemble mean (K=3),200,113,900113,2900.6400000000003
+large_5w,ensemble mean (K=3),200,114,900114,1085.4399999999998
+large_5w,ensemble mean (K=3),200,115,900115,2824.5899999999997
+large_5w,ensemble mean (K=3),200,116,900116,2105.7899999999995
+large_5w,ensemble mean (K=3),200,117,900117,2066.14
+large_5w,ensemble mean (K=3),200,118,900118,2563.59
+large_5w,ensemble mean (K=3),200,119,900119,2703.84
+large_5w,ensemble mean (K=3),200,120,900120,3821.59
+large_5w,ensemble mean (K=3),200,121,900121,3180.34
+large_5w,ensemble mean (K=3),200,122,900122,1703.4899999999998
+large_5w,ensemble mean (K=3),200,123,900123,2647.4900000000002
+large_5w,ensemble mean (K=3),200,124,900124,2129.79
+large_5w,ensemble mean (K=3),200,125,900125,2457.14
+large_5w,ensemble mean (K=3),200,126,900126,2196.2899999999995
+large_5w,ensemble mean (K=3),200,127,900127,2066.2899999999995
+large_5w,ensemble mean (K=3),200,128,900128,1254.9899999999998
+large_5w,ensemble mean (K=3),200,129,900129,3186.95
+large_5w,ensemble mean (K=3),200,130,900130,3391.5900000000006
+large_5w,ensemble mean (K=3),200,131,900131,2497.9399999999996
+large_5w,ensemble mean (K=3),200,132,900132,3221.9
+large_5w,ensemble mean (K=3),200,133,900133,2704.44
+large_5w,ensemble mean (K=3),200,134,900134,2427.34
+large_5w,ensemble mean (K=3),200,135,900135,1471.74
+large_5w,ensemble mean (K=3),200,136,900136,2568.439999999999
+large_5w,ensemble mean (K=3),200,137,900137,2115.9399999999996
+large_5w,ensemble mean (K=3),200,138,900138,1387.5400000000002
+large_5w,ensemble mean (K=3),200,139,900139,1395.89
+large_5w,ensemble mean (K=3),200,140,900140,2299.79
+large_5w,ensemble mean (K=3),200,141,900141,1825.54
+large_5w,ensemble mean (K=3),200,142,900142,2913.9900000000002
+large_5w,ensemble mean (K=3),200,143,900143,2816.7900000000004
+large_5w,ensemble mean (K=3),200,144,900144,1760.6399999999999
+large_5w,ensemble mean (K=3),200,145,900145,2632.34
+large_5w,ensemble mean (K=3),200,146,900146,2770.6399999999994
+large_5w,ensemble mean (K=3),200,147,900147,3852.6400000000003
+large_5w,ensemble mean (K=3),200,148,900148,1711.1399999999999
+large_5w,ensemble mean (K=3),200,149,900149,1923.0899999999997
+large_5w,ensemble mean (K=3),200,150,900150,2067.29
+large_5w,ensemble mean (K=3),200,151,900151,2149.14
+large_5w,ensemble mean (K=3),200,152,900152,2725.4400000000005
+large_5w,ensemble mean (K=3),200,153,900153,2337.54
+large_5w,ensemble mean (K=3),200,154,900154,1592.4399999999996
+large_5w,ensemble mean (K=3),200,155,900155,2898.7899999999995
+large_5w,ensemble mean (K=3),200,156,900156,2174.44
+large_5w,ensemble mean (K=3),200,157,900157,3712.59
+large_5w,ensemble mean (K=3),200,158,900158,2728.64
+large_5w,ensemble mean (K=3),200,159,900159,2114.5400000000004
+large_5w,ensemble mean (K=3),200,160,900160,1832.3399999999997
+large_5w,ensemble mean (K=3),200,161,900161,1742.0899999999997
+large_5w,ensemble mean (K=3),200,162,900162,2082.44
+large_5w,ensemble mean (K=3),200,163,900163,1313.84
+large_5w,ensemble mean (K=3),200,164,900164,1332.39
+large_5w,ensemble mean (K=3),200,165,900165,2682.9399999999996
+large_5w,ensemble mean (K=3),200,166,900166,3185.14
+large_5w,ensemble mean (K=3),200,167,900167,1250.3399999999997
+large_5w,ensemble mean (K=3),200,168,900168,3211.4400000000005
+large_5w,ensemble mean (K=3),200,169,900169,1982.59
+large_5w,ensemble mean (K=3),200,170,900170,3322.09
+large_5w,ensemble mean (K=3),200,171,900171,2217.1399999999994
+large_5w,ensemble mean (K=3),200,172,900172,3948.4400000000005
+large_5w,ensemble mean (K=3),200,173,900173,2046.59
+large_5w,ensemble mean (K=3),200,174,900174,2864.59
+large_5w,ensemble mean (K=3),200,175,900175,1720.1399999999999
+large_5w,ensemble mean (K=3),200,176,900176,1478.54
+large_5w,ensemble mean (K=3),200,177,900177,2837.6400000000003
+large_5w,ensemble mean (K=3),200,178,900178,3947.2900000000004
+large_5w,ensemble mean (K=3),200,179,900179,3646.7
+large_5w,ensemble mean (K=3),200,180,900180,2171.64
+large_5w,ensemble mean (K=3),200,181,900181,2699.69
+large_5w,ensemble mean (K=3),200,182,900182,2205.0899999999997
+large_5w,ensemble mean (K=3),200,183,900183,3179.2900000000004
+large_5w,ensemble mean (K=3),200,184,900184,2578.94
+large_5w,ensemble mean (K=3),200,185,900185,1829.9899999999998
+large_5w,ensemble mean (K=3),200,186,900186,1534.7899999999997
+large_5w,ensemble mean (K=3),200,187,900187,2488.14
+large_5w,ensemble mean (K=3),200,188,900188,3330.2900000000004
+large_5w,ensemble mean (K=3),200,189,900189,2690.94
+large_5w,ensemble mean (K=3),200,190,900190,2279.7899999999995
+large_5w,ensemble mean (K=3),200,191,900191,2547.94
+large_5w,ensemble mean (K=3),200,192,900192,2816.34
+large_5w,ensemble mean (K=3),200,193,900193,2527.24
+large_5w,ensemble mean (K=3),200,194,900194,3661.4
+large_5w,ensemble mean (K=3),200,195,900195,3131.390000000001
+large_5w,ensemble mean (K=3),200,196,900196,2257.44
+large_5w,ensemble mean (K=3),200,197,900197,2586.94
+large_5w,ensemble mean (K=3),200,198,900198,3063.2900000000004
+large_5w,ensemble mean (K=3),200,199,900199,2465.79
+large_5w,ensemble mean (K=3),200,200,900200,3584.95
+large_5w,ensemble mean (K=3),200,201,900201,2483.4400000000005
+large_5w,ensemble mean (K=3),200,202,900202,2045.7899999999997
+large_5w,ensemble mean (K=3),200,203,900203,1908.7399999999998
+large_5w,ensemble mean (K=3),200,204,900204,2098.94
+large_5w,ensemble mean (K=3),200,205,900205,2393.64
+large_5w,ensemble mean (K=3),200,206,900206,3771.1900000000005
+large_5w,ensemble mean (K=3),200,207,900207,2830.7400000000002
+large_5w,ensemble mean (K=3),200,208,900208,2171.6400000000003
+large_5w,ensemble mean (K=3),200,209,900209,2814.9400000000005
+large_5w,ensemble mean (K=3),200,210,900210,4336.790000000001
+large_5w,ensemble mean (K=3),200,211,900211,3069.84
+large_5w,ensemble mean (K=3),200,212,900212,2454.4399999999996
+large_5w,ensemble mean (K=3),200,213,900213,1589.29
+large_5w,ensemble mean (K=3),200,214,900214,1832.7899999999995
+large_5w,ensemble mean (K=3),200,215,900215,2354.7400000000002
+large_5w,ensemble mean (K=3),200,216,900216,1968.74
+large_5w,ensemble mean (K=3),200,217,900217,2754.6400000000003
+large_5w,ensemble mean (K=3),200,218,900218,3257.9400000000005
+large_5w,ensemble mean (K=3),200,219,900219,4728.79
+large_5w,ensemble mean (K=3),200,220,900220,2568.2899999999995
+large_5w,ensemble mean (K=3),200,221,900221,2313.24
+large_5w,ensemble mean (K=3),200,222,900222,1274.44
+large_5w,ensemble mean (K=3),200,223,900223,2291.4399999999996
+large_5w,ensemble mean (K=3),200,224,900224,1919.2899999999995
+large_5w,ensemble mean (K=3),200,225,900225,1709.2899999999997
+large_5w,ensemble mean (K=3),200,226,900226,1332.29
+large_5w,ensemble mean (K=3),200,227,900227,2254.49
+large_5w,ensemble mean (K=3),200,228,900228,2224.64
+large_5w,ensemble mean (K=3),200,229,900229,3145.3400000000006
+large_5w,ensemble mean (K=3),200,230,900230,1848.2899999999997
+large_5w,ensemble mean (K=3),200,231,900231,3266.1400000000003
+large_5w,ensemble mean (K=3),200,232,900232,1438.4399999999998
+large_5w,ensemble mean (K=3),200,233,900233,1862.7899999999997
+large_5w,ensemble mean (K=3),200,234,900234,2743.59
+large_5w,ensemble mean (K=3),200,235,900235,1853.4899999999998
+large_5w,ensemble mean (K=3),200,236,900236,1277.9399999999998
+large_5w,ensemble mean (K=3),200,237,900237,3895.5900000000006
+large_5w,ensemble mean (K=3),200,238,900238,2569.09
+large_5w,ensemble mean (K=3),200,239,900239,1590.2899999999997
+large_5w,ensemble mean (K=3),200,240,900240,2385.14
+large_5w,ensemble mean (K=3),200,241,900241,2022.19
+large_5w,ensemble mean (K=3),200,242,900242,3121.5400000000004
+large_5w,ensemble mean (K=3),200,243,900243,1771.4399999999998
+large_5w,ensemble mean (K=3),200,244,900244,2414.64
+large_5w,ensemble mean (K=3),200,245,900245,3309.64
+large_5w,ensemble mean (K=3),200,246,900246,3022.84
+large_5w,ensemble mean (K=3),200,247,900247,2898.6400000000003
+large_5w,ensemble mean (K=3),200,248,900248,2472.9399999999996
+large_5w,ensemble mean (K=3),200,249,900249,1797.9399999999998
+large_5w,ensemble + kappa=0.5,200,0,900000,2987.1400000000003
+large_5w,ensemble + kappa=0.5,200,1,900001,3238.19
+large_5w,ensemble + kappa=0.5,200,2,900002,3329.09
+large_5w,ensemble + kappa=0.5,200,3,900003,1282.1399999999996
+large_5w,ensemble + kappa=0.5,200,4,900004,2773.7900000000004
+large_5w,ensemble + kappa=0.5,200,5,900005,1796.8399999999997
+large_5w,ensemble + kappa=0.5,200,6,900006,1944.3899999999999
+large_5w,ensemble + kappa=0.5,200,7,900007,3524.5900000000006
+large_5w,ensemble + kappa=0.5,200,8,900008,2385.74
+large_5w,ensemble + kappa=0.5,200,9,900009,2776.4399999999996
+large_5w,ensemble + kappa=0.5,200,10,900010,2695.14
+large_5w,ensemble + kappa=0.5,200,11,900011,1621.9400000000003
+large_5w,ensemble + kappa=0.5,200,12,900012,1617.1399999999999
+large_5w,ensemble + kappa=0.5,200,13,900013,3370.4900000000007
+large_5w,ensemble + kappa=0.5,200,14,900014,2423.9900000000002
+large_5w,ensemble + kappa=0.5,200,15,900015,2188.24
+large_5w,ensemble + kappa=0.5,200,16,900016,2989.1400000000003
+large_5w,ensemble + kappa=0.5,200,17,900017,2184.6399999999994
+large_5w,ensemble + kappa=0.5,200,18,900018,3070.4400000000005
+large_5w,ensemble + kappa=0.5,200,19,900019,1313.0899999999997
+large_5w,ensemble + kappa=0.5,200,20,900020,2765.79
+large_5w,ensemble + kappa=0.5,200,21,900021,3468.9900000000007
+large_5w,ensemble + kappa=0.5,200,22,900022,3660.55
+large_5w,ensemble + kappa=0.5,200,23,900023,2674.9900000000002
+large_5w,ensemble + kappa=0.5,200,24,900024,2981.2900000000004
+large_5w,ensemble + kappa=0.5,200,25,900025,1803.5899999999997
+large_5w,ensemble + kappa=0.5,200,26,900026,1802.1399999999999
+large_5w,ensemble + kappa=0.5,200,27,900027,2655.59
+large_5w,ensemble + kappa=0.5,200,28,900028,2402.74
+large_5w,ensemble + kappa=0.5,200,29,900029,1612.7899999999997
+large_5w,ensemble + kappa=0.5,200,30,900030,3915.9500000000003
+large_5w,ensemble + kappa=0.5,200,31,900031,3098.34
+large_5w,ensemble + kappa=0.5,200,32,900032,3962.7500000000005
+large_5w,ensemble + kappa=0.5,200,33,900033,3349.95
+large_5w,ensemble + kappa=0.5,200,34,900034,2230.14
+large_5w,ensemble + kappa=0.5,200,35,900035,1652.09
+large_5w,ensemble + kappa=0.5,200,36,900036,1610.29
+large_5w,ensemble + kappa=0.5,200,37,900037,3509.8400000000006
+large_5w,ensemble + kappa=0.5,200,38,900038,2670.7899999999995
+large_5w,ensemble + kappa=0.5,200,39,900039,2790.7399999999993
+large_5w,ensemble + kappa=0.5,200,40,900040,2240.34
+large_5w,ensemble + kappa=0.5,200,41,900041,2966.75
+large_5w,ensemble + kappa=0.5,200,42,900042,2473.2400000000002
+large_5w,ensemble + kappa=0.5,200,43,900043,3508.3400000000006
+large_5w,ensemble + kappa=0.5,200,44,900044,1705.8899999999999
+large_5w,ensemble + kappa=0.5,200,45,900045,1653.59
+large_5w,ensemble + kappa=0.5,200,46,900046,3539.2900000000004
+large_5w,ensemble + kappa=0.5,200,47,900047,1882.1399999999996
+large_5w,ensemble + kappa=0.5,200,48,900048,1845.0899999999997
+large_5w,ensemble + kappa=0.5,200,49,900049,1975.2899999999997
+large_5w,ensemble + kappa=0.5,200,50,900050,3247.1400000000003
+large_5w,ensemble + kappa=0.5,200,51,900051,1119.24
+large_5w,ensemble + kappa=0.5,200,52,900052,1609.09
+large_5w,ensemble + kappa=0.5,200,53,900053,2055.94
+large_5w,ensemble + kappa=0.5,200,54,900054,2481.6400000000003
+large_5w,ensemble + kappa=0.5,200,55,900055,1770.9899999999996
+large_5w,ensemble + kappa=0.5,200,56,900056,3099.1400000000003
+large_5w,ensemble + kappa=0.5,200,57,900057,2667.14
+large_5w,ensemble + kappa=0.5,200,58,900058,2244.29
+large_5w,ensemble + kappa=0.5,200,59,900059,2582.44
+large_5w,ensemble + kappa=0.5,200,60,900060,3473.65
+large_5w,ensemble + kappa=0.5,200,61,900061,1490.09
+large_5w,ensemble + kappa=0.5,200,62,900062,1975.9399999999998
+large_5w,ensemble + kappa=0.5,200,63,900063,3736.8900000000003
+large_5w,ensemble + kappa=0.5,200,64,900064,1813.44
+large_5w,ensemble + kappa=0.5,200,65,900065,1770.4399999999998
+large_5w,ensemble + kappa=0.5,200,66,900066,2583.29
+large_5w,ensemble + kappa=0.5,200,67,900067,2490.1400000000003
+large_5w,ensemble + kappa=0.5,200,68,900068,3033.7400000000002
+large_5w,ensemble + kappa=0.5,200,69,900069,1765.4399999999998
+large_5w,ensemble + kappa=0.5,200,70,900070,2498.49
+large_5w,ensemble + kappa=0.5,200,71,900071,2673.79
+large_5w,ensemble + kappa=0.5,200,72,900072,3145.79
+large_5w,ensemble + kappa=0.5,200,73,900073,2418.79
+large_5w,ensemble + kappa=0.5,200,74,900074,2394.8399999999997
+large_5w,ensemble + kappa=0.5,200,75,900075,4300.71
+large_5w,ensemble + kappa=0.5,200,76,900076,1854.24
+large_5w,ensemble + kappa=0.5,200,77,900077,1958.3899999999999
+large_5w,ensemble + kappa=0.5,200,78,900078,2269.49
+large_5w,ensemble + kappa=0.5,200,79,900079,3902.29
+large_5w,ensemble + kappa=0.5,200,80,900080,2902.2900000000004
+large_5w,ensemble + kappa=0.5,200,81,900081,2022.9399999999998
+large_5w,ensemble + kappa=0.5,200,82,900082,1944.2899999999997
+large_5w,ensemble + kappa=0.5,200,83,900083,2588.29
+large_5w,ensemble + kappa=0.5,200,84,900084,1443.9399999999996
+large_5w,ensemble + kappa=0.5,200,85,900085,2992.14
+large_5w,ensemble + kappa=0.5,200,86,900086,3630.940000000001
+large_5w,ensemble + kappa=0.5,200,87,900087,2682.1400000000003
+large_5w,ensemble + kappa=0.5,200,88,900088,3393.790000000001
+large_5w,ensemble + kappa=0.5,200,89,900089,2389.79
+large_5w,ensemble + kappa=0.5,200,90,900090,1566.6399999999996
+large_5w,ensemble + kappa=0.5,200,91,900091,2723.7900000000004
+large_5w,ensemble + kappa=0.5,200,92,900092,3313.4399999999996
+large_5w,ensemble + kappa=0.5,200,93,900093,1276.4899999999998
+large_5w,ensemble + kappa=0.5,200,94,900094,2532.94
+large_5w,ensemble + kappa=0.5,200,95,900095,2163.2899999999995
+large_5w,ensemble + kappa=0.5,200,96,900096,3236.4900000000002
+large_5w,ensemble + kappa=0.5,200,97,900097,2781.44
+large_5w,ensemble + kappa=0.5,200,98,900098,2976.4900000000002
+large_5w,ensemble + kappa=0.5,200,99,900099,2806.1400000000003
+large_5w,ensemble + kappa=0.5,200,100,900100,2994.79
+large_5w,ensemble + kappa=0.5,200,101,900101,2180.34
+large_5w,ensemble + kappa=0.5,200,102,900102,3262.2900000000004
+large_5w,ensemble + kappa=0.5,200,103,900103,2639.79
+large_5w,ensemble + kappa=0.5,200,104,900104,3557.7400000000007
+large_5w,ensemble + kappa=0.5,200,105,900105,1802.6399999999999
+large_5w,ensemble + kappa=0.5,200,106,900106,2230.74
+large_5w,ensemble + kappa=0.5,200,107,900107,2589.49
+large_5w,ensemble + kappa=0.5,200,108,900108,2999.1400000000003
+large_5w,ensemble + kappa=0.5,200,109,900109,2582.79
+large_5w,ensemble + kappa=0.5,200,110,900110,2870.44
+large_5w,ensemble + kappa=0.5,200,111,900111,1488.9399999999996
+large_5w,ensemble + kappa=0.5,200,112,900112,2528.0400000000004
+large_5w,ensemble + kappa=0.5,200,113,900113,2806.94
+large_5w,ensemble + kappa=0.5,200,114,900114,889.94
+large_5w,ensemble + kappa=0.5,200,115,900115,2905.94
+large_5w,ensemble + kappa=0.5,200,116,900116,2091.74
+large_5w,ensemble + kappa=0.5,200,117,900117,2086.5899999999997
+large_5w,ensemble + kappa=0.5,200,118,900118,2612.9900000000002
+large_5w,ensemble + kappa=0.5,200,119,900119,2657.84
+large_5w,ensemble + kappa=0.5,200,120,900120,3788.7900000000004
+large_5w,ensemble + kappa=0.5,200,121,900121,3167.9900000000002
+large_5w,ensemble + kappa=0.5,200,122,900122,1596.59
+large_5w,ensemble + kappa=0.5,200,123,900123,2853.6400000000003
+large_5w,ensemble + kappa=0.5,200,124,900124,2313.7899999999995
+large_5w,ensemble + kappa=0.5,200,125,900125,2316.59
+large_5w,ensemble + kappa=0.5,200,126,900126,2152.8399999999997
+large_5w,ensemble + kappa=0.5,200,127,900127,2122.9399999999996
+large_5w,ensemble + kappa=0.5,200,128,900128,1274.59
+large_5w,ensemble + kappa=0.5,200,129,900129,3080.0499999999997
+large_5w,ensemble + kappa=0.5,200,130,900130,3347.2900000000004
+large_5w,ensemble + kappa=0.5,200,131,900131,2360.7899999999995
+large_5w,ensemble + kappa=0.5,200,132,900132,3244.9
+large_5w,ensemble + kappa=0.5,200,133,900133,2669.94
+large_5w,ensemble + kappa=0.5,200,134,900134,2402.6400000000003
+large_5w,ensemble + kappa=0.5,200,135,900135,1507.9399999999998
+large_5w,ensemble + kappa=0.5,200,136,900136,2591.439999999999
+large_5w,ensemble + kappa=0.5,200,137,900137,2208.7899999999995
+large_5w,ensemble + kappa=0.5,200,138,900138,1320.24
+large_5w,ensemble + kappa=0.5,200,139,900139,1409.9399999999998
+large_5w,ensemble + kappa=0.5,200,140,900140,2220.14
+large_5w,ensemble + kappa=0.5,200,141,900141,1779.5400000000002
+large_5w,ensemble + kappa=0.5,200,142,900142,2909.74
+large_5w,ensemble + kappa=0.5,200,143,900143,2943.2900000000004
+large_5w,ensemble + kappa=0.5,200,144,900144,1784.4899999999996
+large_5w,ensemble + kappa=0.5,200,145,900145,2593.5899999999997
+large_5w,ensemble + kappa=0.5,200,146,900146,2714.84
+large_5w,ensemble + kappa=0.5,200,147,900147,3701.4400000000005
+large_5w,ensemble + kappa=0.5,200,148,900148,1665.9899999999998
+large_5w,ensemble + kappa=0.5,200,149,900149,1808.0899999999997
+large_5w,ensemble + kappa=0.5,200,150,900150,2113.29
+large_5w,ensemble + kappa=0.5,200,151,900151,2191.74
+large_5w,ensemble + kappa=0.5,200,152,900152,2772.2900000000004
+large_5w,ensemble + kappa=0.5,200,153,900153,2181.64
+large_5w,ensemble + kappa=0.5,200,154,900154,1682.74
+large_5w,ensemble + kappa=0.5,200,155,900155,2898.79
+large_5w,ensemble + kappa=0.5,200,156,900156,2069.2400000000002
+large_5w,ensemble + kappa=0.5,200,157,900157,3761.1400000000003
+large_5w,ensemble + kappa=0.5,200,158,900158,2670.2899999999995
+large_5w,ensemble + kappa=0.5,200,159,900159,2116.24
+large_5w,ensemble + kappa=0.5,200,160,900160,1832.3399999999997
+large_5w,ensemble + kappa=0.5,200,161,900161,1894.9899999999993
+large_5w,ensemble + kappa=0.5,200,162,900162,2142.49
+large_5w,ensemble + kappa=0.5,200,163,900163,1474.84
+large_5w,ensemble + kappa=0.5,200,164,900164,1437.5899999999997
+large_5w,ensemble + kappa=0.5,200,165,900165,2761.14
+large_5w,ensemble + kappa=0.5,200,166,900166,3151.4900000000007
+large_5w,ensemble + kappa=0.5,200,167,900167,1214.1399999999999
+large_5w,ensemble + kappa=0.5,200,168,900168,3189.2900000000004
+large_5w,ensemble + kappa=0.5,200,169,900169,1810.0899999999997
+large_5w,ensemble + kappa=0.5,200,170,900170,3351.7000000000003
+large_5w,ensemble + kappa=0.5,200,171,900171,2237.5899999999997
+large_5w,ensemble + kappa=0.5,200,172,900172,3846.6400000000003
+large_5w,ensemble + kappa=0.5,200,173,900173,2067.04
+large_5w,ensemble + kappa=0.5,200,174,900174,2856.49
+large_5w,ensemble + kappa=0.5,200,175,900175,1615.79
+large_5w,ensemble + kappa=0.5,200,176,900176,1504.09
+large_5w,ensemble + kappa=0.5,200,177,900177,2755.44
+large_5w,ensemble + kappa=0.5,200,178,900178,3977.7900000000004
+large_5w,ensemble + kappa=0.5,200,179,900179,3867.75
+large_5w,ensemble + kappa=0.5,200,180,900180,2169.0899999999997
+large_5w,ensemble + kappa=0.5,200,181,900181,2606.84
+large_5w,ensemble + kappa=0.5,200,182,900182,2343.94
+large_5w,ensemble + kappa=0.5,200,183,900183,3293.44
+large_5w,ensemble + kappa=0.5,200,184,900184,2647.09
+large_5w,ensemble + kappa=0.5,200,185,900185,2000.79
+large_5w,ensemble + kappa=0.5,200,186,900186,1440.24
+large_5w,ensemble + kappa=0.5,200,187,900187,2591.64
+large_5w,ensemble + kappa=0.5,200,188,900188,3355.84
+large_5w,ensemble + kappa=0.5,200,189,900189,2758.24
+large_5w,ensemble + kappa=0.5,200,190,900190,2299.39
+large_5w,ensemble + kappa=0.5,200,191,900191,2560.29
+large_5w,ensemble + kappa=0.5,200,192,900192,2793.34
+large_5w,ensemble + kappa=0.5,200,193,900193,2600.4900000000002
+large_5w,ensemble + kappa=0.5,200,194,900194,3687.59
+large_5w,ensemble + kappa=0.5,200,195,900195,3109.2400000000002
+large_5w,ensemble + kappa=0.5,200,196,900196,2247.6399999999994
+large_5w,ensemble + kappa=0.5,200,197,900197,2586.0899999999997
+large_5w,ensemble + kappa=0.5,200,198,900198,3075.6400000000003
+large_5w,ensemble + kappa=0.5,200,199,900199,2463.2400000000002
+large_5w,ensemble + kappa=0.5,200,200,900200,3584.1
+large_5w,ensemble + kappa=0.5,200,201,900201,2508.9900000000002
+large_5w,ensemble + kappa=0.5,200,202,900202,2091.79
+large_5w,ensemble + kappa=0.5,200,203,900203,1908.7399999999998
+large_5w,ensemble + kappa=0.5,200,204,900204,2121.94
+large_5w,ensemble + kappa=0.5,200,205,900205,2302.49
+large_5w,ensemble + kappa=0.5,200,206,900206,3733.54
+large_5w,ensemble + kappa=0.5,200,207,900207,2830.74
+large_5w,ensemble + kappa=0.5,200,208,900208,2115.84
+large_5w,ensemble + kappa=0.5,200,209,900209,2680.34
+large_5w,ensemble + kappa=0.5,200,210,900210,4290.790000000001
+large_5w,ensemble + kappa=0.5,200,211,900211,3206.9900000000002
+large_5w,ensemble + kappa=0.5,200,212,900212,2523.4399999999996
+large_5w,ensemble + kappa=0.5,200,213,900213,1635.29
+large_5w,ensemble + kappa=0.5,200,214,900214,1903.4899999999998
+large_5w,ensemble + kappa=0.5,200,215,900215,2322.79
+large_5w,ensemble + kappa=0.5,200,216,900216,1968.7399999999998
+large_5w,ensemble + kappa=0.5,200,217,900217,2720.9900000000002
+large_5w,ensemble + kappa=0.5,200,218,900218,3210.24
+large_5w,ensemble + kappa=0.5,200,219,900219,4487.29
+large_5w,ensemble + kappa=0.5,200,220,900220,2544.4399999999996
+large_5w,ensemble + kappa=0.5,200,221,900221,2361.79
+large_5w,ensemble + kappa=0.5,200,222,900222,1342.59
+large_5w,ensemble + kappa=0.5,200,223,900223,2349.7899999999995
+large_5w,ensemble + kappa=0.5,200,224,900224,1909.4899999999996
+large_5w,ensemble + kappa=0.5,200,225,900225,1664.1399999999996
+large_5w,ensemble + kappa=0.5,200,226,900226,1446.4399999999998
+large_5w,ensemble + kappa=0.5,200,227,900227,2265.99
+large_5w,ensemble + kappa=0.5,200,228,900228,2135.19
+large_5w,ensemble + kappa=0.5,200,229,900229,3156.84
+large_5w,ensemble + kappa=0.5,200,230,900230,1927.0899999999997
+large_5w,ensemble + kappa=0.5,200,231,900231,3172.4400000000005
+large_5w,ensemble + kappa=0.5,200,232,900232,1531.29
+large_5w,ensemble + kappa=0.5,200,233,900233,1955.6399999999994
+large_5w,ensemble + kappa=0.5,200,234,900234,2816.84
+large_5w,ensemble + kappa=0.5,200,235,900235,1864.1399999999999
+large_5w,ensemble + kappa=0.5,200,236,900236,1297.54
+large_5w,ensemble + kappa=0.5,200,237,900237,4034.44
+large_5w,ensemble + kappa=0.5,200,238,900238,2557.59
+large_5w,ensemble + kappa=0.5,200,239,900239,1543.4399999999998
+large_5w,ensemble + kappa=0.5,200,240,900240,2280.19
+large_5w,ensemble + kappa=0.5,200,241,900241,2152.0899999999997
+large_5w,ensemble + kappa=0.5,200,242,900242,3130.4900000000007
+large_5w,ensemble + kappa=0.5,200,243,900243,1898.79
+large_5w,ensemble + kappa=0.5,200,244,900244,2413.7899999999995
+large_5w,ensemble + kappa=0.5,200,245,900245,3284.0900000000006
+large_5w,ensemble + kappa=0.5,200,246,900246,3021.14
+large_5w,ensemble + kappa=0.5,200,247,900247,2886.2900000000004
+large_5w,ensemble + kappa=0.5,200,248,900248,2302.14
+large_5w,ensemble + kappa=0.5,200,249,900249,1648.4399999999998
+large_5w,single (baseline),500,0,900000,2954.34
+large_5w,single (baseline),500,1,900001,3165.7900000000004
+large_5w,single (baseline),500,2,900002,3201.7400000000002
+large_5w,single (baseline),500,3,900003,1439.74
+large_5w,single (baseline),500,4,900004,2796.79
+large_5w,single (baseline),500,5,900005,2012.7899999999997
+large_5w,single (baseline),500,6,900006,2116.04
+large_5w,single (baseline),500,7,900007,3446.6400000000003
+large_5w,single (baseline),500,8,900008,2558.24
+large_5w,single (baseline),500,9,900009,2803.69
+large_5w,single (baseline),500,10,900010,2637.6399999999994
+large_5w,single (baseline),500,11,900011,1736.09
+large_5w,single (baseline),500,12,900012,1787.0899999999997
+large_5w,single (baseline),500,13,900013,3368.7900000000004
+large_5w,single (baseline),500,14,900014,2491.29
+large_5w,single (baseline),500,15,900015,2225.29
+large_5w,single (baseline),500,16,900016,2930.79
+large_5w,single (baseline),500,17,900017,2365.24
+large_5w,single (baseline),500,18,900018,3013.7900000000004
+large_5w,single (baseline),500,19,900019,1268.7900000000002
+large_5w,single (baseline),500,20,900020,2854.39
+large_5w,single (baseline),500,21,900021,3578.890000000001
+large_5w,single (baseline),500,22,900022,3417.3500000000004
+large_5w,single (baseline),500,23,900023,2754.64
+large_5w,single (baseline),500,24,900024,2889.29
+large_5w,single (baseline),500,25,900025,1847.89
+large_5w,single (baseline),500,26,900026,1848.1399999999999
+large_5w,single (baseline),500,27,900027,2564.4399999999996
+large_5w,single (baseline),500,28,900028,2371.6399999999994
+large_5w,single (baseline),500,29,900029,1795.0900000000001
+large_5w,single (baseline),500,30,900030,3845.2500000000005
+large_5w,single (baseline),500,31,900031,3153.2900000000004
+large_5w,single (baseline),500,32,900032,3836.25
+large_5w,single (baseline),500,33,900033,3244.75
+large_5w,single (baseline),500,34,900034,2345.14
+large_5w,single (baseline),500,35,900035,1770.4899999999998
+large_5w,single (baseline),500,36,900036,1482.0900000000001
+large_5w,single (baseline),500,37,900037,3508.9900000000007
+large_5w,single (baseline),500,38,900038,2658.44
+large_5w,single (baseline),500,39,900039,2665.94
+large_5w,single (baseline),500,40,900040,2352.7899999999995
+large_5w,single (baseline),500,41,900041,2892.84
+large_5w,single (baseline),500,42,900042,2441.29
+large_5w,single (baseline),500,43,900043,3311.1400000000003
+large_5w,single (baseline),500,44,900044,1824.29
+large_5w,single (baseline),500,45,900045,1699.5899999999997
+large_5w,single (baseline),500,46,900046,3480.09
+large_5w,single (baseline),500,47,900047,1994.59
+large_5w,single (baseline),500,48,900048,2156.4399999999996
+large_5w,single (baseline),500,49,900049,2054.9399999999996
+large_5w,single (baseline),500,50,900050,3143.64
+large_5w,single (baseline),500,51,900051,1271.29
+large_5w,single (baseline),500,52,900052,1655.9399999999998
+large_5w,single (baseline),500,53,900053,2115.99
+large_5w,single (baseline),500,54,900054,2525.09
+large_5w,single (baseline),500,55,900055,1873.6399999999999
+large_5w,single (baseline),500,56,900056,2971.7900000000004
+large_5w,single (baseline),500,57,900057,2713.9900000000002
+large_5w,single (baseline),500,58,900058,2348.64
+large_5w,single (baseline),500,59,900059,2616.09
+large_5w,single (baseline),500,60,900060,3519.65
+large_5w,single (baseline),500,61,900061,1409.59
+large_5w,single (baseline),500,62,900062,2023.6399999999999
+large_5w,single (baseline),500,63,900063,3750.09
+large_5w,single (baseline),500,64,900064,1916.9399999999996
+large_5w,single (baseline),500,65,900065,1930.59
+large_5w,single (baseline),500,66,900066,2570.09
+large_5w,single (baseline),500,67,900067,2561.69
+large_5w,single (baseline),500,68,900068,3023.0900000000006
+large_5w,single (baseline),500,69,900069,1960.09
+large_5w,single (baseline),500,70,900070,2495.09
+large_5w,single (baseline),500,71,900071,2718.9400000000005
+large_5w,single (baseline),500,72,900072,3180.2900000000004
+large_5w,single (baseline),500,73,900073,2361.29
+large_5w,single (baseline),500,74,900074,2369.29
+large_5w,single (baseline),500,75,900075,4271.9400000000005
+large_5w,single (baseline),500,76,900076,1948.7899999999997
+large_5w,single (baseline),500,77,900077,1880.4399999999998
+large_5w,single (baseline),500,78,900078,2243.94
+large_5w,single (baseline),500,79,900079,3795.3900000000003
+large_5w,single (baseline),500,80,900080,2857.14
+large_5w,single (baseline),500,81,900081,1996.5399999999997
+large_5w,single (baseline),500,82,900082,2105.2899999999995
+large_5w,single (baseline),500,83,900083,2493.74
+large_5w,single (baseline),500,84,900084,1797.8899999999999
+large_5w,single (baseline),500,85,900085,2923.1400000000003
+large_5w,single (baseline),500,86,900086,3572.5900000000006
+large_5w,single (baseline),500,87,900087,2680.44
+large_5w,single (baseline),500,88,900088,3311.5900000000006
+large_5w,single (baseline),500,89,900089,2528.64
+large_5w,single (baseline),500,90,900090,1853.2899999999997
+large_5w,single (baseline),500,91,900091,2561.94
+large_5w,single (baseline),500,92,900092,3338.9900000000002
+large_5w,single (baseline),500,93,900093,1517.9899999999998
+large_5w,single (baseline),500,94,900094,2518.0399999999995
+large_5w,single (baseline),500,95,900095,2141.14
+large_5w,single (baseline),500,96,900096,3153.4400000000005
+large_5w,single (baseline),500,97,900097,2714.14
+large_5w,single (baseline),500,98,900098,2883.6400000000003
+large_5w,single (baseline),500,99,900099,2792.9399999999996
+large_5w,single (baseline),500,100,900100,3019.4900000000002
+large_5w,single (baseline),500,101,900101,2303.44
+large_5w,single (baseline),500,102,900102,3010.9900000000002
+large_5w,single (baseline),500,103,900103,2685.7900000000004
+large_5w,single (baseline),500,104,900104,3584.9900000000002
+large_5w,single (baseline),500,105,900105,1859.2899999999997
+large_5w,single (baseline),500,106,900106,2255.44
+large_5w,single (baseline),500,107,900107,2701.94
+large_5w,single (baseline),500,108,900108,2838.99
+large_5w,single (baseline),500,109,900109,2399.64
+large_5w,single (baseline),500,110,900110,2711.1400000000003
+large_5w,single (baseline),500,111,900111,1684.4399999999998
+large_5w,single (baseline),500,112,900112,2546.3399999999997
+large_5w,single (baseline),500,113,900113,2783.09
+large_5w,single (baseline),500,114,900114,1177.44
+large_5w,single (baseline),500,115,900115,2895.2899999999995
+large_5w,single (baseline),500,116,900116,2161.5899999999997
+large_5w,single (baseline),500,117,900117,2111.29
+large_5w,single (baseline),500,118,900118,2566.9900000000002
+large_5w,single (baseline),500,119,900119,2560.74
+large_5w,single (baseline),500,120,900120,3741.0900000000006
+large_5w,single (baseline),500,121,900121,3155.64
+large_5w,single (baseline),500,122,900122,1805.2900000000002
+large_5w,single (baseline),500,123,900123,2679.4400000000005
+large_5w,single (baseline),500,124,900124,2256.29
+large_5w,single (baseline),500,125,900125,2372.3899999999994
+large_5w,single (baseline),500,126,900126,2092.79
+large_5w,single (baseline),500,127,900127,2056.49
+large_5w,single (baseline),500,128,900128,1447.94
+large_5w,single (baseline),500,129,900129,2919.05
+large_5w,single (baseline),500,130,900130,3367.74
+large_5w,single (baseline),500,131,900131,2461.74
+large_5w,single (baseline),500,132,900132,3108.6
+large_5w,single (baseline),500,133,900133,2683.1400000000003
+large_5w,single (baseline),500,134,900134,2365.59
+large_5w,single (baseline),500,135,900135,1611.4399999999998
+large_5w,single (baseline),500,136,900136,2485.39
+large_5w,single (baseline),500,137,900137,2194.74
+large_5w,single (baseline),500,138,900138,1519.9899999999996
+large_5w,single (baseline),500,139,900139,1580.99
+large_5w,single (baseline),500,140,900140,2390.09
+large_5w,single (baseline),500,141,900141,1931.5899999999997
+large_5w,single (baseline),500,142,900142,2924.64
+large_5w,single (baseline),500,143,900143,2828.29
+large_5w,single (baseline),500,144,900144,1702.2899999999997
+large_5w,single (baseline),500,145,900145,2536.09
+large_5w,single (baseline),500,146,900146,2673.54
+large_5w,single (baseline),500,147,900147,3703.140000000001
+large_5w,single (baseline),500,148,900148,1825.2899999999997
+large_5w,single (baseline),500,149,900149,1865.5899999999997
+large_5w,single (baseline),500,150,900150,2216.79
+large_5w,single (baseline),500,151,900151,2237.74
+large_5w,single (baseline),500,152,900152,2656.4399999999996
+large_5w,single (baseline),500,153,900153,2191.44
+large_5w,single (baseline),500,154,900154,1602.2399999999998
+large_5w,single (baseline),500,155,900155,2898.7900000000004
+large_5w,single (baseline),500,156,900156,2221.29
+large_5w,single (baseline),500,157,900157,3805.44
+large_5w,single (baseline),500,158,900158,2601.29
+large_5w,single (baseline),500,159,900159,2083.44
+large_5w,single (baseline),500,160,900160,2025.2899999999997
+large_5w,single (baseline),500,161,900161,1754.4399999999998
+large_5w,single (baseline),500,162,900162,2083.29
+large_5w,single (baseline),500,163,900163,1562.5899999999997
+large_5w,single (baseline),500,164,900164,1668.4399999999998
+large_5w,single (baseline),500,165,900165,2661.64
+large_5w,single (baseline),500,166,900166,3204.7400000000007
+large_5w,single (baseline),500,167,900167,1410.4899999999998
+large_5w,single (baseline),500,168,900168,3189.29
+large_5w,single (baseline),500,169,900169,2054.14
+large_5w,single (baseline),500,170,900170,3255.6400000000003
+large_5w,single (baseline),500,171,900171,2204.79
+large_5w,single (baseline),500,172,900172,3891.7900000000004
+large_5w,single (baseline),500,173,900173,2059.79
+large_5w,single (baseline),500,174,900174,2853.9400000000005
+large_5w,single (baseline),500,175,900175,1916.4899999999998
+large_5w,single (baseline),500,176,900176,1609.29
+large_5w,single (baseline),500,177,900177,2661.74
+large_5w,single (baseline),500,178,900178,3911.0900000000006
+large_5w,single (baseline),500,179,900179,3660.75
+large_5w,single (baseline),500,180,900180,2195.49
+large_5w,single (baseline),500,181,900181,2583.8399999999997
+large_5w,single (baseline),500,182,900182,2334.14
+large_5w,single (baseline),500,183,900183,3156.2900000000004
+large_5w,single (baseline),500,184,900184,2594.69
+large_5w,single (baseline),500,185,900185,1955.6399999999996
+large_5w,single (baseline),500,186,900186,1639.1399999999996
+large_5w,single (baseline),500,187,900187,2672.1400000000003
+large_5w,single (baseline),500,188,900188,3285.99
+large_5w,single (baseline),500,189,900189,2692.64
+large_5w,single (baseline),500,190,900190,2395.64
+large_5w,single (baseline),500,191,900191,2559.44
+large_5w,single (baseline),500,192,900192,2939.4399999999996
+large_5w,single (baseline),500,193,900193,2497.8399999999997
+large_5w,single (baseline),500,194,900194,3630.09
+large_5w,single (baseline),500,195,900195,3019.79
+large_5w,single (baseline),500,196,900196,2359.2400000000002
+large_5w,single (baseline),500,197,900197,2587.79
+large_5w,single (baseline),500,198,900198,3002.39
+large_5w,single (baseline),500,199,900199,2454.2899999999995
+large_5w,single (baseline),500,200,900200,3558.55
+large_5w,single (baseline),500,201,900201,2509.84
+large_5w,single (baseline),500,202,900202,2058.99
+large_5w,single (baseline),500,203,900203,2049.2899999999995
+large_5w,single (baseline),500,204,900204,2248.4399999999996
+large_5w,single (baseline),500,205,900205,2334.4399999999996
+large_5w,single (baseline),500,206,900206,3684.74
+large_5w,single (baseline),500,207,900207,2899.74
+large_5w,single (baseline),500,208,900208,2226.5899999999997
+large_5w,single (baseline),500,209,900209,2805.1400000000003
+large_5w,single (baseline),500,210,900210,4220.09
+large_5w,single (baseline),500,211,900211,3068.14
+large_5w,single (baseline),500,212,900212,2396.94
+large_5w,single (baseline),500,213,900213,1553.0899999999997
+large_5w,single (baseline),500,214,900214,2063.6399999999994
+large_5w,single (baseline),500,215,900215,2485.49
+large_5w,single (baseline),500,216,900216,2073.0899999999997
+large_5w,single (baseline),500,217,900217,2880.2900000000004
+large_5w,single (baseline),500,218,900218,3050.09
+large_5w,single (baseline),500,219,900219,4613.790000000001
+large_5w,single (baseline),500,220,900220,2544.4400000000005
+large_5w,single (baseline),500,221,900221,2328.14
+large_5w,single (baseline),500,222,900222,1535.5400000000002
+large_5w,single (baseline),500,223,900223,2520.59
+large_5w,single (baseline),500,224,900224,1928.2399999999998
+large_5w,single (baseline),500,225,900225,1802.1399999999996
+large_5w,single (baseline),500,226,900226,1502.2399999999998
+large_5w,single (baseline),500,227,900227,2241.29
+large_5w,single (baseline),500,228,900228,2352.8399999999997
+large_5w,single (baseline),500,229,900229,3155.9900000000002
+large_5w,single (baseline),500,230,900230,2055.2899999999995
+large_5w,single (baseline),500,231,900231,3162.64
+large_5w,single (baseline),500,232,900232,1566.6399999999996
+large_5w,single (baseline),500,233,900233,1985.8899999999999
+large_5w,single (baseline),500,234,900234,2861.1400000000003
+large_5w,single (baseline),500,235,900235,1933.1399999999996
+large_5w,single (baseline),500,236,900236,1392.9399999999996
+large_5w,single (baseline),500,237,900237,4022.09
+large_5w,single (baseline),500,238,900238,2637.2399999999993
+large_5w,single (baseline),500,239,900239,1772.59
+large_5w,single (baseline),500,240,900240,2315.2899999999995
+large_5w,single (baseline),500,241,900241,2175.94
+large_5w,single (baseline),500,242,900242,3107.4900000000002
+large_5w,single (baseline),500,243,900243,2068.7400000000002
+large_5w,single (baseline),500,244,900244,2445.74
+large_5w,single (baseline),500,245,900245,3340.7400000000002
+large_5w,single (baseline),500,246,900246,3000.6899999999996
+large_5w,single (baseline),500,247,900247,2804.94
+large_5w,single (baseline),500,248,900248,2381.79
+large_5w,single (baseline),500,249,900249,1727.24
+large_5w,ensemble mean (K=3),500,0,900000,3056.1400000000003
+large_5w,ensemble mean (K=3),500,1,900001,3208.3900000000003
+large_5w,ensemble mean (K=3),500,2,900002,3228.1400000000003
+large_5w,ensemble mean (K=3),500,3,900003,1290.2399999999998
+large_5w,ensemble mean (K=3),500,4,900004,2750.7900000000004
+large_5w,ensemble mean (K=3),500,5,900005,1988.0899999999997
+large_5w,ensemble mean (K=3),500,6,900006,2120.29
+large_5w,ensemble mean (K=3),500,7,900007,3515.6400000000003
+large_5w,ensemble mean (K=3),500,8,900008,2456.4399999999996
+large_5w,ensemble mean (K=3),500,9,900009,2937.4400000000005
+large_5w,ensemble mean (K=3),500,10,900010,2706.6400000000003
+large_5w,ensemble mean (K=3),500,11,900011,1749.2899999999997
+large_5w,ensemble mean (K=3),500,12,900012,1776.44
+large_5w,ensemble mean (K=3),500,13,900013,3414.7900000000004
+large_5w,ensemble mean (K=3),500,14,900014,2433.79
+large_5w,ensemble mean (K=3),500,15,900015,2282.79
+large_5w,ensemble mean (K=3),500,16,900016,2898.84
+large_5w,ensemble mean (K=3),500,17,900017,2366.0899999999997
+large_5w,ensemble mean (K=3),500,18,900018,3016.34
+large_5w,ensemble mean (K=3),500,19,900019,1258.1400000000003
+large_5w,ensemble mean (K=3),500,20,900020,2903.7900000000004
+large_5w,ensemble mean (K=3),500,21,900021,3654.6900000000005
+large_5w,ensemble mean (K=3),500,22,900022,3545.5499999999993
+large_5w,ensemble mean (K=3),500,23,900023,2753.79
+large_5w,ensemble mean (K=3),500,24,900024,2867.14
+large_5w,ensemble mean (K=3),500,25,900025,1759.2899999999997
+large_5w,ensemble mean (K=3),500,26,900026,1925.2399999999998
+large_5w,ensemble mean (K=3),500,27,900027,2690.94
+large_5w,ensemble mean (K=3),500,28,900028,2372.49
+large_5w,ensemble mean (K=3),500,29,900029,1577.44
+large_5w,ensemble mean (K=3),500,30,900030,3832.9
+large_5w,ensemble mean (K=3),500,31,900031,3212.4900000000002
+large_5w,ensemble mean (K=3),500,32,900032,3914.2
+large_5w,ensemble mean (K=3),500,33,900033,3314.6000000000004
+large_5w,ensemble mean (K=3),500,34,900034,2332.79
+large_5w,ensemble mean (K=3),500,35,900035,1480.4399999999998
+large_5w,ensemble mean (K=3),500,36,900036,1468.0400000000002
+large_5w,ensemble mean (K=3),500,37,900037,3532.84
+large_5w,ensemble mean (K=3),500,38,900038,2798.1400000000003
+large_5w,ensemble mean (K=3),500,39,900039,2803.94
+large_5w,ensemble mean (K=3),500,40,900040,2306.79
+large_5w,ensemble mean (K=3),500,41,900041,2891.14
+large_5w,ensemble mean (K=3),500,42,900042,2580.1400000000003
+large_5w,ensemble mean (K=3),500,43,900043,3400.59
+large_5w,ensemble mean (K=3),500,44,900044,1710.1399999999996
+large_5w,ensemble mean (K=3),500,45,900045,1494.29
+large_5w,ensemble mean (K=3),500,46,900046,3571.24
+large_5w,ensemble mean (K=3),500,47,900047,1928.1399999999999
+large_5w,ensemble mean (K=3),500,48,900048,2004.3899999999999
+large_5w,ensemble mean (K=3),500,49,900049,2125.6399999999994
+large_5w,ensemble mean (K=3),500,50,900050,3202.84
+large_5w,ensemble mean (K=3),500,51,900051,1166.9399999999998
+large_5w,ensemble mean (K=3),500,52,900052,1632.94
+large_5w,ensemble mean (K=3),500,53,900053,1964.7899999999997
+large_5w,ensemble mean (K=3),500,54,900054,2687.7900000000004
+large_5w,ensemble mean (K=3),500,55,900055,1816.99
+large_5w,ensemble mean (K=3),500,56,900056,3008.8399999999997
+large_5w,ensemble mean (K=3),500,57,900057,2840.4900000000002
+large_5w,ensemble mean (K=3),500,58,900058,2300.94
+large_5w,ensemble mean (K=3),500,59,900059,2653.1400000000003
+large_5w,ensemble mean (K=3),500,60,900060,3647.73
+large_5w,ensemble mean (K=3),500,61,900061,1353.7899999999997
+large_5w,ensemble mean (K=3),500,62,900062,2008.7399999999998
+large_5w,ensemble mean (K=3),500,63,900063,3737.7400000000007
+large_5w,ensemble mean (K=3),500,64,900064,1846.24
+large_5w,ensemble mean (K=3),500,65,900065,1838.59
+large_5w,ensemble mean (K=3),500,66,900066,2844.3900000000003
+large_5w,ensemble mean (K=3),500,67,900067,2604.29
+large_5w,ensemble mean (K=3),500,68,900068,3119.34
+large_5w,ensemble mean (K=3),500,69,900069,1868.0899999999997
+large_5w,ensemble mean (K=3),500,70,900070,2405.64
+large_5w,ensemble mean (K=3),500,71,900071,2785.3900000000003
+large_5w,ensemble mean (K=3),500,72,900072,3170.4900000000007
+large_5w,ensemble mean (K=3),500,73,900073,2325.09
+large_5w,ensemble mean (K=3),500,74,900074,2390.59
+large_5w,ensemble mean (K=3),500,75,900075,4342.46
+large_5w,ensemble mean (K=3),500,76,900076,1947.9399999999998
+large_5w,ensemble mean (K=3),500,77,900077,1858.2899999999995
+large_5w,ensemble mean (K=3),500,78,900078,2324.4399999999996
+large_5w,ensemble mean (K=3),500,79,900079,3818.39
+large_5w,ensemble mean (K=3),500,80,900080,2912.9399999999996
+large_5w,ensemble mean (K=3),500,81,900081,1929.2399999999998
+large_5w,ensemble mean (K=3),500,82,900082,2161.9399999999996
+large_5w,ensemble mean (K=3),500,83,900083,2509.49
+large_5w,ensemble mean (K=3),500,84,900084,1732.2899999999997
+large_5w,ensemble mean (K=3),500,85,900085,3038.1400000000003
+large_5w,ensemble mean (K=3),500,86,900086,3734.4400000000005
+large_5w,ensemble mean (K=3),500,87,900087,2603.34
+large_5w,ensemble mean (K=3),500,88,900088,3405.2900000000004
+large_5w,ensemble mean (K=3),500,89,900089,2458.79
+large_5w,ensemble mean (K=3),500,90,900090,1601.1399999999996
+large_5w,ensemble mean (K=3),500,91,900091,2675.2400000000002
+large_5w,ensemble mean (K=3),500,92,900092,3383.29
+large_5w,ensemble mean (K=3),500,93,900093,1238.5899999999997
+large_5w,ensemble mean (K=3),500,94,900094,2449.89
+large_5w,ensemble mean (K=3),500,95,900095,2046.5899999999997
+large_5w,ensemble mean (K=3),500,96,900096,3258.6400000000003
+large_5w,ensemble mean (K=3),500,97,900097,2827.4399999999996
+large_5w,ensemble mean (K=3),500,98,900098,3007.59
+large_5w,ensemble mean (K=3),500,99,900099,2838.09
+large_5w,ensemble mean (K=3),500,100,900100,3030.9900000000002
+large_5w,ensemble mean (K=3),500,101,900101,2096.4399999999996
+large_5w,ensemble mean (K=3),500,102,900102,3012.6900000000005
+large_5w,ensemble mean (K=3),500,103,900103,2638.09
+large_5w,ensemble mean (K=3),500,104,900104,3584.99
+large_5w,ensemble mean (K=3),500,105,900105,1880.5899999999997
+large_5w,ensemble mean (K=3),500,106,900106,2372.14
+large_5w,ensemble mean (K=3),500,107,900107,2723.24
+large_5w,ensemble mean (K=3),500,108,900108,2910.5400000000004
+large_5w,ensemble mean (K=3),500,109,900109,2478.4399999999996
+large_5w,ensemble mean (K=3),500,110,900110,2824.4400000000005
+large_5w,ensemble mean (K=3),500,111,900111,1557.94
+large_5w,ensemble mean (K=3),500,112,900112,2552.74
+large_5w,ensemble mean (K=3),500,113,900113,2740.4900000000002
+large_5w,ensemble mean (K=3),500,114,900114,1119.09
+large_5w,ensemble mean (K=3),500,115,900115,2906.79
+large_5w,ensemble mean (K=3),500,116,900116,2117.2899999999995
+large_5w,ensemble mean (K=3),500,117,900117,2053.7899999999995
+large_5w,ensemble mean (K=3),500,118,900118,2562.7400000000002
+large_5w,ensemble mean (K=3),500,119,900119,2628.89
+large_5w,ensemble mean (K=3),500,120,900120,3836.4900000000002
+large_5w,ensemble mean (K=3),500,121,900121,3201.6400000000003
+large_5w,ensemble mean (K=3),500,122,900122,1585.9399999999998
+large_5w,ensemble mean (K=3),500,123,900123,2956.2900000000004
+large_5w,ensemble mean (K=3),500,124,900124,2188.14
+large_5w,ensemble mean (K=3),500,125,900125,2453.74
+large_5w,ensemble mean (K=3),500,126,900126,2056.59
+large_5w,ensemble mean (K=3),500,127,900127,2077.79
+large_5w,ensemble mean (K=3),500,128,900128,1364.89
+large_5w,ensemble mean (K=3),500,129,900129,3093.2499999999995
+large_5w,ensemble mean (K=3),500,130,900130,3324.29
+large_5w,ensemble mean (K=3),500,131,900131,2554.5899999999997
+large_5w,ensemble mean (K=3),500,132,900132,3195.5199999999995
+large_5w,ensemble mean (K=3),500,133,900133,2752.9900000000002
+large_5w,ensemble mean (K=3),500,134,900134,2483.99
+large_5w,ensemble mean (K=3),500,135,900135,1533.4899999999996
+large_5w,ensemble mean (K=3),500,136,900136,2565.04
+large_5w,ensemble mean (K=3),500,137,900137,2253.09
+large_5w,ensemble mean (K=3),500,138,900138,1426.2899999999997
+large_5w,ensemble mean (K=3),500,139,900139,1423.9899999999998
+large_5w,ensemble mean (K=3),500,140,900140,2401.59
+large_5w,ensemble mean (K=3),500,141,900141,1793.59
+large_5w,ensemble mean (K=3),500,142,900142,2877.7899999999995
+large_5w,ensemble mean (K=3),500,143,900143,2828.2899999999995
+large_5w,ensemble mean (K=3),500,144,900144,1690.79
+large_5w,ensemble mean (K=3),500,145,900145,2630.64
+large_5w,ensemble mean (K=3),500,146,900146,2795.34
+large_5w,ensemble mean (K=3),500,147,900147,3781.09
+large_5w,ensemble mean (K=3),500,148,900148,1592.7399999999998
+large_5w,ensemble mean (K=3),500,149,900149,1808.9399999999998
+large_5w,ensemble mean (K=3),500,150,900150,2272.5899999999997
+large_5w,ensemble mean (K=3),500,151,900151,2181.94
+large_5w,ensemble mean (K=3),500,152,900152,2807.6400000000003
+large_5w,ensemble mean (K=3),500,153,900153,2133.94
+large_5w,ensemble mean (K=3),500,154,900154,1589.89
+large_5w,ensemble mean (K=3),500,155,900155,2946.4900000000002
+large_5w,ensemble mean (K=3),500,156,900156,2093.0899999999997
+large_5w,ensemble mean (K=3),500,157,900157,3815.4500000000003
+large_5w,ensemble mean (K=3),500,158,900158,2542.09
+large_5w,ensemble mean (K=3),500,159,900159,2136.69
+large_5w,ensemble mean (K=3),500,160,900160,2001.44
+large_5w,ensemble mean (K=3),500,161,900161,1696.09
+large_5w,ensemble mean (K=3),500,162,900162,2128.4399999999996
+large_5w,ensemble mean (K=3),500,163,900163,1515.7400000000002
+large_5w,ensemble mean (K=3),500,164,900164,1438.4399999999996
+large_5w,ensemble mean (K=3),500,165,900165,2738.74
+large_5w,ensemble mean (K=3),500,166,900166,3185.9900000000002
+large_5w,ensemble mean (K=3),500,167,900167,1280.59
+large_5w,ensemble mean (K=3),500,168,900168,3165.4400000000005
+large_5w,ensemble mean (K=3),500,169,900169,2051.5899999999997
+large_5w,ensemble mean (K=3),500,170,900170,3312.2900000000004
+large_5w,ensemble mean (K=3),500,171,900171,2237.5899999999997
+large_5w,ensemble mean (K=3),500,172,900172,4005.0900000000006
+large_5w,ensemble mean (K=3),500,173,900173,2127.9399999999996
+large_5w,ensemble mean (K=3),500,174,900174,2912.29
+large_5w,ensemble mean (K=3),500,175,900175,1789.1399999999999
+large_5w,ensemble mean (K=3),500,176,900176,1450.84
+large_5w,ensemble mean (K=3),500,177,900177,2818.04
+large_5w,ensemble mean (K=3),500,178,900178,3935.790000000001
+large_5w,ensemble mean (K=3),500,179,900179,3804.31
+large_5w,ensemble mean (K=3),500,180,900180,2321.14
+large_5w,ensemble mean (K=3),500,181,900181,2635.39
+large_5w,ensemble mean (K=3),500,182,900182,2276.64
+large_5w,ensemble mean (K=3),500,183,900183,3227.84
+large_5w,ensemble mean (K=3),500,184,900184,2464.79
+large_5w,ensemble mean (K=3),500,185,900185,1885.79
+large_5w,ensemble mean (K=3),500,186,900186,1522.4399999999998
+large_5w,ensemble mean (K=3),500,187,900187,2739.44
+large_5w,ensemble mean (K=3),500,188,900188,3308.9900000000002
+large_5w,ensemble mean (K=3),500,189,900189,2739.4900000000002
+large_5w,ensemble mean (K=3),500,190,900190,2413.54
+large_5w,ensemble mean (K=3),500,191,900191,2688.4900000000002
+large_5w,ensemble mean (K=3),500,192,900192,2930.4900000000002
+large_5w,ensemble mean (K=3),500,193,900193,2623.4899999999993
+large_5w,ensemble mean (K=3),500,194,900194,3629.45
+large_5w,ensemble mean (K=3),500,195,900195,3006.5899999999997
+large_5w,ensemble mean (K=3),500,196,900196,2406.94
+large_5w,ensemble mean (K=3),500,197,900197,2680.64
+large_5w,ensemble mean (K=3),500,198,900198,3095.2400000000002
+large_5w,ensemble mean (K=3),500,199,900199,2582.4900000000002
+large_5w,ensemble mean (K=3),500,200,900200,3722.1
+large_5w,ensemble mean (K=3),500,201,900201,2588.6400000000003
+large_5w,ensemble mean (K=3),500,202,900202,2159.94
+large_5w,ensemble mean (K=3),500,203,900203,2004.1399999999996
+large_5w,ensemble mean (K=3),500,204,900204,2328.3
+large_5w,ensemble mean (K=3),500,205,900205,2311.44
+large_5w,ensemble mean (K=3),500,206,900206,3789.940000000001
+large_5w,ensemble mean (K=3),500,207,900207,2868.6400000000003
+large_5w,ensemble mean (K=3),500,208,900208,2173.34
+large_5w,ensemble mean (K=3),500,209,900209,2759.99
+large_5w,ensemble mean (K=3),500,210,900210,4383.64
+large_5w,ensemble mean (K=3),500,211,900211,3091.1400000000003
+large_5w,ensemble mean (K=3),500,212,900212,2350.9399999999996
+large_5w,ensemble mean (K=3),500,213,900213,1679.5899999999997
+large_5w,ensemble mean (K=3),500,214,900214,1923.0899999999997
+large_5w,ensemble mean (K=3),500,215,900215,2435.2400000000002
+large_5w,ensemble mean (K=3),500,216,900216,1971.29
+large_5w,ensemble mean (K=3),500,217,900217,2799.7899999999995
+large_5w,ensemble mean (K=3),500,218,900218,3109.2900000000004
+large_5w,ensemble mean (K=3),500,219,900219,4668.740000000001
+large_5w,ensemble mean (K=3),500,220,900220,2647.9400000000005
+large_5w,ensemble mean (K=3),500,221,900221,2175.24
+large_5w,ensemble mean (K=3),500,222,900222,1306.3899999999999
+large_5w,ensemble mean (K=3),500,223,900223,2404.7400000000002
+large_5w,ensemble mean (K=3),500,224,900224,1907.7899999999997
+large_5w,ensemble mean (K=3),500,225,900225,1742.09
+large_5w,ensemble mean (K=3),500,226,900226,1425.99
+large_5w,ensemble mean (K=3),500,227,900227,2185.49
+large_5w,ensemble mean (K=3),500,228,900228,2336.24
+large_5w,ensemble mean (K=3),500,229,900229,3189.64
+large_5w,ensemble mean (K=3),500,230,900230,1950.9399999999996
+large_5w,ensemble mean (K=3),500,231,900231,3298.09
+large_5w,ensemble mean (K=3),500,232,900232,1588.7899999999997
+large_5w,ensemble mean (K=3),500,233,900233,1931.7899999999997
+large_5w,ensemble mean (K=3),500,234,900234,2786.1900000000005
+large_5w,ensemble mean (K=3),500,235,900235,1806.6399999999996
+large_5w,ensemble mean (K=3),500,236,900236,1150.5900000000001
+large_5w,ensemble mean (K=3),500,237,900237,4175.84
+large_5w,ensemble mean (K=3),500,238,900238,2547.79
+large_5w,ensemble mean (K=3),500,239,900239,1509.7899999999997
+large_5w,ensemble mean (K=3),500,240,900240,2327.64
+large_5w,ensemble mean (K=3),500,241,900241,1991.0899999999997
+large_5w,ensemble mean (K=3),500,242,900242,3211.84
+large_5w,ensemble mean (K=3),500,243,900243,1827.2399999999998
+large_5w,ensemble mean (K=3),500,244,900244,2426.14
+large_5w,ensemble mean (K=3),500,245,900245,3351.390000000001
+large_5w,ensemble mean (K=3),500,246,900246,3007.0900000000006
+large_5w,ensemble mean (K=3),500,247,900247,2791.7399999999993
+large_5w,ensemble mean (K=3),500,248,900248,2289.79
+large_5w,ensemble mean (K=3),500,249,900249,1731.4899999999998
+large_5w,ensemble + kappa=0.5,500,0,900000,2952.64
+large_5w,ensemble + kappa=0.5,500,1,900001,3291.4400000000005
+large_5w,ensemble + kappa=0.5,500,2,900002,3239.6400000000003
+large_5w,ensemble + kappa=0.5,500,3,900003,1313.2399999999998
+large_5w,ensemble + kappa=0.5,500,4,900004,2786.1400000000003
+large_5w,ensemble + kappa=0.5,500,5,900005,1987.2399999999998
+large_5w,ensemble + kappa=0.5,500,6,900006,2040.6399999999996
+large_5w,ensemble + kappa=0.5,500,7,900007,3456.4400000000005
+large_5w,ensemble + kappa=0.5,500,8,900008,2469.64
+large_5w,ensemble + kappa=0.5,500,9,900009,3052.4400000000005
+large_5w,ensemble + kappa=0.5,500,10,900010,2773.94
+large_5w,ensemble + kappa=0.5,500,11,900011,1680.2899999999997
+large_5w,ensemble + kappa=0.5,500,12,900012,1696.7899999999997
+large_5w,ensemble + kappa=0.5,500,13,900013,3505.94
+large_5w,ensemble + kappa=0.5,500,14,900014,2409.9399999999996
+large_5w,ensemble + kappa=0.5,500,15,900015,2270.44
+large_5w,ensemble + kappa=0.5,500,16,900016,2897.9900000000002
+large_5w,ensemble + kappa=0.5,500,17,900017,2320.09
+large_5w,ensemble + kappa=0.5,500,18,900018,2966.94
+large_5w,ensemble + kappa=0.5,500,19,900019,1222.79
+large_5w,ensemble + kappa=0.5,500,20,900020,2869.2900000000004
+large_5w,ensemble + kappa=0.5,500,21,900021,3546.09
+large_5w,ensemble + kappa=0.5,500,22,900022,3567.7000000000003
+large_5w,ensemble + kappa=0.5,500,23,900023,2718.44
+large_5w,ensemble + kappa=0.5,500,24,900024,2796.4399999999996
+large_5w,ensemble + kappa=0.5,500,25,900025,1815.09
+large_5w,ensemble + kappa=0.5,500,26,900026,1812.7899999999997
+large_5w,ensemble + kappa=0.5,500,27,900027,2575.94
+large_5w,ensemble + kappa=0.5,500,28,900028,2428.29
+large_5w,ensemble + kappa=0.5,500,29,900029,1681.7899999999997
+large_5w,ensemble + kappa=0.5,500,30,900030,3683.75
+large_5w,ensemble + kappa=0.5,500,31,900031,3212.4900000000002
+large_5w,ensemble + kappa=0.5,500,32,900032,3855.8500000000004
+large_5w,ensemble + kappa=0.5,500,33,900033,3303.1
+large_5w,ensemble + kappa=0.5,500,34,900034,2312.34
+large_5w,ensemble + kappa=0.5,500,35,900035,1632.4899999999998
+large_5w,ensemble + kappa=0.5,500,36,900036,1519.1399999999999
+large_5w,ensemble + kappa=0.5,500,37,900037,3543.49
+large_5w,ensemble + kappa=0.5,500,38,900038,2764.4900000000002
+large_5w,ensemble + kappa=0.5,500,39,900039,2711.9399999999996
+large_5w,ensemble + kappa=0.5,500,40,900040,2283.7899999999995
+large_5w,ensemble + kappa=0.5,500,41,900041,2920.7499999999995
+large_5w,ensemble + kappa=0.5,500,42,900042,2587.39
+large_5w,ensemble + kappa=0.5,500,43,900043,3367.7900000000004
+large_5w,ensemble + kappa=0.5,500,44,900044,1663.2899999999997
+large_5w,ensemble + kappa=0.5,500,45,900045,1541.9899999999998
+large_5w,ensemble + kappa=0.5,500,46,900046,3457.09
+large_5w,ensemble + kappa=0.5,500,47,900047,1995.4399999999998
+large_5w,ensemble + kappa=0.5,500,48,900048,1993.7399999999998
+large_5w,ensemble + kappa=0.5,500,49,900049,2147.7899999999995
+large_5w,ensemble + kappa=0.5,500,50,900050,3236.4900000000002
+large_5w,ensemble + kappa=0.5,500,51,900051,1281.0900000000001
+large_5w,ensemble + kappa=0.5,500,52,900052,1598.44
+large_5w,ensemble + kappa=0.5,500,53,900053,2008.24
+large_5w,ensemble + kappa=0.5,500,54,900054,2652.4400000000005
+large_5w,ensemble + kappa=0.5,500,55,900055,1722.4399999999998
+large_5w,ensemble + kappa=0.5,500,56,900056,3090.19
+large_5w,ensemble + kappa=0.5,500,57,900057,2666.2900000000004
+large_5w,ensemble + kappa=0.5,500,58,900058,2413.39
+large_5w,ensemble + kappa=0.5,500,59,900059,2629.29
+large_5w,ensemble + kappa=0.5,500,60,900060,3508.15
+large_5w,ensemble + kappa=0.5,500,61,900061,1510.54
+large_5w,ensemble + kappa=0.5,500,62,900062,2058.99
+large_5w,ensemble + kappa=0.5,500,63,900063,3796.9400000000005
+large_5w,ensemble + kappa=0.5,500,64,900064,1985.9399999999998
+large_5w,ensemble + kappa=0.5,500,65,900065,1922.4899999999998
+large_5w,ensemble + kappa=0.5,500,66,900066,2765.59
+large_5w,ensemble + kappa=0.5,500,67,900067,2488.4400000000005
+large_5w,ensemble + kappa=0.5,500,68,900068,3173.44
+large_5w,ensemble + kappa=0.5,500,69,900069,1809.7399999999998
+large_5w,ensemble + kappa=0.5,500,70,900070,2669.2900000000004
+large_5w,ensemble + kappa=0.5,500,71,900071,2845.44
+large_5w,ensemble + kappa=0.5,500,72,900072,3134.29
+large_5w,ensemble + kappa=0.5,500,73,900073,2384.29
+large_5w,ensemble + kappa=0.5,500,74,900074,2379.94
+large_5w,ensemble + kappa=0.5,500,75,900075,4311.35
+large_5w,ensemble + kappa=0.5,500,76,900076,1934.7399999999998
+large_5w,ensemble + kappa=0.5,500,77,900077,1939.6399999999996
+large_5w,ensemble + kappa=0.5,500,78,900078,2276.7400000000002
+large_5w,ensemble + kappa=0.5,500,79,900079,3783.0400000000004
+large_5w,ensemble + kappa=0.5,500,80,900080,3155.29
+large_5w,ensemble + kappa=0.5,500,81,900081,1930.0899999999997
+large_5w,ensemble + kappa=0.5,500,82,900082,2083.1399999999994
+large_5w,ensemble + kappa=0.5,500,83,900083,2529.9399999999996
+large_5w,ensemble + kappa=0.5,500,84,900084,1661.5899999999997
+large_5w,ensemble + kappa=0.5,500,85,900085,3061.1400000000003
+large_5w,ensemble + kappa=0.5,500,86,900086,3699.9400000000005
+large_5w,ensemble + kappa=0.5,500,87,900087,2636.1400000000003
+large_5w,ensemble + kappa=0.5,500,88,900088,3370.7900000000004
+large_5w,ensemble + kappa=0.5,500,89,900089,2414.4900000000002
+large_5w,ensemble + kappa=0.5,500,90,900090,1726.7899999999997
+large_5w,ensemble + kappa=0.5,500,91,900091,2534.69
+large_5w,ensemble + kappa=0.5,500,92,900092,3427.59
+large_5w,ensemble + kappa=0.5,500,93,900093,1319.09
+large_5w,ensemble + kappa=0.5,500,94,900094,2429.44
+large_5w,ensemble + kappa=0.5,500,95,900095,2021.8899999999999
+large_5w,ensemble + kappa=0.5,500,96,900096,3284.19
+large_5w,ensemble + kappa=0.5,500,97,900097,2712.44
+large_5w,ensemble + kappa=0.5,500,98,900098,3019.9400000000005
+large_5w,ensemble + kappa=0.5,500,99,900099,2795.4900000000002
+large_5w,ensemble + kappa=0.5,500,100,900100,3110.6400000000003
+large_5w,ensemble + kappa=0.5,500,101,900101,2063.64
+large_5w,ensemble + kappa=0.5,500,102,900102,3067.6400000000003
+large_5w,ensemble + kappa=0.5,500,103,900103,2696.4399999999996
+large_5w,ensemble + kappa=0.5,500,104,900104,3653.1400000000003
+large_5w,ensemble + kappa=0.5,500,105,900105,1754.9399999999996
+large_5w,ensemble + kappa=0.5,500,106,900106,2292.4900000000002
+large_5w,ensemble + kappa=0.5,500,107,900107,2690.4399999999996
+large_5w,ensemble + kappa=0.5,500,108,900108,2965.4900000000007
+large_5w,ensemble + kappa=0.5,500,109,900109,2662.439999999999
+large_5w,ensemble + kappa=0.5,500,110,900110,2757.9900000000002
+large_5w,ensemble + kappa=0.5,500,111,900111,1476.59
+large_5w,ensemble + kappa=0.5,500,112,900112,2521.6400000000003
+large_5w,ensemble + kappa=0.5,500,113,900113,2763.4900000000002
+large_5w,ensemble + kappa=0.5,500,114,900114,1082.8899999999999
+large_5w,ensemble + kappa=0.5,500,115,900115,2884.64
+large_5w,ensemble + kappa=0.5,500,116,900116,2380.0899999999997
+large_5w,ensemble + kappa=0.5,500,117,900117,2075.94
+large_5w,ensemble + kappa=0.5,500,118,900118,2669.6400000000003
+large_5w,ensemble + kappa=0.5,500,119,900119,2562.44
+large_5w,ensemble + kappa=0.5,500,120,900120,3826.690000000001
+large_5w,ensemble + kappa=0.5,500,121,900121,3199.0899999999997
+large_5w,ensemble + kappa=0.5,500,122,900122,1609.7899999999997
+large_5w,ensemble + kappa=0.5,500,123,900123,2782.9400000000005
+large_5w,ensemble + kappa=0.5,500,124,900124,2253.7400000000002
+large_5w,ensemble + kappa=0.5,500,125,900125,2411.99
+large_5w,ensemble + kappa=0.5,500,126,900126,2102.5899999999997
+large_5w,ensemble + kappa=0.5,500,127,900127,1972.5899999999997
+large_5w,ensemble + kappa=0.5,500,128,900128,1363.1900000000003
+large_5w,ensemble + kappa=0.5,500,129,900129,3071.1
+large_5w,ensemble + kappa=0.5,500,130,900130,3381.7900000000004
+large_5w,ensemble + kappa=0.5,500,131,900131,2416.59
+large_5w,ensemble + kappa=0.5,500,132,900132,3234.25
+large_5w,ensemble + kappa=0.5,500,133,900133,2842.44
+large_5w,ensemble + kappa=0.5,500,134,900134,2470.79
+large_5w,ensemble + kappa=0.5,500,135,900135,1577.7899999999997
+large_5w,ensemble + kappa=0.5,500,136,900136,2566.74
+large_5w,ensemble + kappa=0.5,500,137,900137,2287.59
+large_5w,ensemble + kappa=0.5,500,138,900138,1266.1399999999996
+large_5w,ensemble + kappa=0.5,500,139,900139,1409.94
+large_5w,ensemble + kappa=0.5,500,140,900140,2391.79
+large_5w,ensemble + kappa=0.5,500,141,900141,1805.9399999999998
+large_5w,ensemble + kappa=0.5,500,142,900142,2890.1400000000003
+large_5w,ensemble + kappa=0.5,500,143,900143,2838.9399999999996
+large_5w,ensemble + kappa=0.5,500,144,900144,1807.4899999999998
+large_5w,ensemble + kappa=0.5,500,145,900145,2756.2900000000004
+large_5w,ensemble + kappa=0.5,500,146,900146,2796.19
+large_5w,ensemble + kappa=0.5,500,147,900147,3656.290000000001
+large_5w,ensemble + kappa=0.5,500,148,900148,1535.24
+large_5w,ensemble + kappa=0.5,500,149,900149,1934.5899999999997
+large_5w,ensemble + kappa=0.5,500,150,900150,2123.94
+large_5w,ensemble + kappa=0.5,500,151,900151,2273.94
+large_5w,ensemble + kappa=0.5,500,152,900152,2713.94
+large_5w,ensemble + kappa=0.5,500,153,900153,2158.64
+large_5w,ensemble + kappa=0.5,500,154,900154,1557.09
+large_5w,ensemble + kappa=0.5,500,155,900155,2979.2900000000004
+large_5w,ensemble + kappa=0.5,500,156,900156,2035.5900000000001
+large_5w,ensemble + kappa=0.5,500,157,900157,3781.590000000001
+large_5w,ensemble + kappa=0.5,500,158,900158,2542.939999999999
+large_5w,ensemble + kappa=0.5,500,159,900159,2149.04
+large_5w,ensemble + kappa=0.5,500,160,900160,1943.9399999999998
+large_5w,ensemble + kappa=0.5,500,161,900161,1628.7899999999997
+large_5w,ensemble + kappa=0.5,500,162,900162,2128.4399999999996
+large_5w,ensemble + kappa=0.5,500,163,900163,1517.4399999999996
+large_5w,ensemble + kappa=0.5,500,164,900164,1348.9899999999998
+large_5w,ensemble + kappa=0.5,500,165,900165,2683.79
+large_5w,ensemble + kappa=0.5,500,166,900166,3185.14
+large_5w,ensemble + kappa=0.5,500,167,900167,1306.9899999999998
+large_5w,ensemble + kappa=0.5,500,168,900168,3188.4400000000005
+large_5w,ensemble + kappa=0.5,500,169,900169,2096.7400000000002
+large_5w,ensemble + kappa=0.5,500,170,900170,3405.1400000000003
+large_5w,ensemble + kappa=0.5,500,171,900171,2281.89
+large_5w,ensemble + kappa=0.5,500,172,900172,3995.2900000000004
+large_5w,ensemble + kappa=0.5,500,173,900173,2048.2899999999995
+large_5w,ensemble + kappa=0.5,500,174,900174,2911.44
+large_5w,ensemble + kappa=0.5,500,175,900175,1777.6399999999999
+large_5w,ensemble + kappa=0.5,500,176,900176,1563.2899999999997
+large_5w,ensemble + kappa=0.5,500,177,900177,2824.4399999999996
+large_5w,ensemble + kappa=0.5,500,178,900178,3934.9400000000005
+large_5w,ensemble + kappa=0.5,500,179,900179,3804.3099999999995
+large_5w,ensemble + kappa=0.5,500,180,900180,2274.29
+large_5w,ensemble + kappa=0.5,500,181,900181,2616.64
+large_5w,ensemble + kappa=0.5,500,182,900182,2299.64
+large_5w,ensemble + kappa=0.5,500,183,900183,3245.7400000000007
+large_5w,ensemble + kappa=0.5,500,184,900184,2580.6400000000003
+large_5w,ensemble + kappa=0.5,500,185,900185,1965.4399999999998
+large_5w,ensemble + kappa=0.5,500,186,900186,1535.6399999999999
+large_5w,ensemble + kappa=0.5,500,187,900187,2727.09
+large_5w,ensemble + kappa=0.5,500,188,900188,3341.79
+large_5w,ensemble + kappa=0.5,500,189,900189,2667.94
+large_5w,ensemble + kappa=0.5,500,190,900190,2335.59
+large_5w,ensemble + kappa=0.5,500,191,900191,2699.1400000000003
+large_5w,ensemble + kappa=0.5,500,192,900192,2939.4400000000005
+large_5w,ensemble + kappa=0.5,500,193,900193,2643.9400000000005
+large_5w,ensemble + kappa=0.5,500,194,900194,3681.8500000000004
+large_5w,ensemble + kappa=0.5,500,195,900195,3133.09
+large_5w,ensemble + kappa=0.5,500,196,900196,2371.59
+large_5w,ensemble + kappa=0.5,500,197,900197,2642.7399999999993
+large_5w,ensemble + kappa=0.5,500,198,900198,3093.5400000000004
+large_5w,ensemble + kappa=0.5,500,199,900199,2372.09
+large_5w,ensemble + kappa=0.5,500,200,900200,3710.6
+large_5w,ensemble + kappa=0.5,500,201,900201,2622.29
+large_5w,ensemble + kappa=0.5,500,202,900202,1975.09
+large_5w,ensemble + kappa=0.5,500,203,900203,1931.7399999999998
+large_5w,ensemble + kappa=0.5,500,204,900204,2168.79
+large_5w,ensemble + kappa=0.5,500,205,900205,2345.94
+large_5w,ensemble + kappa=0.5,500,206,900206,3731.59
+large_5w,ensemble + kappa=0.5,500,207,900207,3006.6400000000003
+large_5w,ensemble + kappa=0.5,500,208,900208,2219.34
+large_5w,ensemble + kappa=0.5,500,209,900209,2886.49
+large_5w,ensemble + kappa=0.5,500,210,900210,4301.44
+large_5w,ensemble + kappa=0.5,500,211,900211,3331.79
+large_5w,ensemble + kappa=0.5,500,212,900212,2491.4900000000002
+large_5w,ensemble + kappa=0.5,500,213,900213,1564.59
+large_5w,ensemble + kappa=0.5,500,214,900214,1969.0899999999997
+large_5w,ensemble + kappa=0.5,500,215,900215,2448.4399999999996
+large_5w,ensemble + kappa=0.5,500,216,900216,1879.2899999999997
+large_5w,ensemble + kappa=0.5,500,217,900217,2823.64
+large_5w,ensemble + kappa=0.5,500,218,900218,3133.14
+large_5w,ensemble + kappa=0.5,500,219,900219,4507.740000000001
+large_5w,ensemble + kappa=0.5,500,220,900220,2682.44
+large_5w,ensemble + kappa=0.5,500,221,900221,2199.0899999999997
+large_5w,ensemble + kappa=0.5,500,222,900222,1422.2399999999998
+large_5w,ensemble + kappa=0.5,500,223,900223,2361.2900000000004
+large_5w,ensemble + kappa=0.5,500,224,900224,1883.9399999999998
+large_5w,ensemble + kappa=0.5,500,225,900225,1719.09
+large_5w,ensemble + kappa=0.5,500,226,900226,1731.39
+large_5w,ensemble + kappa=0.5,500,227,900227,2183.79
+large_5w,ensemble + kappa=0.5,500,228,900228,2311.54
+large_5w,ensemble + kappa=0.5,500,229,900229,3188.7900000000004
+large_5w,ensemble + kappa=0.5,500,230,900230,1872.1399999999996
+large_5w,ensemble + kappa=0.5,500,231,900231,3275.09
+large_5w,ensemble + kappa=0.5,500,232,900232,1403.09
+large_5w,ensemble + kappa=0.5,500,233,900233,1886.6399999999996
+large_5w,ensemble + kappa=0.5,500,234,900234,3031.94
+large_5w,ensemble + kappa=0.5,500,235,900235,1805.7899999999995
+large_5w,ensemble + kappa=0.5,500,236,900236,1264.74
+large_5w,ensemble + kappa=0.5,500,237,900237,4174.14
+large_5w,ensemble + kappa=0.5,500,238,900238,2582.2900000000004
+large_5w,ensemble + kappa=0.5,500,239,900239,1568.1399999999999
+large_5w,ensemble + kappa=0.5,500,240,900240,2327.64
+large_5w,ensemble + kappa=0.5,500,241,900241,2075.8399999999997
+large_5w,ensemble + kappa=0.5,500,242,900242,3096.84
+large_5w,ensemble + kappa=0.5,500,243,900243,1792.74
+large_5w,ensemble + kappa=0.5,500,244,900244,2424.44
+large_5w,ensemble + kappa=0.5,500,245,900245,3316.890000000001
+large_5w,ensemble + kappa=0.5,500,246,900246,3099.9400000000005
+large_5w,ensemble + kappa=0.5,500,247,900247,2815.5899999999992
+large_5w,ensemble + kappa=0.5,500,248,900248,2231.44
+large_5w,ensemble + kappa=0.5,500,249,900249,1682.9399999999998
+small_bernoulli,single (baseline),200,0,900000,153.23999999999998
+small_bernoulli,single (baseline),200,1,900001,190.24
+small_bernoulli,single (baseline),200,2,900002,162.93999999999997
+small_bernoulli,single (baseline),200,3,900003,138.34
+small_bernoulli,single (baseline),200,4,900004,199.38999999999996
+small_bernoulli,single (baseline),200,5,900005,156.44
+small_bernoulli,single (baseline),200,6,900006,170.74
+small_bernoulli,single (baseline),200,7,900007,210.54
+small_bernoulli,single (baseline),200,8,900008,183.64000000000001
+small_bernoulli,single (baseline),200,9,900009,165.34
+small_bernoulli,single (baseline),200,10,900010,160.96
+small_bernoulli,single (baseline),200,11,900011,188.94
+small_bernoulli,single (baseline),200,12,900012,180.54
+small_bernoulli,single (baseline),200,13,900013,163.33999999999997
+small_bernoulli,single (baseline),200,14,900014,180.84
+small_bernoulli,single (baseline),200,15,900015,210.94
+small_bernoulli,single (baseline),200,16,900016,181.04000000000002
+small_bernoulli,single (baseline),200,17,900017,179.74
+small_bernoulli,single (baseline),200,18,900018,146.14
+small_bernoulli,single (baseline),200,19,900019,163.54
+small_bernoulli,single (baseline),200,20,900020,183.14000000000001
+small_bernoulli,single (baseline),200,21,900021,174.19
+small_bernoulli,single (baseline),200,22,900022,161.23999999999998
+small_bernoulli,single (baseline),200,23,900023,229.34
+small_bernoulli,single (baseline),200,24,900024,164.8
+small_bernoulli,single (baseline),200,25,900025,189.04
+small_bernoulli,single (baseline),200,26,900026,187.14000000000001
+small_bernoulli,single (baseline),200,27,900027,182.54
+small_bernoulli,single (baseline),200,28,900028,328.94
+small_bernoulli,single (baseline),200,29,900029,144.23999999999998
+small_bernoulli,single (baseline),200,30,900030,162.74
+small_bernoulli,single (baseline),200,31,900031,198.64
+small_bernoulli,single (baseline),200,32,900032,162.06
+small_bernoulli,single (baseline),200,33,900033,168.68999999999997
+small_bernoulli,single (baseline),200,34,900034,186.24
+small_bernoulli,single (baseline),200,35,900035,208.84
+small_bernoulli,single (baseline),200,36,900036,164.64
+small_bernoulli,single (baseline),200,37,900037,141.94
+small_bernoulli,single (baseline),200,38,900038,210.02
+small_bernoulli,single (baseline),200,39,900039,154.23999999999998
+small_bernoulli,single (baseline),200,40,900040,147.88
+small_bernoulli,single (baseline),200,41,900041,160.29
+small_bernoulli,single (baseline),200,42,900042,161.74
+small_bernoulli,single (baseline),200,43,900043,184.54000000000002
+small_bernoulli,single (baseline),200,44,900044,163.2
+small_bernoulli,single (baseline),200,45,900045,194.93999999999997
+small_bernoulli,single (baseline),200,46,900046,138.80999999999997
+small_bernoulli,single (baseline),200,47,900047,170.64
+small_bernoulli,single (baseline),200,48,900048,182.04
+small_bernoulli,single (baseline),200,49,900049,147.64
+small_bernoulli,single (baseline),200,50,900050,137.88000000000002
+small_bernoulli,single (baseline),200,51,900051,178.09
+small_bernoulli,single (baseline),200,52,900052,151.38
+small_bernoulli,single (baseline),200,53,900053,161.13
+small_bernoulli,single (baseline),200,54,900054,202.73999999999998
+small_bernoulli,single (baseline),200,55,900055,137.44
+small_bernoulli,single (baseline),200,56,900056,328.04
+small_bernoulli,single (baseline),200,57,900057,139.44
+small_bernoulli,single (baseline),200,58,900058,144.04000000000002
+small_bernoulli,single (baseline),200,59,900059,158.26
+small_bernoulli,single (baseline),200,60,900060,155.34
+small_bernoulli,single (baseline),200,61,900061,187.64
+small_bernoulli,single (baseline),200,62,900062,188.94
+small_bernoulli,single (baseline),200,63,900063,175.84
+small_bernoulli,single (baseline),200,64,900064,174.94
+small_bernoulli,single (baseline),200,65,900065,148.88
+small_bernoulli,single (baseline),200,66,900066,146.44
+small_bernoulli,single (baseline),200,67,900067,212.54000000000002
+small_bernoulli,single (baseline),200,68,900068,167.94
+small_bernoulli,single (baseline),200,69,900069,154.34
+small_bernoulli,single (baseline),200,70,900070,151.94
+small_bernoulli,single (baseline),200,71,900071,142.84
+small_bernoulli,single (baseline),200,72,900072,169.54
+small_bernoulli,single (baseline),200,73,900073,179.73999999999998
+small_bernoulli,single (baseline),200,74,900074,148.70999999999998
+small_bernoulli,single (baseline),200,75,900075,169.26000000000002
+small_bernoulli,single (baseline),200,76,900076,184.34
+small_bernoulli,single (baseline),200,77,900077,172.94
+small_bernoulli,single (baseline),200,78,900078,148.39
+small_bernoulli,single (baseline),200,79,900079,320.14000000000004
+small_bernoulli,single (baseline),200,80,900080,144.44
+small_bernoulli,single (baseline),200,81,900081,167.11999999999998
+small_bernoulli,single (baseline),200,82,900082,160.54
+small_bernoulli,single (baseline),200,83,900083,138.88
+small_bernoulli,single (baseline),200,84,900084,173.94
+small_bernoulli,single (baseline),200,85,900085,165.8
+small_bernoulli,single (baseline),200,86,900086,156.49
+small_bernoulli,single (baseline),200,87,900087,145.44
+small_bernoulli,single (baseline),200,88,900088,172.33000000000004
+small_bernoulli,single (baseline),200,89,900089,172.14
+small_bernoulli,single (baseline),200,90,900090,391.15
+small_bernoulli,single (baseline),200,91,900091,155.04
+small_bernoulli,single (baseline),200,92,900092,156.73999999999998
+small_bernoulli,single (baseline),200,93,900093,145.44
+small_bernoulli,single (baseline),200,94,900094,200.35999999999999
+small_bernoulli,single (baseline),200,95,900095,138.70999999999998
+small_bernoulli,single (baseline),200,96,900096,143.14
+small_bernoulli,single (baseline),200,97,900097,182.34
+small_bernoulli,single (baseline),200,98,900098,165.94
+small_bernoulli,single (baseline),200,99,900099,172.33000000000004
+small_bernoulli,single (baseline),200,100,900100,178.35999999999999
+small_bernoulli,single (baseline),200,101,900101,136.14
+small_bernoulli,single (baseline),200,102,900102,166.73999999999998
+small_bernoulli,single (baseline),200,103,900103,169.26
+small_bernoulli,single (baseline),200,104,900104,172.64
+small_bernoulli,single (baseline),200,105,900105,188.35999999999999
+small_bernoulli,single (baseline),200,106,900106,181.34
+small_bernoulli,single (baseline),200,107,900107,143.93999999999997
+small_bernoulli,single (baseline),200,108,900108,155.14
+small_bernoulli,single (baseline),200,109,900109,172.04
+small_bernoulli,single (baseline),200,110,900110,149.54
+small_bernoulli,single (baseline),200,111,900111,160.34
+small_bernoulli,single (baseline),200,112,900112,143.73999999999998
+small_bernoulli,single (baseline),200,113,900113,163.14
+small_bernoulli,single (baseline),200,114,900114,177.63
+small_bernoulli,single (baseline),200,115,900115,192.34
+small_bernoulli,single (baseline),200,116,900116,171.94
+small_bernoulli,single (baseline),200,117,900117,181.44
+small_bernoulli,single (baseline),200,118,900118,182.73999999999998
+small_bernoulli,single (baseline),200,119,900119,174.08999999999997
+small_bernoulli,single (baseline),200,120,900120,185.54000000000002
+small_bernoulli,single (baseline),200,121,900121,164.54
+small_bernoulli,single (baseline),200,122,900122,194.14
+small_bernoulli,single (baseline),200,123,900123,152.64
+small_bernoulli,single (baseline),200,124,900124,144.14
+small_bernoulli,single (baseline),200,125,900125,157.14
+small_bernoulli,single (baseline),200,126,900126,138.23999999999998
+small_bernoulli,single (baseline),200,127,900127,149.91
+small_bernoulli,single (baseline),200,128,900128,190.13000000000005
+small_bernoulli,single (baseline),200,129,900129,146.14
+small_bernoulli,single (baseline),200,130,900130,173.34
+small_bernoulli,single (baseline),200,131,900131,186.99000000000004
+small_bernoulli,single (baseline),200,132,900132,155.14000000000001
+small_bernoulli,single (baseline),200,133,900133,156.73999999999998
+small_bernoulli,single (baseline),200,134,900134,151.94
+small_bernoulli,single (baseline),200,135,900135,163.34
+small_bernoulli,single (baseline),200,136,900136,163.44
+small_bernoulli,single (baseline),200,137,900137,203.94
+small_bernoulli,single (baseline),200,138,900138,162.34
+small_bernoulli,single (baseline),200,139,900139,200.14000000000001
+small_bernoulli,single (baseline),200,140,900140,200.73999999999998
+small_bernoulli,single (baseline),200,141,900141,163.04000000000002
+small_bernoulli,single (baseline),200,142,900142,174.84
+small_bernoulli,single (baseline),200,143,900143,179.24
+small_bernoulli,single (baseline),200,144,900144,182.54
+small_bernoulli,single (baseline),200,145,900145,214.54000000000002
+small_bernoulli,single (baseline),200,146,900146,136.84
+small_bernoulli,single (baseline),200,147,900147,144.63
+small_bernoulli,single (baseline),200,148,900148,172.94
+small_bernoulli,single (baseline),200,149,900149,163.20000000000002
+small_bernoulli,single (baseline),200,150,900150,143.04
+small_bernoulli,single (baseline),200,151,900151,149.60999999999999
+small_bernoulli,single (baseline),200,152,900152,163.33999999999997
+small_bernoulli,single (baseline),200,153,900153,193.64
+small_bernoulli,single (baseline),200,154,900154,177.64000000000001
+small_bernoulli,single (baseline),200,155,900155,162.84
+small_bernoulli,single (baseline),200,156,900156,174.14
+small_bernoulli,single (baseline),200,157,900157,171.64
+small_bernoulli,single (baseline),200,158,900158,149.80999999999997
+small_bernoulli,single (baseline),200,159,900159,197.73999999999998
+small_bernoulli,single (baseline),200,160,900160,170.43
+small_bernoulli,single (baseline),200,161,900161,139.04
+small_bernoulli,single (baseline),200,162,900162,161.04
+small_bernoulli,single (baseline),200,163,900163,136.94
+small_bernoulli,single (baseline),200,164,900164,350.20000000000005
+small_bernoulli,single (baseline),200,165,900165,168.30999999999997
+small_bernoulli,single (baseline),200,166,900166,146.14
+small_bernoulli,single (baseline),200,167,900167,176.34
+small_bernoulli,single (baseline),200,168,900168,185.64000000000001
+small_bernoulli,single (baseline),200,169,900169,158.94
+small_bernoulli,single (baseline),200,170,900170,148.70999999999998
+small_bernoulli,single (baseline),200,171,900171,216.84
+small_bernoulli,single (baseline),200,172,900172,191.54000000000002
+small_bernoulli,single (baseline),200,173,900173,197.24
+small_bernoulli,single (baseline),200,174,900174,161.29
+small_bernoulli,single (baseline),200,175,900175,191.24
+small_bernoulli,single (baseline),200,176,900176,141.64
+small_bernoulli,single (baseline),200,177,900177,192.94
+small_bernoulli,single (baseline),200,178,900178,160.54
+small_bernoulli,single (baseline),200,179,900179,167.48999999999998
+small_bernoulli,single (baseline),200,180,900180,155.93999999999997
+small_bernoulli,single (baseline),200,181,900181,159.34
+small_bernoulli,single (baseline),200,182,900182,171.54
+small_bernoulli,single (baseline),200,183,900183,140.38000000000002
+small_bernoulli,single (baseline),200,184,900184,169.14000000000001
+small_bernoulli,single (baseline),200,185,900185,199.75999999999996
+small_bernoulli,single (baseline),200,186,900186,164.84
+small_bernoulli,single (baseline),200,187,900187,179.04
+small_bernoulli,single (baseline),200,188,900188,214.84
+small_bernoulli,single (baseline),200,189,900189,134.93999999999997
+small_bernoulli,single (baseline),200,190,900190,172.44
+small_bernoulli,single (baseline),200,191,900191,182.93999999999997
+small_bernoulli,single (baseline),200,192,900192,170.24
+small_bernoulli,single (baseline),200,193,900193,178.63999999999996
+small_bernoulli,single (baseline),200,194,900194,144.14
+small_bernoulli,single (baseline),200,195,900195,152.94
+small_bernoulli,single (baseline),200,196,900196,194.23999999999998
+small_bernoulli,single (baseline),200,197,900197,156.23999999999998
+small_bernoulli,single (baseline),200,198,900198,133.94
+small_bernoulli,single (baseline),200,199,900199,149.20999999999998
+small_bernoulli,single (baseline),200,200,900200,160.74
+small_bernoulli,single (baseline),200,201,900201,171.34
+small_bernoulli,single (baseline),200,202,900202,153.32999999999998
+small_bernoulli,single (baseline),200,203,900203,162.74
+small_bernoulli,single (baseline),200,204,900204,150.14
+small_bernoulli,single (baseline),200,205,900205,190.14
+small_bernoulli,single (baseline),200,206,900206,166.94
+small_bernoulli,single (baseline),200,207,900207,145.34
+small_bernoulli,single (baseline),200,208,900208,137.54
+small_bernoulli,single (baseline),200,209,900209,137.60999999999999
+small_bernoulli,single (baseline),200,210,900210,144.34
+small_bernoulli,single (baseline),200,211,900211,144.04
+small_bernoulli,single (baseline),200,212,900212,160.29
+small_bernoulli,single (baseline),200,213,900213,165.39
+small_bernoulli,single (baseline),200,214,900214,175.34
+small_bernoulli,single (baseline),200,215,900215,159.19000000000003
+small_bernoulli,single (baseline),200,216,900216,154.93999999999997
+small_bernoulli,single (baseline),200,217,900217,231.43999999999997
+small_bernoulli,single (baseline),200,218,900218,199.44
+small_bernoulli,single (baseline),200,219,900219,161.64000000000001
+small_bernoulli,single (baseline),200,220,900220,207.52
+small_bernoulli,single (baseline),200,221,900221,197.54
+small_bernoulli,single (baseline),200,222,900222,134.44
+small_bernoulli,single (baseline),200,223,900223,140.95999999999998
+small_bernoulli,single (baseline),200,224,900224,202.73999999999998
+small_bernoulli,single (baseline),200,225,900225,153.33999999999997
+small_bernoulli,single (baseline),200,226,900226,161.04
+small_bernoulli,single (baseline),200,227,900227,156.23999999999998
+small_bernoulli,single (baseline),200,228,900228,160.84
+small_bernoulli,single (baseline),200,229,900229,152.94
+small_bernoulli,single (baseline),200,230,900230,192.94
+small_bernoulli,single (baseline),200,231,900231,189.34
+small_bernoulli,single (baseline),200,232,900232,149.70999999999998
+small_bernoulli,single (baseline),200,233,900233,139.20999999999998
+small_bernoulli,single (baseline),200,234,900234,222.64
+small_bernoulli,single (baseline),200,235,900235,160.04
+small_bernoulli,single (baseline),200,236,900236,170.24
+small_bernoulli,single (baseline),200,237,900237,153.64
+small_bernoulli,single (baseline),200,238,900238,183.7
+small_bernoulli,single (baseline),200,239,900239,193.66
+small_bernoulli,single (baseline),200,240,900240,160.84
+small_bernoulli,single (baseline),200,241,900241,177.14
+small_bernoulli,single (baseline),200,242,900242,180.84
+small_bernoulli,single (baseline),200,243,900243,189.94
+small_bernoulli,single (baseline),200,244,900244,166.14
+small_bernoulli,single (baseline),200,245,900245,165.43
+small_bernoulli,single (baseline),200,246,900246,134.34
+small_bernoulli,single (baseline),200,247,900247,157.23999999999998
+small_bernoulli,single (baseline),200,248,900248,138.34
+small_bernoulli,single (baseline),200,249,900249,163.14
+small_bernoulli,ensemble mean (K=3),200,0,900000,162.89999999999998
+small_bernoulli,ensemble mean (K=3),200,1,900001,188.46
+small_bernoulli,ensemble mean (K=3),200,2,900002,181.47
+small_bernoulli,ensemble mean (K=3),200,3,900003,165.87
+small_bernoulli,ensemble mean (K=3),200,4,900004,175.69
+small_bernoulli,ensemble mean (K=3),200,5,900005,171.04
+small_bernoulli,ensemble mean (K=3),200,6,900006,168.0
+small_bernoulli,ensemble mean (K=3),200,7,900007,200.23
+small_bernoulli,ensemble mean (K=3),200,8,900008,179.32999999999998
+small_bernoulli,ensemble mean (K=3),200,9,900009,173.2
+small_bernoulli,ensemble mean (K=3),200,10,900010,169.16
+small_bernoulli,ensemble mean (K=3),200,11,900011,167.85999999999999
+small_bernoulli,ensemble mean (K=3),200,12,900012,167.73
+small_bernoulli,ensemble mean (K=3),200,13,900013,180.47
+small_bernoulli,ensemble mean (K=3),200,14,900014,165.32999999999998
+small_bernoulli,ensemble mean (K=3),200,15,900015,200.62999999999997
+small_bernoulli,ensemble mean (K=3),200,16,900016,188.42999999999998
+small_bernoulli,ensemble mean (K=3),200,17,900017,177.73
+small_bernoulli,ensemble mean (K=3),200,18,900018,164.67
+small_bernoulli,ensemble mean (K=3),200,19,900019,185.07
+small_bernoulli,ensemble mean (K=3),200,20,900020,159.5
+small_bernoulli,ensemble mean (K=3),200,21,900021,184.59
+small_bernoulli,ensemble mean (K=3),200,22,900022,160.8
+small_bernoulli,ensemble mean (K=3),200,23,900023,207.16
+small_bernoulli,ensemble mean (K=3),200,24,900024,176.9
+small_bernoulli,ensemble mean (K=3),200,25,900025,176.46
+small_bernoulli,ensemble mean (K=3),200,26,900026,180.46
+small_bernoulli,ensemble mean (K=3),200,27,900027,167.53
+small_bernoulli,ensemble mean (K=3),200,28,900028,160.07
+small_bernoulli,ensemble mean (K=3),200,29,900029,172.87
+small_bernoulli,ensemble mean (K=3),200,30,900030,171.0
+small_bernoulli,ensemble mean (K=3),200,31,900031,190.89
+small_bernoulli,ensemble mean (K=3),200,32,900032,168.95999999999998
+small_bernoulli,ensemble mean (K=3),200,33,900033,186.89000000000001
+small_bernoulli,ensemble mean (K=3),200,34,900034,198.65999999999997
+small_bernoulli,ensemble mean (K=3),200,35,900035,187.73
+small_bernoulli,ensemble mean (K=3),200,36,900036,174.7
+small_bernoulli,ensemble mean (K=3),200,37,900037,159.57
+small_bernoulli,ensemble mean (K=3),200,38,900038,206.52
+small_bernoulli,ensemble mean (K=3),200,39,900039,172.57
+small_bernoulli,ensemble mean (K=3),200,40,900040,166.87999999999997
+small_bernoulli,ensemble mean (K=3),200,41,900041,165.09
+small_bernoulli,ensemble mean (K=3),200,42,900042,159.53
+small_bernoulli,ensemble mean (K=3),200,43,900043,191.0
+small_bernoulli,ensemble mean (K=3),200,44,900044,169.8
+small_bernoulli,ensemble mean (K=3),200,45,900045,165.79
+small_bernoulli,ensemble mean (K=3),200,46,900046,164.71
+small_bernoulli,ensemble mean (K=3),200,47,900047,178.4
+small_bernoulli,ensemble mean (K=3),200,48,900048,192.8
+small_bernoulli,ensemble mean (K=3),200,49,900049,173.07
+small_bernoulli,ensemble mean (K=3),200,50,900050,166.27999999999997
+small_bernoulli,ensemble mean (K=3),200,51,900051,195.88999999999996
+small_bernoulli,ensemble mean (K=3),200,52,900052,176.38
+small_bernoulli,ensemble mean (K=3),200,53,900053,178.23
+small_bernoulli,ensemble mean (K=3),200,54,900054,190.62999999999997
+small_bernoulli,ensemble mean (K=3),200,55,900055,163.57
+small_bernoulli,ensemble mean (K=3),200,56,900056,174.3
+small_bernoulli,ensemble mean (K=3),200,57,900057,166.73999999999998
+small_bernoulli,ensemble mean (K=3),200,58,900058,163.26999999999998
+small_bernoulli,ensemble mean (K=3),200,59,900059,178.76
+small_bernoulli,ensemble mean (K=3),200,60,900060,173.5
+small_bernoulli,ensemble mean (K=3),200,61,900061,181.42999999999998
+small_bernoulli,ensemble mean (K=3),200,62,900062,180.62999999999997
+small_bernoulli,ensemble mean (K=3),200,63,900063,191.67
+small_bernoulli,ensemble mean (K=3),200,64,900064,177.46
+small_bernoulli,ensemble mean (K=3),200,65,900065,178.17999999999998
+small_bernoulli,ensemble mean (K=3),200,66,900066,161.54
+small_bernoulli,ensemble mean (K=3),200,67,900067,206.62
+small_bernoulli,ensemble mean (K=3),200,68,900068,158.35999999999999
+small_bernoulli,ensemble mean (K=3),200,69,900069,163.26999999999998
+small_bernoulli,ensemble mean (K=3),200,70,900070,160.0
+small_bernoulli,ensemble mean (K=3),200,71,900071,161.17000000000002
+small_bernoulli,ensemble mean (K=3),200,72,900072,157.46
+small_bernoulli,ensemble mean (K=3),200,73,900073,201.7
+small_bernoulli,ensemble mean (K=3),200,74,900074,176.41
+small_bernoulli,ensemble mean (K=3),200,75,900075,186.85999999999999
+small_bernoulli,ensemble mean (K=3),200,76,900076,191.92999999999998
+small_bernoulli,ensemble mean (K=3),200,77,900077,192.2
+small_bernoulli,ensemble mean (K=3),200,78,900078,166.89
+small_bernoulli,ensemble mean (K=3),200,79,900079,162.26999999999998
+small_bernoulli,ensemble mean (K=3),200,80,900080,173.77
+small_bernoulli,ensemble mean (K=3),200,81,900081,186.52
+small_bernoulli,ensemble mean (K=3),200,82,900082,179.60000000000002
+small_bernoulli,ensemble mean (K=3),200,83,900083,166.78
+small_bernoulli,ensemble mean (K=3),200,84,900084,181.27
+small_bernoulli,ensemble mean (K=3),200,85,900085,169.70000000000002
+small_bernoulli,ensemble mean (K=3),200,86,900086,174.69
+small_bernoulli,ensemble mean (K=3),200,87,900087,164.5
+small_bernoulli,ensemble mean (K=3),200,88,900088,188.32999999999998
+small_bernoulli,ensemble mean (K=3),200,89,900089,182.23
+small_bernoulli,ensemble mean (K=3),200,90,900090,203.35000000000002
+small_bernoulli,ensemble mean (K=3),200,91,900091,171.57
+small_bernoulli,ensemble mean (K=3),200,92,900092,171.67
+small_bernoulli,ensemble mean (K=3),200,93,900093,174.77
+small_bernoulli,ensemble mean (K=3),200,94,900094,207.36
+small_bernoulli,ensemble mean (K=3),200,95,900095,166.70999999999998
+small_bernoulli,ensemble mean (K=3),200,96,900096,160.57
+small_bernoulli,ensemble mean (K=3),200,97,900097,188.6
+small_bernoulli,ensemble mean (K=3),200,98,900098,158.89
+small_bernoulli,ensemble mean (K=3),200,99,900099,189.92999999999998
+small_bernoulli,ensemble mean (K=3),200,100,900100,196.16
+small_bernoulli,ensemble mean (K=3),200,101,900101,162.73999999999998
+small_bernoulli,ensemble mean (K=3),200,102,900102,182.54
+small_bernoulli,ensemble mean (K=3),200,103,900103,190.45999999999998
+small_bernoulli,ensemble mean (K=3),200,104,900104,180.2
+small_bernoulli,ensemble mean (K=3),200,105,900105,208.66
+small_bernoulli,ensemble mean (K=3),200,106,900106,166.73
+small_bernoulli,ensemble mean (K=3),200,107,900107,174.64
+small_bernoulli,ensemble mean (K=3),200,108,900108,161.77
+small_bernoulli,ensemble mean (K=3),200,109,900109,189.20000000000002
+small_bernoulli,ensemble mean (K=3),200,110,900110,168.32999999999998
+small_bernoulli,ensemble mean (K=3),200,111,900111,188.27
+small_bernoulli,ensemble mean (K=3),200,112,900112,164.37
+small_bernoulli,ensemble mean (K=3),200,113,900113,178.47
+small_bernoulli,ensemble mean (K=3),200,114,900114,188.72999999999996
+small_bernoulli,ensemble mean (K=3),200,115,900115,188.92999999999998
+small_bernoulli,ensemble mean (K=3),200,116,900116,179.92999999999998
+small_bernoulli,ensemble mean (K=3),200,117,900117,181.0
+small_bernoulli,ensemble mean (K=3),200,118,900118,201.06999999999996
+small_bernoulli,ensemble mean (K=3),200,119,900119,183.99
+small_bernoulli,ensemble mean (K=3),200,120,900120,191.07
+small_bernoulli,ensemble mean (K=3),200,121,900121,171.03
+small_bernoulli,ensemble mean (K=3),200,122,900122,191.89999999999998
+small_bernoulli,ensemble mean (K=3),200,123,900123,159.29999999999998
+small_bernoulli,ensemble mean (K=3),200,124,900124,161.47
+small_bernoulli,ensemble mean (K=3),200,125,900125,184.26999999999998
+small_bernoulli,ensemble mean (K=3),200,126,900126,165.73999999999998
+small_bernoulli,ensemble mean (K=3),200,127,900127,174.91
+small_bernoulli,ensemble mean (K=3),200,128,900128,205.43
+small_bernoulli,ensemble mean (K=3),200,129,900129,172.24
+small_bernoulli,ensemble mean (K=3),200,130,900130,188.47
+small_bernoulli,ensemble mean (K=3),200,131,900131,204.59
+small_bernoulli,ensemble mean (K=3),200,132,900132,173.47
+small_bernoulli,ensemble mean (K=3),200,133,900133,170.73999999999998
+small_bernoulli,ensemble mean (K=3),200,134,900134,183.76999999999998
+small_bernoulli,ensemble mean (K=3),200,135,900135,181.0
+small_bernoulli,ensemble mean (K=3),200,136,900136,171.0
+small_bernoulli,ensemble mean (K=3),200,137,900137,191.62999999999997
+small_bernoulli,ensemble mean (K=3),200,138,900138,179.07
+small_bernoulli,ensemble mean (K=3),200,139,900139,189.46
+small_bernoulli,ensemble mean (K=3),200,140,900140,199.59999999999997
+small_bernoulli,ensemble mean (K=3),200,141,900141,194.17000000000002
+small_bernoulli,ensemble mean (K=3),200,142,900142,192.5
+small_bernoulli,ensemble mean (K=3),200,143,900143,187.73
+small_bernoulli,ensemble mean (K=3),200,144,900144,193.76999999999998
+small_bernoulli,ensemble mean (K=3),200,145,900145,206.76
+small_bernoulli,ensemble mean (K=3),200,146,900146,163.43999999999997
+small_bernoulli,ensemble mean (K=3),200,147,900147,160.42999999999998
+small_bernoulli,ensemble mean (K=3),200,148,900148,170.0
+small_bernoulli,ensemble mean (K=3),200,149,900149,168.5
+small_bernoulli,ensemble mean (K=3),200,150,900150,162.10000000000002
+small_bernoulli,ensemble mean (K=3),200,151,900151,174.10999999999999
+small_bernoulli,ensemble mean (K=3),200,152,900152,193.37
+small_bernoulli,ensemble mean (K=3),200,153,900153,190.9
+small_bernoulli,ensemble mean (K=3),200,154,900154,204.26999999999998
+small_bernoulli,ensemble mean (K=3),200,155,900155,171.60000000000002
+small_bernoulli,ensemble mean (K=3),200,156,900156,182.0
+small_bernoulli,ensemble mean (K=3),200,157,900157,200.46999999999997
+small_bernoulli,ensemble mean (K=3),200,158,900158,177.10999999999999
+small_bernoulli,ensemble mean (K=3),200,159,900159,198.65999999999997
+small_bernoulli,ensemble mean (K=3),200,160,900160,188.92999999999998
+small_bernoulli,ensemble mean (K=3),200,161,900161,164.74
+small_bernoulli,ensemble mean (K=3),200,162,900162,170.0
+small_bernoulli,ensemble mean (K=3),200,163,900163,164.64
+small_bernoulli,ensemble mean (K=3),200,164,900164,180.10000000000002
+small_bernoulli,ensemble mean (K=3),200,165,900165,186.60999999999999
+small_bernoulli,ensemble mean (K=3),200,166,900166,162.17000000000002
+small_bernoulli,ensemble mean (K=3),200,167,900167,187.76
+small_bernoulli,ensemble mean (K=3),200,168,900168,196.65999999999997
+small_bernoulli,ensemble mean (K=3),200,169,900169,184.84
+small_bernoulli,ensemble mean (K=3),200,170,900170,165.60999999999999
+small_bernoulli,ensemble mean (K=3),200,171,900171,165.09
+small_bernoulli,ensemble mean (K=3),200,172,900172,189.53
+small_bernoulli,ensemble mean (K=3),200,173,900173,196.35999999999996
+small_bernoulli,ensemble mean (K=3),200,174,900174,166.09
+small_bernoulli,ensemble mean (K=3),200,175,900175,180.53
+small_bernoulli,ensemble mean (K=3),200,176,900176,162.67
+small_bernoulli,ensemble mean (K=3),200,177,900177,201.20000000000002
+small_bernoulli,ensemble mean (K=3),200,178,900178,170.6
+small_bernoulli,ensemble mean (K=3),200,179,900179,187.39
+small_bernoulli,ensemble mean (K=3),200,180,900180,173.54
+small_bernoulli,ensemble mean (K=3),200,181,900181,185.24
+small_bernoulli,ensemble mean (K=3),200,182,900182,193.3
+small_bernoulli,ensemble mean (K=3),200,183,900183,167.57999999999998
+small_bernoulli,ensemble mean (K=3),200,184,900184,156.82999999999998
+small_bernoulli,ensemble mean (K=3),200,185,900185,197.35999999999999
+small_bernoulli,ensemble mean (K=3),200,186,900186,172.92999999999998
+small_bernoulli,ensemble mean (K=3),200,187,900187,179.5
+small_bernoulli,ensemble mean (K=3),200,188,900188,205.92
+small_bernoulli,ensemble mean (K=3),200,189,900189,164.04
+small_bernoulli,ensemble mean (K=3),200,190,900190,181.40000000000003
+small_bernoulli,ensemble mean (K=3),200,191,900191,193.7
+small_bernoulli,ensemble mean (K=3),200,192,900192,166.66
+small_bernoulli,ensemble mean (K=3),200,193,900193,201.83999999999997
+small_bernoulli,ensemble mean (K=3),200,194,900194,164.10000000000002
+small_bernoulli,ensemble mean (K=3),200,195,900195,162.26999999999998
+small_bernoulli,ensemble mean (K=3),200,196,900196,201.2
+small_bernoulli,ensemble mean (K=3),200,197,900197,184.26999999999998
+small_bernoulli,ensemble mean (K=3),200,198,900198,163.43999999999997
+small_bernoulli,ensemble mean (K=3),200,199,900199,176.51
+small_bernoulli,ensemble mean (K=3),200,200,900200,169.92999999999998
+small_bernoulli,ensemble mean (K=3),200,201,900201,177.8
+small_bernoulli,ensemble mean (K=3),200,202,900202,169.73
+small_bernoulli,ensemble mean (K=3),200,203,900203,179.07
+small_bernoulli,ensemble mean (K=3),200,204,900204,176.04
+small_bernoulli,ensemble mean (K=3),200,205,900205,178.0
+small_bernoulli,ensemble mean (K=3),200,206,900206,173.4
+small_bernoulli,ensemble mean (K=3),200,207,900207,174.26999999999998
+small_bernoulli,ensemble mean (K=3),200,208,900208,163.64
+small_bernoulli,ensemble mean (K=3),200,209,900209,165.31
+small_bernoulli,ensemble mean (K=3),200,210,900210,159.47
+small_bernoulli,ensemble mean (K=3),200,211,900211,162.17000000000002
+small_bernoulli,ensemble mean (K=3),200,212,900212,176.29
+small_bernoulli,ensemble mean (K=3),200,213,900213,185.89
+small_bernoulli,ensemble mean (K=3),200,214,900214,181.8
+small_bernoulli,ensemble mean (K=3),200,215,900215,176.09
+small_bernoulli,ensemble mean (K=3),200,216,900216,182.47
+small_bernoulli,ensemble mean (K=3),200,217,900217,209.23
+small_bernoulli,ensemble mean (K=3),200,218,900218,196.42999999999998
+small_bernoulli,ensemble mean (K=3),200,219,900219,169.96
+small_bernoulli,ensemble mean (K=3),200,220,900220,207.42000000000002
+small_bernoulli,ensemble mean (K=3),200,221,900221,197.72999999999996
+small_bernoulli,ensemble mean (K=3),200,222,900222,163.77
+small_bernoulli,ensemble mean (K=3),200,223,900223,158.05999999999997
+small_bernoulli,ensemble mean (K=3),200,224,900224,201.59999999999997
+small_bernoulli,ensemble mean (K=3),200,225,900225,181.26999999999998
+small_bernoulli,ensemble mean (K=3),200,226,900226,159.0
+small_bernoulli,ensemble mean (K=3),200,227,900227,172.27
+small_bernoulli,ensemble mean (K=3),200,228,900228,183.7
+small_bernoulli,ensemble mean (K=3),200,229,900229,160.07
+small_bernoulli,ensemble mean (K=3),200,230,900230,179.92999999999998
+small_bernoulli,ensemble mean (K=3),200,231,900231,176.35999999999999
+small_bernoulli,ensemble mean (K=3),200,232,900232,177.70999999999998
+small_bernoulli,ensemble mean (K=3),200,233,900233,163.00999999999996
+small_bernoulli,ensemble mean (K=3),200,234,900234,207.82999999999998
+small_bernoulli,ensemble mean (K=3),200,235,900235,179.5
+small_bernoulli,ensemble mean (K=3),200,236,900236,189.0
+small_bernoulli,ensemble mean (K=3),200,237,900237,182.26999999999998
+small_bernoulli,ensemble mean (K=3),200,238,900238,199.00000000000003
+small_bernoulli,ensemble mean (K=3),200,239,900239,189.45999999999998
+small_bernoulli,ensemble mean (K=3),200,240,900240,157.92999999999998
+small_bernoulli,ensemble mean (K=3),200,241,900241,167.02999999999997
+small_bernoulli,ensemble mean (K=3),200,242,900242,167.82999999999998
+small_bernoulli,ensemble mean (K=3),200,243,900243,177.16
+small_bernoulli,ensemble mean (K=3),200,244,900244,192.73999999999998
+small_bernoulli,ensemble mean (K=3),200,245,900245,168.63
+small_bernoulli,ensemble mean (K=3),200,246,900246,161.87
+small_bernoulli,ensemble mean (K=3),200,247,900247,173.97
+small_bernoulli,ensemble mean (K=3),200,248,900248,164.64
+small_bernoulli,ensemble mean (K=3),200,249,900249,193.87
+small_bernoulli,ensemble + kappa=1.0,200,0,900000,156.84
+small_bernoulli,ensemble + kappa=1.0,200,1,900001,167.76
+small_bernoulli,ensemble + kappa=1.0,200,2,900002,145.64
+small_bernoulli,ensemble + kappa=1.0,200,3,900003,142.43999999999997
+small_bernoulli,ensemble + kappa=1.0,200,4,900004,181.89
+small_bernoulli,ensemble + kappa=1.0,200,5,900005,157.74
+small_bernoulli,ensemble + kappa=1.0,200,6,900006,166.74
+small_bernoulli,ensemble + kappa=1.0,200,7,900007,186.02999999999997
+small_bernoulli,ensemble + kappa=1.0,200,8,900008,157.32999999999998
+small_bernoulli,ensemble + kappa=1.0,200,9,900009,159.34
+small_bernoulli,ensemble + kappa=1.0,200,10,900010,154.46
+small_bernoulli,ensemble + kappa=1.0,200,11,900011,153.45999999999998
+small_bernoulli,ensemble + kappa=1.0,200,12,900012,156.93
+small_bernoulli,ensemble + kappa=1.0,200,13,900013,155.44
+small_bernoulli,ensemble + kappa=1.0,200,14,900014,155.42999999999998
+small_bernoulli,ensemble + kappa=1.0,200,15,900015,193.44
+small_bernoulli,ensemble + kappa=1.0,200,16,900016,176.93
+small_bernoulli,ensemble + kappa=1.0,200,17,900017,184.04
+small_bernoulli,ensemble + kappa=1.0,200,18,900018,140.54000000000002
+small_bernoulli,ensemble + kappa=1.0,200,19,900019,158.43999999999997
+small_bernoulli,ensemble + kappa=1.0,200,20,900020,165.84
+small_bernoulli,ensemble + kappa=1.0,200,21,900021,173.29000000000002
+small_bernoulli,ensemble + kappa=1.0,200,22,900022,155.44
+small_bernoulli,ensemble + kappa=1.0,200,23,900023,193.16
+small_bernoulli,ensemble + kappa=1.0,200,24,900024,158.3
+small_bernoulli,ensemble + kappa=1.0,200,25,900025,162.95999999999998
+small_bernoulli,ensemble + kappa=1.0,200,26,900026,167.16
+small_bernoulli,ensemble + kappa=1.0,200,27,900027,157.13
+small_bernoulli,ensemble + kappa=1.0,200,28,900028,307.84000000000003
+small_bernoulli,ensemble + kappa=1.0,200,29,900029,149.64000000000001
+small_bernoulli,ensemble + kappa=1.0,200,30,900030,158.74
+small_bernoulli,ensemble + kappa=1.0,200,31,900031,175.98999999999998
+small_bernoulli,ensemble + kappa=1.0,200,32,900032,156.26
+small_bernoulli,ensemble + kappa=1.0,200,33,900033,173.19
+small_bernoulli,ensemble + kappa=1.0,200,34,900034,183.95999999999998
+small_bernoulli,ensemble + kappa=1.0,200,35,900035,175.13
+small_bernoulli,ensemble + kappa=1.0,200,36,900036,159.74
+small_bernoulli,ensemble + kappa=1.0,200,37,900037,146.94
+small_bernoulli,ensemble + kappa=1.0,200,38,900038,192.32
+small_bernoulli,ensemble + kappa=1.0,200,39,900039,148.24
+small_bernoulli,ensemble + kappa=1.0,200,40,900040,141.38000000000002
+small_bernoulli,ensemble + kappa=1.0,200,41,900041,153.59
+small_bernoulli,ensemble + kappa=1.0,200,42,900042,146.63
+small_bernoulli,ensemble + kappa=1.0,200,43,900043,187.94
+small_bernoulli,ensemble + kappa=1.0,200,44,900044,159.70000000000002
+small_bernoulli,ensemble + kappa=1.0,200,45,900045,152.29
+small_bernoulli,ensemble + kappa=1.0,200,46,900046,140.41
+small_bernoulli,ensemble + kappa=1.0,200,47,900047,174.44
+small_bernoulli,ensemble + kappa=1.0,200,48,900048,155.34
+small_bernoulli,ensemble + kappa=1.0,200,49,900049,151.44
+small_bernoulli,ensemble + kappa=1.0,200,50,900050,138.78
+small_bernoulli,ensemble + kappa=1.0,200,51,900051,180.09
+small_bernoulli,ensemble + kappa=1.0,200,52,900052,143.38
+small_bernoulli,ensemble + kappa=1.0,200,53,900053,164.93
+small_bernoulli,ensemble + kappa=1.0,200,54,900054,195.54
+small_bernoulli,ensemble + kappa=1.0,200,55,900055,151.84
+small_bernoulli,ensemble + kappa=1.0,200,56,900056,347.74
+small_bernoulli,ensemble + kappa=1.0,200,57,900057,143.54
+small_bernoulli,ensemble + kappa=1.0,200,58,900058,150.14
+small_bernoulli,ensemble + kappa=1.0,200,59,900059,163.85999999999999
+small_bernoulli,ensemble + kappa=1.0,200,60,900060,161.24
+small_bernoulli,ensemble + kappa=1.0,200,61,900061,185.44
+small_bernoulli,ensemble + kappa=1.0,200,62,900062,186.24
+small_bernoulli,ensemble + kappa=1.0,200,63,900063,147.83999999999997
+small_bernoulli,ensemble + kappa=1.0,200,64,900064,162.56
+small_bernoulli,ensemble + kappa=1.0,200,65,900065,142.18
+small_bernoulli,ensemble + kappa=1.0,200,66,900066,139.93999999999997
+small_bernoulli,ensemble + kappa=1.0,200,67,900067,191.51999999999998
+small_bernoulli,ensemble + kappa=1.0,200,68,900068,143.66
+small_bernoulli,ensemble + kappa=1.0,200,69,900069,149.44
+small_bernoulli,ensemble + kappa=1.0,200,70,900070,154.64
+small_bernoulli,ensemble + kappa=1.0,200,71,900071,147.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,72,900072,144.35999999999999
+small_bernoulli,ensemble + kappa=1.0,200,73,900073,184.44
+small_bernoulli,ensemble + kappa=1.0,200,74,900074,141.80999999999997
+small_bernoulli,ensemble + kappa=1.0,200,75,900075,171.95999999999998
+small_bernoulli,ensemble + kappa=1.0,200,76,900076,186.54
+small_bernoulli,ensemble + kappa=1.0,200,77,900077,165.74
+small_bernoulli,ensemble + kappa=1.0,200,78,900078,152.19
+small_bernoulli,ensemble + kappa=1.0,200,79,900079,306.44
+small_bernoulli,ensemble + kappa=1.0,200,80,900080,150.34
+small_bernoulli,ensemble + kappa=1.0,200,81,900081,170.72
+small_bernoulli,ensemble + kappa=1.0,200,82,900082,166.7
+small_bernoulli,ensemble + kappa=1.0,200,83,900083,159.57999999999998
+small_bernoulli,ensemble + kappa=1.0,200,84,900084,156.44
+small_bernoulli,ensemble + kappa=1.0,200,85,900085,158.4
+small_bernoulli,ensemble + kappa=1.0,200,86,900086,161.89
+small_bernoulli,ensemble + kappa=1.0,200,87,900087,149.54
+small_bernoulli,ensemble + kappa=1.0,200,88,900088,175.93
+small_bernoulli,ensemble + kappa=1.0,200,89,900089,157.14000000000001
+small_bernoulli,ensemble + kappa=1.0,200,90,900090,379.45
+small_bernoulli,ensemble + kappa=1.0,200,91,900091,149.73999999999998
+small_bernoulli,ensemble + kappa=1.0,200,92,900092,149.14
+small_bernoulli,ensemble + kappa=1.0,200,93,900093,139.64
+small_bernoulli,ensemble + kappa=1.0,200,94,900094,195.45999999999998
+small_bernoulli,ensemble + kappa=1.0,200,95,900095,142.80999999999997
+small_bernoulli,ensemble + kappa=1.0,200,96,900096,145.64
+small_bernoulli,ensemble + kappa=1.0,200,97,900097,185.04000000000002
+small_bernoulli,ensemble + kappa=1.0,200,98,900098,143.29
+small_bernoulli,ensemble + kappa=1.0,200,99,900099,175.93
+small_bernoulli,ensemble + kappa=1.0,200,100,900100,181.26
+small_bernoulli,ensemble + kappa=1.0,200,101,900101,141.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,102,900102,158.44
+small_bernoulli,ensemble + kappa=1.0,200,103,900103,174.16
+small_bernoulli,ensemble + kappa=1.0,200,104,900104,163.64000000000001
+small_bernoulli,ensemble + kappa=1.0,200,105,900105,194.45999999999998
+small_bernoulli,ensemble + kappa=1.0,200,106,900106,155.03
+small_bernoulli,ensemble + kappa=1.0,200,107,900107,136.34
+small_bernoulli,ensemble + kappa=1.0,200,108,900108,136.74
+small_bernoulli,ensemble + kappa=1.0,200,109,900109,177.44
+small_bernoulli,ensemble + kappa=1.0,200,110,900110,158.93
+small_bernoulli,ensemble + kappa=1.0,200,111,900111,173.54
+small_bernoulli,ensemble + kappa=1.0,200,112,900112,141.14
+small_bernoulli,ensemble + kappa=1.0,200,113,900113,166.94
+small_bernoulli,ensemble + kappa=1.0,200,114,900114,176.73
+small_bernoulli,ensemble + kappa=1.0,200,115,900115,184.24
+small_bernoulli,ensemble + kappa=1.0,200,116,900116,175.74
+small_bernoulli,ensemble + kappa=1.0,200,117,900117,164.64
+small_bernoulli,ensemble + kappa=1.0,200,118,900118,186.14000000000001
+small_bernoulli,ensemble + kappa=1.0,200,119,900119,173.19
+small_bernoulli,ensemble + kappa=1.0,200,120,900120,177.94
+small_bernoulli,ensemble + kappa=1.0,200,121,900121,168.84
+small_bernoulli,ensemble + kappa=1.0,200,122,900122,186.54
+small_bernoulli,ensemble + kappa=1.0,200,123,900123,145.04
+small_bernoulli,ensemble + kappa=1.0,200,124,900124,138.04
+small_bernoulli,ensemble + kappa=1.0,200,125,900125,137.64000000000001
+small_bernoulli,ensemble + kappa=1.0,200,126,900126,144.14
+small_bernoulli,ensemble + kappa=1.0,200,127,900127,140.10999999999999
+small_bernoulli,ensemble + kappa=1.0,200,128,900128,192.82999999999998
+small_bernoulli,ensemble + kappa=1.0,200,129,900129,137.64
+small_bernoulli,ensemble + kappa=1.0,200,130,900130,177.14
+small_bernoulli,ensemble + kappa=1.0,200,131,900131,189.69
+small_bernoulli,ensemble + kappa=1.0,200,132,900132,156.94
+small_bernoulli,ensemble + kappa=1.0,200,133,900133,146.64
+small_bernoulli,ensemble + kappa=1.0,200,134,900134,169.24
+small_bernoulli,ensemble + kappa=1.0,200,135,900135,166.24
+small_bernoulli,ensemble + kappa=1.0,200,136,900136,168.44
+small_bernoulli,ensemble + kappa=1.0,200,137,900137,185.54000000000002
+small_bernoulli,ensemble + kappa=1.0,200,138,900138,164.34
+small_bernoulli,ensemble + kappa=1.0,200,139,900139,175.46
+small_bernoulli,ensemble + kappa=1.0,200,140,900140,184.5
+small_bernoulli,ensemble + kappa=1.0,200,141,900141,157.44
+small_bernoulli,ensemble + kappa=1.0,200,142,900142,157.14
+small_bernoulli,ensemble + kappa=1.0,200,143,900143,176.23000000000002
+small_bernoulli,ensemble + kappa=1.0,200,144,900144,166.64
+small_bernoulli,ensemble + kappa=1.0,200,145,900145,190.95999999999998
+small_bernoulli,ensemble + kappa=1.0,200,146,900146,141.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,147,900147,147.52999999999997
+small_bernoulli,ensemble + kappa=1.0,200,148,900148,156.14
+small_bernoulli,ensemble + kappa=1.0,200,149,900149,157.4
+small_bernoulli,ensemble + kappa=1.0,200,150,900150,160.14
+small_bernoulli,ensemble + kappa=1.0,200,151,900151,142.90999999999997
+small_bernoulli,ensemble + kappa=1.0,200,152,900152,157.54
+small_bernoulli,ensemble + kappa=1.0,200,153,900153,187.83999999999997
+small_bernoulli,ensemble + kappa=1.0,200,154,900154,157.93999999999997
+small_bernoulli,ensemble + kappa=1.0,200,155,900155,158.5
+small_bernoulli,ensemble + kappa=1.0,200,156,900156,157.14
+small_bernoulli,ensemble + kappa=1.0,200,157,900157,174.54
+small_bernoulli,ensemble + kappa=1.0,200,158,900158,143.60999999999999
+small_bernoulli,ensemble + kappa=1.0,200,159,900159,184.45999999999998
+small_bernoulli,ensemble + kappa=1.0,200,160,900160,175.13
+small_bernoulli,ensemble + kappa=1.0,200,161,900161,140.64
+small_bernoulli,ensemble + kappa=1.0,200,162,900162,167.14
+small_bernoulli,ensemble + kappa=1.0,200,163,900163,142.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,164,900164,359.6
+small_bernoulli,ensemble + kappa=1.0,200,165,900165,158.21
+small_bernoulli,ensemble + kappa=1.0,200,166,900166,149.54
+small_bernoulli,ensemble + kappa=1.0,200,167,900167,175.85999999999999
+small_bernoulli,ensemble + kappa=1.0,200,168,900168,159.76
+small_bernoulli,ensemble + kappa=1.0,200,169,900169,139.44
+small_bernoulli,ensemble + kappa=1.0,200,170,900170,143.80999999999997
+small_bernoulli,ensemble + kappa=1.0,200,171,900171,172.89000000000001
+small_bernoulli,ensemble + kappa=1.0,200,172,900172,155.13
+small_bernoulli,ensemble + kappa=1.0,200,173,900173,182.16
+small_bernoulli,ensemble + kappa=1.0,200,174,900174,154.59
+small_bernoulli,ensemble + kappa=1.0,200,175,900175,156.43
+small_bernoulli,ensemble + kappa=1.0,200,176,900176,137.64000000000001
+small_bernoulli,ensemble + kappa=1.0,200,177,900177,164.94
+small_bernoulli,ensemble + kappa=1.0,200,178,900178,163.73999999999998
+small_bernoulli,ensemble + kappa=1.0,200,179,900179,171.79
+small_bernoulli,ensemble + kappa=1.0,200,180,900180,149.64
+small_bernoulli,ensemble + kappa=1.0,200,181,900181,140.54
+small_bernoulli,ensemble + kappa=1.0,200,182,900182,178.6
+small_bernoulli,ensemble + kappa=1.0,200,183,900183,161.07999999999998
+small_bernoulli,ensemble + kappa=1.0,200,184,900184,156.32999999999998
+small_bernoulli,ensemble + kappa=1.0,200,185,900185,182.26
+small_bernoulli,ensemble + kappa=1.0,200,186,900186,168.44
+small_bernoulli,ensemble + kappa=1.0,200,187,900187,165.5
+small_bernoulli,ensemble + kappa=1.0,200,188,900188,193.11999999999998
+small_bernoulli,ensemble + kappa=1.0,200,189,900189,139.94
+small_bernoulli,ensemble + kappa=1.0,200,190,900190,156.34
+small_bernoulli,ensemble + kappa=1.0,200,191,900191,177.34
+small_bernoulli,ensemble + kappa=1.0,200,192,900192,154.26
+small_bernoulli,ensemble + kappa=1.0,200,193,900193,159.84
+small_bernoulli,ensemble + kappa=1.0,200,194,900194,138.34000000000003
+small_bernoulli,ensemble + kappa=1.0,200,195,900195,137.93999999999997
+small_bernoulli,ensemble + kappa=1.0,200,196,900196,175.23999999999998
+small_bernoulli,ensemble + kappa=1.0,200,197,900197,147.54
+small_bernoulli,ensemble + kappa=1.0,200,198,900198,138.64
+small_bernoulli,ensemble + kappa=1.0,200,199,900199,138.71
+small_bernoulli,ensemble + kappa=1.0,200,200,900200,174.64
+small_bernoulli,ensemble + kappa=1.0,200,201,900201,166.3
+small_bernoulli,ensemble + kappa=1.0,200,202,900202,157.82999999999998
+small_bernoulli,ensemble + kappa=1.0,200,203,900203,155.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,204,900204,145.04
+small_bernoulli,ensemble + kappa=1.0,200,205,900205,175.14
+small_bernoulli,ensemble + kappa=1.0,200,206,900206,148.54000000000002
+small_bernoulli,ensemble + kappa=1.0,200,207,900207,139.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,208,900208,144.34
+small_bernoulli,ensemble + kappa=1.0,200,209,900209,143.70999999999998
+small_bernoulli,ensemble + kappa=1.0,200,210,900210,150.23999999999998
+small_bernoulli,ensemble + kappa=1.0,200,211,900211,137.33999999999997
+small_bernoulli,ensemble + kappa=1.0,200,212,900212,154.89000000000001
+small_bernoulli,ensemble + kappa=1.0,200,213,900213,170.98999999999998
+small_bernoulli,ensemble + kappa=1.0,200,214,900214,148.1
+small_bernoulli,ensemble + kappa=1.0,200,215,900215,162.79
+small_bernoulli,ensemble + kappa=1.0,200,216,900216,136.54
+small_bernoulli,ensemble + kappa=1.0,200,217,900217,214.64000000000004
+small_bernoulli,ensemble + kappa=1.0,200,218,900218,192.94
+small_bernoulli,ensemble + kappa=1.0,200,219,900219,148.16
+small_bernoulli,ensemble + kappa=1.0,200,220,900220,192.12
+small_bernoulli,ensemble + kappa=1.0,200,221,900221,183.32999999999998
+small_bernoulli,ensemble + kappa=1.0,200,222,900222,148.14
+small_bernoulli,ensemble + kappa=1.0,200,223,900223,145.45999999999998
+small_bernoulli,ensemble + kappa=1.0,200,224,900224,187.60000000000002
+small_bernoulli,ensemble + kappa=1.0,200,225,900225,162.94
+small_bernoulli,ensemble + kappa=1.0,200,226,900226,157.74
+small_bernoulli,ensemble + kappa=1.0,200,227,900227,150.23999999999998
+small_bernoulli,ensemble + kappa=1.0,200,228,900228,168.24
+small_bernoulli,ensemble + kappa=1.0,200,229,900229,144.64
+small_bernoulli,ensemble + kappa=1.0,200,230,900230,175.24
+small_bernoulli,ensemble + kappa=1.0,200,231,900231,164.16
+small_bernoulli,ensemble + kappa=1.0,200,232,900232,143.50999999999996
+small_bernoulli,ensemble + kappa=1.0,200,233,900233,144.40999999999997
+small_bernoulli,ensemble + kappa=1.0,200,234,900234,214.14
+small_bernoulli,ensemble + kappa=1.0,200,235,900235,166.9
+small_bernoulli,ensemble + kappa=1.0,200,236,900236,179.8
+small_bernoulli,ensemble + kappa=1.0,200,237,900237,154.94000000000003
+small_bernoulli,ensemble + kappa=1.0,200,238,900238,166.9
+small_bernoulli,ensemble + kappa=1.0,200,239,900239,175.96
+small_bernoulli,ensemble + kappa=1.0,200,240,900240,164.44
+small_bernoulli,ensemble + kappa=1.0,200,241,900241,154.43
+small_bernoulli,ensemble + kappa=1.0,200,242,900242,175.04000000000002
+small_bernoulli,ensemble + kappa=1.0,200,243,900243,164.76
+small_bernoulli,ensemble + kappa=1.0,200,244,900244,149.14
+small_bernoulli,ensemble + kappa=1.0,200,245,900245,158.03
+small_bernoulli,ensemble + kappa=1.0,200,246,900246,151.94
+small_bernoulli,ensemble + kappa=1.0,200,247,900247,153.03999999999996
+small_bernoulli,ensemble + kappa=1.0,200,248,900248,142.14
+small_bernoulli,ensemble + kappa=1.0,200,249,900249,147.74
+small_bernoulli,single (baseline),500,0,900000,153.23999999999998
+small_bernoulli,single (baseline),500,1,900001,200.93999999999997
+small_bernoulli,single (baseline),500,2,900002,162.93999999999997
+small_bernoulli,single (baseline),500,3,900003,148.64
+small_bernoulli,single (baseline),500,4,900004,199.38999999999996
+small_bernoulli,single (baseline),500,5,900005,156.44
+small_bernoulli,single (baseline),500,6,900006,161.34
+small_bernoulli,single (baseline),500,7,900007,209.84
+small_bernoulli,single (baseline),500,8,900008,164.93
+small_bernoulli,single (baseline),500,9,900009,165.34
+small_bernoulli,single (baseline),500,10,900010,161.46
+small_bernoulli,single (baseline),500,11,900011,188.94
+small_bernoulli,single (baseline),500,12,900012,180.54
+small_bernoulli,single (baseline),500,13,900013,163.33999999999997
+small_bernoulli,single (baseline),500,14,900014,180.84
+small_bernoulli,single (baseline),500,15,900015,210.94
+small_bernoulli,single (baseline),500,16,900016,179.04
+small_bernoulli,single (baseline),500,17,900017,179.74
+small_bernoulli,single (baseline),500,18,900018,146.14
+small_bernoulli,single (baseline),500,19,900019,163.54
+small_bernoulli,single (baseline),500,20,900020,183.14000000000001
+small_bernoulli,single (baseline),500,21,900021,173.29
+small_bernoulli,single (baseline),500,22,900022,158.33999999999997
+small_bernoulli,single (baseline),500,23,900023,229.34
+small_bernoulli,single (baseline),500,24,900024,164.8
+small_bernoulli,single (baseline),500,25,900025,188.34
+small_bernoulli,single (baseline),500,26,900026,187.14000000000001
+small_bernoulli,single (baseline),500,27,900027,182.54
+small_bernoulli,single (baseline),500,28,900028,153.84
+small_bernoulli,single (baseline),500,29,900029,144.23999999999998
+small_bernoulli,single (baseline),500,30,900030,163.64
+small_bernoulli,single (baseline),500,31,900031,198.64
+small_bernoulli,single (baseline),500,32,900032,162.06
+small_bernoulli,single (baseline),500,33,900033,168.19000000000003
+small_bernoulli,single (baseline),500,34,900034,196.54000000000002
+small_bernoulli,single (baseline),500,35,900035,208.84
+small_bernoulli,single (baseline),500,36,900036,163.23999999999998
+small_bernoulli,single (baseline),500,37,900037,141.94
+small_bernoulli,single (baseline),500,38,900038,210.02
+small_bernoulli,single (baseline),500,39,900039,154.23999999999998
+small_bernoulli,single (baseline),500,40,900040,147.88
+small_bernoulli,single (baseline),500,41,900041,160.29
+small_bernoulli,single (baseline),500,42,900042,171.14
+small_bernoulli,single (baseline),500,43,900043,183.14000000000001
+small_bernoulli,single (baseline),500,44,900044,172.54
+small_bernoulli,single (baseline),500,45,900045,194.93999999999997
+small_bernoulli,single (baseline),500,46,900046,138.80999999999997
+small_bernoulli,single (baseline),500,47,900047,170.64
+small_bernoulli,single (baseline),500,48,900048,183.14000000000001
+small_bernoulli,single (baseline),500,49,900049,147.64
+small_bernoulli,single (baseline),500,50,900050,147.98
+small_bernoulli,single (baseline),500,51,900051,205.24
+small_bernoulli,single (baseline),500,52,900052,151.38
+small_bernoulli,single (baseline),500,53,900053,177.34
+small_bernoulli,single (baseline),500,54,900054,202.73999999999998
+small_bernoulli,single (baseline),500,55,900055,145.44
+small_bernoulli,single (baseline),500,56,900056,161.23999999999998
+small_bernoulli,single (baseline),500,57,900057,149.73999999999998
+small_bernoulli,single (baseline),500,58,900058,144.04000000000002
+small_bernoulli,single (baseline),500,59,900059,175.34
+small_bernoulli,single (baseline),500,60,900060,155.34
+small_bernoulli,single (baseline),500,61,900061,187.64
+small_bernoulli,single (baseline),500,62,900062,188.94
+small_bernoulli,single (baseline),500,63,900063,175.14
+small_bernoulli,single (baseline),500,64,900064,207.94
+small_bernoulli,single (baseline),500,65,900065,148.88
+small_bernoulli,single (baseline),500,66,900066,146.44
+small_bernoulli,single (baseline),500,67,900067,212.54000000000002
+small_bernoulli,single (baseline),500,68,900068,169.34
+small_bernoulli,single (baseline),500,69,900069,154.34
+small_bernoulli,single (baseline),500,70,900070,151.94
+small_bernoulli,single (baseline),500,71,900071,143.04
+small_bernoulli,single (baseline),500,72,900072,169.54
+small_bernoulli,single (baseline),500,73,900073,190.04
+small_bernoulli,single (baseline),500,74,900074,148.70999999999998
+small_bernoulli,single (baseline),500,75,900075,169.26000000000002
+small_bernoulli,single (baseline),500,76,900076,193.73999999999998
+small_bernoulli,single (baseline),500,77,900077,173.14000000000001
+small_bernoulli,single (baseline),500,78,900078,196.84
+small_bernoulli,single (baseline),500,79,900079,145.93999999999997
+small_bernoulli,single (baseline),500,80,900080,144.44
+small_bernoulli,single (baseline),500,81,900081,167.11999999999998
+small_bernoulli,single (baseline),500,82,900082,172.24
+small_bernoulli,single (baseline),500,83,900083,138.88
+small_bernoulli,single (baseline),500,84,900084,173.94
+small_bernoulli,single (baseline),500,85,900085,165.8
+small_bernoulli,single (baseline),500,86,900086,200.68999999999997
+small_bernoulli,single (baseline),500,87,900087,145.44
+small_bernoulli,single (baseline),500,88,900088,172.33000000000004
+small_bernoulli,single (baseline),500,89,900089,172.14
+small_bernoulli,single (baseline),500,90,900090,185.55000000000004
+small_bernoulli,single (baseline),500,91,900091,155.04
+small_bernoulli,single (baseline),500,92,900092,156.73999999999998
+small_bernoulli,single (baseline),500,93,900093,145.44
+small_bernoulli,single (baseline),500,94,900094,189.35999999999999
+small_bernoulli,single (baseline),500,95,900095,138.70999999999998
+small_bernoulli,single (baseline),500,96,900096,143.14
+small_bernoulli,single (baseline),500,97,900097,182.34
+small_bernoulli,single (baseline),500,98,900098,165.94
+small_bernoulli,single (baseline),500,99,900099,172.33000000000004
+small_bernoulli,single (baseline),500,100,900100,179.05999999999997
+small_bernoulli,single (baseline),500,101,900101,136.14
+small_bernoulli,single (baseline),500,102,900102,166.73999999999998
+small_bernoulli,single (baseline),500,103,900103,175.34
+small_bernoulli,single (baseline),500,104,900104,172.64
+small_bernoulli,single (baseline),500,105,900105,188.35999999999999
+small_bernoulli,single (baseline),500,106,900106,179.94
+small_bernoulli,single (baseline),500,107,900107,143.93999999999997
+small_bernoulli,single (baseline),500,108,900108,155.14
+small_bernoulli,single (baseline),500,109,900109,171.34
+small_bernoulli,single (baseline),500,110,900110,149.54
+small_bernoulli,single (baseline),500,111,900111,159.44
+small_bernoulli,single (baseline),500,112,900112,143.73999999999998
+small_bernoulli,single (baseline),500,113,900113,163.14
+small_bernoulli,single (baseline),500,114,900114,177.63
+small_bernoulli,single (baseline),500,115,900115,192.34
+small_bernoulli,single (baseline),500,116,900116,171.24
+small_bernoulli,single (baseline),500,117,900117,183.94
+small_bernoulli,single (baseline),500,118,900118,182.73999999999998
+small_bernoulli,single (baseline),500,119,900119,173.39
+small_bernoulli,single (baseline),500,120,900120,184.14000000000001
+small_bernoulli,single (baseline),500,121,900121,163.14
+small_bernoulli,single (baseline),500,122,900122,194.14
+small_bernoulli,single (baseline),500,123,900123,152.64
+small_bernoulli,single (baseline),500,124,900124,153.04
+small_bernoulli,single (baseline),500,125,900125,157.14
+small_bernoulli,single (baseline),500,126,900126,138.23999999999998
+small_bernoulli,single (baseline),500,127,900127,148.51
+small_bernoulli,single (baseline),500,128,900128,190.13000000000005
+small_bernoulli,single (baseline),500,129,900129,144.73999999999998
+small_bernoulli,single (baseline),500,130,900130,173.34
+small_bernoulli,single (baseline),500,131,900131,186.99000000000004
+small_bernoulli,single (baseline),500,132,900132,165.44
+small_bernoulli,single (baseline),500,133,900133,156.73999999999998
+small_bernoulli,single (baseline),500,134,900134,160.44
+small_bernoulli,single (baseline),500,135,900135,184.64
+small_bernoulli,single (baseline),500,136,900136,171.44
+small_bernoulli,single (baseline),500,137,900137,203.94
+small_bernoulli,single (baseline),500,138,900138,162.34
+small_bernoulli,single (baseline),500,139,900139,200.14000000000001
+small_bernoulli,single (baseline),500,140,900140,200.73999999999998
+small_bernoulli,single (baseline),500,141,900141,163.04000000000002
+small_bernoulli,single (baseline),500,142,900142,174.14000000000001
+small_bernoulli,single (baseline),500,143,900143,179.24
+small_bernoulli,single (baseline),500,144,900144,182.54
+small_bernoulli,single (baseline),500,145,900145,214.54000000000002
+small_bernoulli,single (baseline),500,146,900146,136.14
+small_bernoulli,single (baseline),500,147,900147,154.93
+small_bernoulli,single (baseline),500,148,900148,172.94
+small_bernoulli,single (baseline),500,149,900149,163.20000000000002
+small_bernoulli,single (baseline),500,150,900150,153.34
+small_bernoulli,single (baseline),500,151,900151,148.20999999999998
+small_bernoulli,single (baseline),500,152,900152,163.33999999999997
+small_bernoulli,single (baseline),500,153,900153,193.64
+small_bernoulli,single (baseline),500,154,900154,176.93999999999997
+small_bernoulli,single (baseline),500,155,900155,162.84
+small_bernoulli,single (baseline),500,156,900156,174.14
+small_bernoulli,single (baseline),500,157,900157,171.64
+small_bernoulli,single (baseline),500,158,900158,149.80999999999997
+small_bernoulli,single (baseline),500,159,900159,197.73999999999998
+small_bernoulli,single (baseline),500,160,900160,170.43
+small_bernoulli,single (baseline),500,161,900161,139.04
+small_bernoulli,single (baseline),500,162,900162,161.04
+small_bernoulli,single (baseline),500,163,900163,136.94
+small_bernoulli,single (baseline),500,164,900164,171.84
+small_bernoulli,single (baseline),500,165,900165,168.30999999999997
+small_bernoulli,single (baseline),500,166,900166,146.14
+small_bernoulli,single (baseline),500,167,900167,176.34
+small_bernoulli,single (baseline),500,168,900168,238.83999999999997
+small_bernoulli,single (baseline),500,169,900169,158.94
+small_bernoulli,single (baseline),500,170,900170,147.30999999999997
+small_bernoulli,single (baseline),500,171,900171,216.84
+small_bernoulli,single (baseline),500,172,900172,191.54000000000002
+small_bernoulli,single (baseline),500,173,900173,197.24
+small_bernoulli,single (baseline),500,174,900174,161.29
+small_bernoulli,single (baseline),500,175,900175,170.84
+small_bernoulli,single (baseline),500,176,900176,141.64
+small_bernoulli,single (baseline),500,177,900177,192.94
+small_bernoulli,single (baseline),500,178,900178,160.54
+small_bernoulli,single (baseline),500,179,900179,167.48999999999998
+small_bernoulli,single (baseline),500,180,900180,155.93999999999997
+small_bernoulli,single (baseline),500,181,900181,159.34
+small_bernoulli,single (baseline),500,182,900182,183.64
+small_bernoulli,single (baseline),500,183,900183,138.98
+small_bernoulli,single (baseline),500,184,900184,169.84
+small_bernoulli,single (baseline),500,185,900185,199.75999999999996
+small_bernoulli,single (baseline),500,186,900186,164.84
+small_bernoulli,single (baseline),500,187,900187,169.64000000000001
+small_bernoulli,single (baseline),500,188,900188,187.92
+small_bernoulli,single (baseline),500,189,900189,134.93999999999997
+small_bernoulli,single (baseline),500,190,900190,172.44
+small_bernoulli,single (baseline),500,191,900191,182.93999999999997
+small_bernoulli,single (baseline),500,192,900192,178.94
+small_bernoulli,single (baseline),500,193,900193,178.63999999999996
+small_bernoulli,single (baseline),500,194,900194,144.14
+small_bernoulli,single (baseline),500,195,900195,151.54
+small_bernoulli,single (baseline),500,196,900196,194.23999999999998
+small_bernoulli,single (baseline),500,197,900197,156.23999999999998
+small_bernoulli,single (baseline),500,198,900198,145.14
+small_bernoulli,single (baseline),500,199,900199,148.10999999999996
+small_bernoulli,single (baseline),500,200,900200,169.04
+small_bernoulli,single (baseline),500,201,900201,180.34
+small_bernoulli,single (baseline),500,202,900202,179.14
+small_bernoulli,single (baseline),500,203,900203,162.54
+small_bernoulli,single (baseline),500,204,900204,150.14
+small_bernoulli,single (baseline),500,205,900205,181.44
+small_bernoulli,single (baseline),500,206,900206,166.94
+small_bernoulli,single (baseline),500,207,900207,145.34
+small_bernoulli,single (baseline),500,208,900208,136.14
+small_bernoulli,single (baseline),500,209,900209,137.60999999999999
+small_bernoulli,single (baseline),500,210,900210,143.64
+small_bernoulli,single (baseline),500,211,900211,144.04
+small_bernoulli,single (baseline),500,212,900212,160.29
+small_bernoulli,single (baseline),500,213,900213,204.44
+small_bernoulli,single (baseline),500,214,900214,175.34
+small_bernoulli,single (baseline),500,215,900215,159.19000000000003
+small_bernoulli,single (baseline),500,216,900216,154.93999999999997
+small_bernoulli,single (baseline),500,217,900217,231.43999999999997
+small_bernoulli,single (baseline),500,218,900218,199.44
+small_bernoulli,single (baseline),500,219,900219,161.64000000000001
+small_bernoulli,single (baseline),500,220,900220,210.02
+small_bernoulli,single (baseline),500,221,900221,197.54
+small_bernoulli,single (baseline),500,222,900222,134.44
+small_bernoulli,single (baseline),500,223,900223,158.94
+small_bernoulli,single (baseline),500,224,900224,213.04
+small_bernoulli,single (baseline),500,225,900225,153.33999999999997
+small_bernoulli,single (baseline),500,226,900226,161.04
+small_bernoulli,single (baseline),500,227,900227,156.23999999999998
+small_bernoulli,single (baseline),500,228,900228,170.94
+small_bernoulli,single (baseline),500,229,900229,152.94
+small_bernoulli,single (baseline),500,230,900230,192.94
+small_bernoulli,single (baseline),500,231,900231,161.26000000000002
+small_bernoulli,single (baseline),500,232,900232,149.70999999999998
+small_bernoulli,single (baseline),500,233,900233,139.20999999999998
+small_bernoulli,single (baseline),500,234,900234,222.64
+small_bernoulli,single (baseline),500,235,900235,158.64000000000001
+small_bernoulli,single (baseline),500,236,900236,170.24
+small_bernoulli,single (baseline),500,237,900237,153.64
+small_bernoulli,single (baseline),500,238,900238,184.8
+small_bernoulli,single (baseline),500,239,900239,181.05999999999997
+small_bernoulli,single (baseline),500,240,900240,192.24
+small_bernoulli,single (baseline),500,241,900241,167.74
+small_bernoulli,single (baseline),500,242,900242,180.84
+small_bernoulli,single (baseline),500,243,900243,188.34
+small_bernoulli,single (baseline),500,244,900244,166.14
+small_bernoulli,single (baseline),500,245,900245,165.43
+small_bernoulli,single (baseline),500,246,900246,134.34
+small_bernoulli,single (baseline),500,247,900247,157.23999999999998
+small_bernoulli,single (baseline),500,248,900248,147.74
+small_bernoulli,single (baseline),500,249,900249,163.14
+small_bernoulli,ensemble mean (K=3),500,0,900000,161.5
+small_bernoulli,ensemble mean (K=3),500,1,900001,199.46
+small_bernoulli,ensemble mean (K=3),500,2,900002,170.47
+small_bernoulli,ensemble mean (K=3),500,3,900003,177.57
+small_bernoulli,ensemble mean (K=3),500,4,900004,196.98999999999998
+small_bernoulli,ensemble mean (K=3),500,5,900005,182.73999999999998
+small_bernoulli,ensemble mean (K=3),500,6,900006,179.0
+small_bernoulli,ensemble mean (K=3),500,7,900007,200.23
+small_bernoulli,ensemble mean (K=3),500,8,900008,180.73
+small_bernoulli,ensemble mean (K=3),500,9,900009,173.2
+small_bernoulli,ensemble mean (K=3),500,10,900010,169.16
+small_bernoulli,ensemble mean (K=3),500,11,900011,169.26
+small_bernoulli,ensemble mean (K=3),500,12,900012,167.73
+small_bernoulli,ensemble mean (K=3),500,13,900013,180.47
+small_bernoulli,ensemble mean (K=3),500,14,900014,166.73
+small_bernoulli,ensemble mean (K=3),500,15,900015,200.62999999999997
+small_bernoulli,ensemble mean (K=3),500,16,900016,187.73
+small_bernoulli,ensemble mean (K=3),500,17,900017,177.73
+small_bernoulli,ensemble mean (K=3),500,18,900018,164.67
+small_bernoulli,ensemble mean (K=3),500,19,900019,185.07
+small_bernoulli,ensemble mean (K=3),500,20,900020,182.2
+small_bernoulli,ensemble mean (K=3),500,21,900021,184.59
+small_bernoulli,ensemble mean (K=3),500,22,900022,160.8
+small_bernoulli,ensemble mean (K=3),500,23,900023,196.85999999999999
+small_bernoulli,ensemble mean (K=3),500,24,900024,168.70000000000002
+small_bernoulli,ensemble mean (K=3),500,25,900025,176.46
+small_bernoulli,ensemble mean (K=3),500,26,900026,181.16
+small_bernoulli,ensemble mean (K=3),500,27,900027,167.53
+small_bernoulli,ensemble mean (K=3),500,28,900028,160.07
+small_bernoulli,ensemble mean (K=3),500,29,900029,174.26999999999998
+small_bernoulli,ensemble mean (K=3),500,30,900030,171.0
+small_bernoulli,ensemble mean (K=3),500,31,900031,190.89
+small_bernoulli,ensemble mean (K=3),500,32,900032,168.95999999999998
+small_bernoulli,ensemble mean (K=3),500,33,900033,187.59
+small_bernoulli,ensemble mean (K=3),500,34,900034,208.95999999999998
+small_bernoulli,ensemble mean (K=3),500,35,900035,199.42999999999998
+small_bernoulli,ensemble mean (K=3),500,36,900036,174.7
+small_bernoulli,ensemble mean (K=3),500,37,900037,160.97
+small_bernoulli,ensemble mean (K=3),500,38,900038,206.52
+small_bernoulli,ensemble mean (K=3),500,39,900039,162.26999999999998
+small_bernoulli,ensemble mean (K=3),500,40,900040,166.87999999999997
+small_bernoulli,ensemble mean (K=3),500,41,900041,165.09
+small_bernoulli,ensemble mean (K=3),500,42,900042,169.83
+small_bernoulli,ensemble mean (K=3),500,43,900043,191.0
+small_bernoulli,ensemble mean (K=3),500,44,900044,169.8
+small_bernoulli,ensemble mean (K=3),500,45,900045,167.19
+small_bernoulli,ensemble mean (K=3),500,46,900046,166.10999999999999
+small_bernoulli,ensemble mean (K=3),500,47,900047,178.4
+small_bernoulli,ensemble mean (K=3),500,48,900048,192.8
+small_bernoulli,ensemble mean (K=3),500,49,900049,174.47
+small_bernoulli,ensemble mean (K=3),500,50,900050,166.27999999999997
+small_bernoulli,ensemble mean (K=3),500,51,900051,196.58999999999997
+small_bernoulli,ensemble mean (K=3),500,52,900052,176.38
+small_bernoulli,ensemble mean (K=3),500,53,900053,178.23
+small_bernoulli,ensemble mean (K=3),500,54,900054,190.62999999999997
+small_bernoulli,ensemble mean (K=3),500,55,900055,174.57
+small_bernoulli,ensemble mean (K=3),500,56,900056,174.3
+small_bernoulli,ensemble mean (K=3),500,57,900057,177.04
+small_bernoulli,ensemble mean (K=3),500,58,900058,173.57
+small_bernoulli,ensemble mean (K=3),500,59,900059,189.05999999999997
+small_bernoulli,ensemble mean (K=3),500,60,900060,173.5
+small_bernoulli,ensemble mean (K=3),500,61,900061,180.03
+small_bernoulli,ensemble mean (K=3),500,62,900062,180.62999999999997
+small_bernoulli,ensemble mean (K=3),500,63,900063,191.67
+small_bernoulli,ensemble mean (K=3),500,64,900064,200.16
+small_bernoulli,ensemble mean (K=3),500,65,900065,167.87999999999997
+small_bernoulli,ensemble mean (K=3),500,66,900066,161.54
+small_bernoulli,ensemble mean (K=3),500,67,900067,206.62
+small_bernoulli,ensemble mean (K=3),500,68,900068,158.35999999999999
+small_bernoulli,ensemble mean (K=3),500,69,900069,163.26999999999998
+small_bernoulli,ensemble mean (K=3),500,70,900070,160.0
+small_bernoulli,ensemble mean (K=3),500,71,900071,161.17000000000002
+small_bernoulli,ensemble mean (K=3),500,72,900072,157.46
+small_bernoulli,ensemble mean (K=3),500,73,900073,201.7
+small_bernoulli,ensemble mean (K=3),500,74,900074,177.10999999999999
+small_bernoulli,ensemble mean (K=3),500,75,900075,186.85999999999999
+small_bernoulli,ensemble mean (K=3),500,76,900076,192.62999999999997
+small_bernoulli,ensemble mean (K=3),500,77,900077,192.2
+small_bernoulli,ensemble mean (K=3),500,78,900078,166.19
+small_bernoulli,ensemble mean (K=3),500,79,900079,173.26999999999998
+small_bernoulli,ensemble mean (K=3),500,80,900080,173.77
+small_bernoulli,ensemble mean (K=3),500,81,900081,186.52
+small_bernoulli,ensemble mean (K=3),500,82,900082,190.60000000000002
+small_bernoulli,ensemble mean (K=3),500,83,900083,168.17999999999998
+small_bernoulli,ensemble mean (K=3),500,84,900084,181.27
+small_bernoulli,ensemble mean (K=3),500,85,900085,169.70000000000002
+small_bernoulli,ensemble mean (K=3),500,86,900086,197.39
+small_bernoulli,ensemble mean (K=3),500,87,900087,164.5
+small_bernoulli,ensemble mean (K=3),500,88,900088,188.32999999999998
+small_bernoulli,ensemble mean (K=3),500,89,900089,182.92999999999998
+small_bernoulli,ensemble mean (K=3),500,90,900090,204.05
+small_bernoulli,ensemble mean (K=3),500,91,900091,171.57
+small_bernoulli,ensemble mean (K=3),500,92,900092,171.67
+small_bernoulli,ensemble mean (K=3),500,93,900093,174.77
+small_bernoulli,ensemble mean (K=3),500,94,900094,208.06
+small_bernoulli,ensemble mean (K=3),500,95,900095,166.70999999999998
+small_bernoulli,ensemble mean (K=3),500,96,900096,161.96999999999997
+small_bernoulli,ensemble mean (K=3),500,97,900097,188.6
+small_bernoulli,ensemble mean (K=3),500,98,900098,158.89
+small_bernoulli,ensemble mean (K=3),500,99,900099,189.92999999999998
+small_bernoulli,ensemble mean (K=3),500,100,900100,196.85999999999999
+small_bernoulli,ensemble mean (K=3),500,101,900101,161.34
+small_bernoulli,ensemble mean (K=3),500,102,900102,182.54
+small_bernoulli,ensemble mean (K=3),500,103,900103,189.05999999999997
+small_bernoulli,ensemble mean (K=3),500,104,900104,180.2
+small_bernoulli,ensemble mean (K=3),500,105,900105,208.66
+small_bernoulli,ensemble mean (K=3),500,106,900106,166.73
+small_bernoulli,ensemble mean (K=3),500,107,900107,174.64
+small_bernoulli,ensemble mean (K=3),500,108,900108,163.17000000000002
+small_bernoulli,ensemble mean (K=3),500,109,900109,189.20000000000002
+small_bernoulli,ensemble mean (K=3),500,110,900110,159.42999999999998
+small_bernoulli,ensemble mean (K=3),500,111,900111,188.27
+small_bernoulli,ensemble mean (K=3),500,112,900112,164.37
+small_bernoulli,ensemble mean (K=3),500,113,900113,178.47
+small_bernoulli,ensemble mean (K=3),500,114,900114,188.72999999999996
+small_bernoulli,ensemble mean (K=3),500,115,900115,188.92999999999998
+small_bernoulli,ensemble mean (K=3),500,116,900116,179.92999999999998
+small_bernoulli,ensemble mean (K=3),500,117,900117,181.0
+small_bernoulli,ensemble mean (K=3),500,118,900118,201.06999999999996
+small_bernoulli,ensemble mean (K=3),500,119,900119,183.99
+small_bernoulli,ensemble mean (K=3),500,120,900120,191.07
+small_bernoulli,ensemble mean (K=3),500,121,900121,171.03
+small_bernoulli,ensemble mean (K=3),500,122,900122,191.89999999999998
+small_bernoulli,ensemble mean (K=3),500,123,900123,160.0
+small_bernoulli,ensemble mean (K=3),500,124,900124,161.47
+small_bernoulli,ensemble mean (K=3),500,125,900125,184.26999999999998
+small_bernoulli,ensemble mean (K=3),500,126,900126,165.04
+small_bernoulli,ensemble mean (K=3),500,127,900127,174.91
+small_bernoulli,ensemble mean (K=3),500,128,900128,206.13
+small_bernoulli,ensemble mean (K=3),500,129,900129,161.24
+small_bernoulli,ensemble mean (K=3),500,130,900130,188.47
+small_bernoulli,ensemble mean (K=3),500,131,900131,204.59
+small_bernoulli,ensemble mean (K=3),500,132,900132,173.47
+small_bernoulli,ensemble mean (K=3),500,133,900133,170.73999999999998
+small_bernoulli,ensemble mean (K=3),500,134,900134,183.76999999999998
+small_bernoulli,ensemble mean (K=3),500,135,900135,192.7
+small_bernoulli,ensemble mean (K=3),500,136,900136,171.0
+small_bernoulli,ensemble mean (K=3),500,137,900137,191.62999999999997
+small_bernoulli,ensemble mean (K=3),500,138,900138,179.07
+small_bernoulli,ensemble mean (K=3),500,139,900139,189.46
+small_bernoulli,ensemble mean (K=3),500,140,900140,199.59999999999997
+small_bernoulli,ensemble mean (K=3),500,141,900141,183.87
+small_bernoulli,ensemble mean (K=3),500,142,900142,192.5
+small_bernoulli,ensemble mean (K=3),500,143,900143,187.73
+small_bernoulli,ensemble mean (K=3),500,144,900144,193.76999999999998
+small_bernoulli,ensemble mean (K=3),500,145,900145,206.76
+small_bernoulli,ensemble mean (K=3),500,146,900146,162.04
+small_bernoulli,ensemble mean (K=3),500,147,900147,170.03
+small_bernoulli,ensemble mean (K=3),500,148,900148,170.0
+small_bernoulli,ensemble mean (K=3),500,149,900149,168.5
+small_bernoulli,ensemble mean (K=3),500,150,900150,173.10000000000002
+small_bernoulli,ensemble mean (K=3),500,151,900151,174.10999999999999
+small_bernoulli,ensemble mean (K=3),500,152,900152,193.37
+small_bernoulli,ensemble mean (K=3),500,153,900153,190.9
+small_bernoulli,ensemble mean (K=3),500,154,900154,204.26999999999998
+small_bernoulli,ensemble mean (K=3),500,155,900155,171.60000000000002
+small_bernoulli,ensemble mean (K=3),500,156,900156,182.0
+small_bernoulli,ensemble mean (K=3),500,157,900157,200.46999999999997
+small_bernoulli,ensemble mean (K=3),500,158,900158,177.10999999999999
+small_bernoulli,ensemble mean (K=3),500,159,900159,198.65999999999997
+small_bernoulli,ensemble mean (K=3),500,160,900160,188.92999999999998
+small_bernoulli,ensemble mean (K=3),500,161,900161,164.74
+small_bernoulli,ensemble mean (K=3),500,162,900162,170.0
+small_bernoulli,ensemble mean (K=3),500,163,900163,164.64
+small_bernoulli,ensemble mean (K=3),500,164,900164,170.5
+small_bernoulli,ensemble mean (K=3),500,165,900165,186.60999999999999
+small_bernoulli,ensemble mean (K=3),500,166,900166,163.57
+small_bernoulli,ensemble mean (K=3),500,167,900167,188.45999999999998
+small_bernoulli,ensemble mean (K=3),500,168,900168,196.65999999999997
+small_bernoulli,ensemble mean (K=3),500,169,900169,184.84
+small_bernoulli,ensemble mean (K=3),500,170,900170,165.60999999999999
+small_bernoulli,ensemble mean (K=3),500,171,900171,186.39
+small_bernoulli,ensemble mean (K=3),500,172,900172,189.53
+small_bernoulli,ensemble mean (K=3),500,173,900173,197.05999999999997
+small_bernoulli,ensemble mean (K=3),500,174,900174,166.09
+small_bernoulli,ensemble mean (K=3),500,175,900175,169.53
+small_bernoulli,ensemble mean (K=3),500,176,900176,162.67
+small_bernoulli,ensemble mean (K=3),500,177,900177,190.20000000000002
+small_bernoulli,ensemble mean (K=3),500,178,900178,172.0
+small_bernoulli,ensemble mean (K=3),500,179,900179,187.39
+small_bernoulli,ensemble mean (K=3),500,180,900180,173.54
+small_bernoulli,ensemble mean (K=3),500,181,900181,185.24
+small_bernoulli,ensemble mean (K=3),500,182,900182,193.3
+small_bernoulli,ensemble mean (K=3),500,183,900183,167.57999999999998
+small_bernoulli,ensemble mean (K=3),500,184,900184,169.42999999999998
+small_bernoulli,ensemble mean (K=3),500,185,900185,198.05999999999997
+small_bernoulli,ensemble mean (K=3),500,186,900186,172.92999999999998
+small_bernoulli,ensemble mean (K=3),500,187,900187,178.8
+small_bernoulli,ensemble mean (K=3),500,188,900188,207.32
+small_bernoulli,ensemble mean (K=3),500,189,900189,164.04
+small_bernoulli,ensemble mean (K=3),500,190,900190,171.8
+small_bernoulli,ensemble mean (K=3),500,191,900191,193.7
+small_bernoulli,ensemble mean (K=3),500,192,900192,166.66
+small_bernoulli,ensemble mean (K=3),500,193,900193,202.54
+small_bernoulli,ensemble mean (K=3),500,194,900194,164.10000000000002
+small_bernoulli,ensemble mean (K=3),500,195,900195,162.26999999999998
+small_bernoulli,ensemble mean (K=3),500,196,900196,201.2
+small_bernoulli,ensemble mean (K=3),500,197,900197,184.26999999999998
+small_bernoulli,ensemble mean (K=3),500,198,900198,162.04
+small_bernoulli,ensemble mean (K=3),500,199,900199,176.51
+small_bernoulli,ensemble mean (K=3),500,200,900200,169.92999999999998
+small_bernoulli,ensemble mean (K=3),500,201,900201,188.8
+small_bernoulli,ensemble mean (K=3),500,202,900202,169.73
+small_bernoulli,ensemble mean (K=3),500,203,900203,179.07
+small_bernoulli,ensemble mean (K=3),500,204,900204,176.04
+small_bernoulli,ensemble mean (K=3),500,205,900205,189.0
+small_bernoulli,ensemble mean (K=3),500,206,900206,173.4
+small_bernoulli,ensemble mean (K=3),500,207,900207,173.57
+small_bernoulli,ensemble mean (K=3),500,208,900208,163.64
+small_bernoulli,ensemble mean (K=3),500,209,900209,165.31
+small_bernoulli,ensemble mean (K=3),500,210,900210,159.47
+small_bernoulli,ensemble mean (K=3),500,211,900211,162.17000000000002
+small_bernoulli,ensemble mean (K=3),500,212,900212,166.69
+small_bernoulli,ensemble mean (K=3),500,213,900213,196.18999999999997
+small_bernoulli,ensemble mean (K=3),500,214,900214,181.8
+small_bernoulli,ensemble mean (K=3),500,215,900215,176.09
+small_bernoulli,ensemble mean (K=3),500,216,900216,171.47
+small_bernoulli,ensemble mean (K=3),500,217,900217,209.23
+small_bernoulli,ensemble mean (K=3),500,218,900218,197.12999999999997
+small_bernoulli,ensemble mean (K=3),500,219,900219,169.96
+small_bernoulli,ensemble mean (K=3),500,220,900220,208.12
+small_bernoulli,ensemble mean (K=3),500,221,900221,197.72999999999996
+small_bernoulli,ensemble mean (K=3),500,222,900222,163.77
+small_bernoulli,ensemble mean (K=3),500,223,900223,159.46
+small_bernoulli,ensemble mean (K=3),500,224,900224,213.3
+small_bernoulli,ensemble mean (K=3),500,225,900225,181.26999999999998
+small_bernoulli,ensemble mean (K=3),500,226,900226,159.0
+small_bernoulli,ensemble mean (K=3),500,227,900227,173.67
+small_bernoulli,ensemble mean (K=3),500,228,900228,183.7
+small_bernoulli,ensemble mean (K=3),500,229,900229,160.07
+small_bernoulli,ensemble mean (K=3),500,230,900230,179.92999999999998
+small_bernoulli,ensemble mean (K=3),500,231,900231,175.66
+small_bernoulli,ensemble mean (K=3),500,232,900232,177.70999999999998
+small_bernoulli,ensemble mean (K=3),500,233,900233,164.41
+small_bernoulli,ensemble mean (K=3),500,234,900234,207.82999999999998
+small_bernoulli,ensemble mean (K=3),500,235,900235,179.5
+small_bernoulli,ensemble mean (K=3),500,236,900236,189.0
+small_bernoulli,ensemble mean (K=3),500,237,900237,182.26999999999998
+small_bernoulli,ensemble mean (K=3),500,238,900238,199.00000000000003
+small_bernoulli,ensemble mean (K=3),500,239,900239,189.45999999999998
+small_bernoulli,ensemble mean (K=3),500,240,900240,179.92999999999998
+small_bernoulli,ensemble mean (K=3),500,241,900241,178.73
+small_bernoulli,ensemble mean (K=3),500,242,900242,167.82999999999998
+small_bernoulli,ensemble mean (K=3),500,243,900243,176.46
+small_bernoulli,ensemble mean (K=3),500,244,900244,192.73999999999998
+small_bernoulli,ensemble mean (K=3),500,245,900245,168.63
+small_bernoulli,ensemble mean (K=3),500,246,900246,161.87
+small_bernoulli,ensemble mean (K=3),500,247,900247,173.97
+small_bernoulli,ensemble mean (K=3),500,248,900248,175.64
+small_bernoulli,ensemble mean (K=3),500,249,900249,193.87
+small_bernoulli,ensemble + kappa=1.0,500,0,900000,156.84
+small_bernoulli,ensemble + kappa=1.0,500,1,900001,165.26
+small_bernoulli,ensemble + kappa=1.0,500,2,900002,155.94
+small_bernoulli,ensemble + kappa=1.0,500,3,900003,142.43999999999997
+small_bernoulli,ensemble + kappa=1.0,500,4,900004,181.89
+small_bernoulli,ensemble + kappa=1.0,500,5,900005,157.74
+small_bernoulli,ensemble + kappa=1.0,500,6,900006,177.54000000000002
+small_bernoulli,ensemble + kappa=1.0,500,7,900007,185.52999999999997
+small_bernoulli,ensemble + kappa=1.0,500,8,900008,157.32999999999998
+small_bernoulli,ensemble + kappa=1.0,500,9,900009,159.34
+small_bernoulli,ensemble + kappa=1.0,500,10,900010,155.85999999999999
+small_bernoulli,ensemble + kappa=1.0,500,11,900011,154.35999999999999
+small_bernoulli,ensemble + kappa=1.0,500,12,900012,157.63
+small_bernoulli,ensemble + kappa=1.0,500,13,900013,155.44
+small_bernoulli,ensemble + kappa=1.0,500,14,900014,155.42999999999998
+small_bernoulli,ensemble + kappa=1.0,500,15,900015,193.44
+small_bernoulli,ensemble + kappa=1.0,500,16,900016,176.93
+small_bernoulli,ensemble + kappa=1.0,500,17,900017,184.04
+small_bernoulli,ensemble + kappa=1.0,500,18,900018,140.54000000000002
+small_bernoulli,ensemble + kappa=1.0,500,19,900019,155.94
+small_bernoulli,ensemble + kappa=1.0,500,20,900020,165.84
+small_bernoulli,ensemble + kappa=1.0,500,21,900021,172.39000000000001
+small_bernoulli,ensemble + kappa=1.0,500,22,900022,155.44
+small_bernoulli,ensemble + kappa=1.0,500,23,900023,182.85999999999999
+small_bernoulli,ensemble + kappa=1.0,500,24,900024,157.4
+small_bernoulli,ensemble + kappa=1.0,500,25,900025,162.26
+small_bernoulli,ensemble + kappa=1.0,500,26,900026,167.16
+small_bernoulli,ensemble + kappa=1.0,500,27,900027,157.13
+small_bernoulli,ensemble + kappa=1.0,500,28,900028,137.04000000000002
+small_bernoulli,ensemble + kappa=1.0,500,29,900029,149.64000000000001
+small_bernoulli,ensemble + kappa=1.0,500,30,900030,157.84
+small_bernoulli,ensemble + kappa=1.0,500,31,900031,175.98999999999998
+small_bernoulli,ensemble + kappa=1.0,500,32,900032,156.26
+small_bernoulli,ensemble + kappa=1.0,500,33,900033,172.48999999999998
+small_bernoulli,ensemble + kappa=1.0,500,34,900034,194.95999999999998
+small_bernoulli,ensemble + kappa=1.0,500,35,900035,185.43
+small_bernoulli,ensemble + kappa=1.0,500,36,900036,158.34000000000003
+small_bernoulli,ensemble + kappa=1.0,500,37,900037,146.44
+small_bernoulli,ensemble + kappa=1.0,500,38,900038,192.12
+small_bernoulli,ensemble + kappa=1.0,500,39,900039,147.54
+small_bernoulli,ensemble + kappa=1.0,500,40,900040,141.38000000000002
+small_bernoulli,ensemble + kappa=1.0,500,41,900041,153.59
+small_bernoulli,ensemble + kappa=1.0,500,42,900042,146.63
+small_bernoulli,ensemble + kappa=1.0,500,43,900043,186.54
+small_bernoulli,ensemble + kappa=1.0,500,44,900044,159.70000000000002
+small_bernoulli,ensemble + kappa=1.0,500,45,900045,152.29
+small_bernoulli,ensemble + kappa=1.0,500,46,900046,140.41
+small_bernoulli,ensemble + kappa=1.0,500,47,900047,174.44
+small_bernoulli,ensemble + kappa=1.0,500,48,900048,155.34
+small_bernoulli,ensemble + kappa=1.0,500,49,900049,150.54000000000002
+small_bernoulli,ensemble + kappa=1.0,500,50,900050,138.78
+small_bernoulli,ensemble + kappa=1.0,500,51,900051,180.09
+small_bernoulli,ensemble + kappa=1.0,500,52,900052,143.38
+small_bernoulli,ensemble + kappa=1.0,500,53,900053,164.02999999999997
+small_bernoulli,ensemble + kappa=1.0,500,54,900054,195.54
+small_bernoulli,ensemble + kappa=1.0,500,55,900055,150.44
+small_bernoulli,ensemble + kappa=1.0,500,56,900056,158.70000000000002
+small_bernoulli,ensemble + kappa=1.0,500,57,900057,143.54
+small_bernoulli,ensemble + kappa=1.0,500,58,900058,150.14
+small_bernoulli,ensemble + kappa=1.0,500,59,900059,174.16
+small_bernoulli,ensemble + kappa=1.0,500,60,900060,161.24
+small_bernoulli,ensemble + kappa=1.0,500,61,900061,185.44
+small_bernoulli,ensemble + kappa=1.0,500,62,900062,186.24
+small_bernoulli,ensemble + kappa=1.0,500,63,900063,146.24
+small_bernoulli,ensemble + kappa=1.0,500,64,900064,183.66
+small_bernoulli,ensemble + kappa=1.0,500,65,900065,142.38000000000002
+small_bernoulli,ensemble + kappa=1.0,500,66,900066,139.93999999999997
+small_bernoulli,ensemble + kappa=1.0,500,67,900067,191.51999999999998
+small_bernoulli,ensemble + kappa=1.0,500,68,900068,145.05999999999997
+small_bernoulli,ensemble + kappa=1.0,500,69,900069,149.44
+small_bernoulli,ensemble + kappa=1.0,500,70,900070,154.64
+small_bernoulli,ensemble + kappa=1.0,500,71,900071,147.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,72,900072,144.35999999999999
+small_bernoulli,ensemble + kappa=1.0,500,73,900073,184.44
+small_bernoulli,ensemble + kappa=1.0,500,74,900074,141.80999999999997
+small_bernoulli,ensemble + kappa=1.0,500,75,900075,171.95999999999998
+small_bernoulli,ensemble + kappa=1.0,500,76,900076,186.54
+small_bernoulli,ensemble + kappa=1.0,500,77,900077,165.74
+small_bernoulli,ensemble + kappa=1.0,500,78,900078,150.59
+small_bernoulli,ensemble + kappa=1.0,500,79,900079,145.74
+small_bernoulli,ensemble + kappa=1.0,500,80,900080,150.34
+small_bernoulli,ensemble + kappa=1.0,500,81,900081,170.72
+small_bernoulli,ensemble + kappa=1.0,500,82,900082,179.10000000000002
+small_bernoulli,ensemble + kappa=1.0,500,83,900083,159.57999999999998
+small_bernoulli,ensemble + kappa=1.0,500,84,900084,156.44
+small_bernoulli,ensemble + kappa=1.0,500,85,900085,158.4
+small_bernoulli,ensemble + kappa=1.0,500,86,900086,183.19
+small_bernoulli,ensemble + kappa=1.0,500,87,900087,149.54
+small_bernoulli,ensemble + kappa=1.0,500,88,900088,175.93
+small_bernoulli,ensemble + kappa=1.0,500,89,900089,157.14
+small_bernoulli,ensemble + kappa=1.0,500,90,900090,187.55
+small_bernoulli,ensemble + kappa=1.0,500,91,900091,149.73999999999998
+small_bernoulli,ensemble + kappa=1.0,500,92,900092,149.14
+small_bernoulli,ensemble + kappa=1.0,500,93,900093,139.64
+small_bernoulli,ensemble + kappa=1.0,500,94,900094,195.45999999999998
+small_bernoulli,ensemble + kappa=1.0,500,95,900095,142.80999999999997
+small_bernoulli,ensemble + kappa=1.0,500,96,900096,145.64
+small_bernoulli,ensemble + kappa=1.0,500,97,900097,185.04000000000002
+small_bernoulli,ensemble + kappa=1.0,500,98,900098,143.29
+small_bernoulli,ensemble + kappa=1.0,500,99,900099,175.93
+small_bernoulli,ensemble + kappa=1.0,500,100,900100,181.26
+small_bernoulli,ensemble + kappa=1.0,500,101,900101,141.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,102,900102,158.44
+small_bernoulli,ensemble + kappa=1.0,500,103,900103,174.16
+small_bernoulli,ensemble + kappa=1.0,500,104,900104,163.64000000000001
+small_bernoulli,ensemble + kappa=1.0,500,105,900105,194.45999999999998
+small_bernoulli,ensemble + kappa=1.0,500,106,900106,153.63
+small_bernoulli,ensemble + kappa=1.0,500,107,900107,136.34
+small_bernoulli,ensemble + kappa=1.0,500,108,900108,137.44
+small_bernoulli,ensemble + kappa=1.0,500,109,900109,176.74
+small_bernoulli,ensemble + kappa=1.0,500,110,900110,147.93
+small_bernoulli,ensemble + kappa=1.0,500,111,900111,173.54
+small_bernoulli,ensemble + kappa=1.0,500,112,900112,141.14
+small_bernoulli,ensemble + kappa=1.0,500,113,900113,166.94
+small_bernoulli,ensemble + kappa=1.0,500,114,900114,176.73
+small_bernoulli,ensemble + kappa=1.0,500,115,900115,184.24
+small_bernoulli,ensemble + kappa=1.0,500,116,900116,175.04000000000002
+small_bernoulli,ensemble + kappa=1.0,500,117,900117,164.64
+small_bernoulli,ensemble + kappa=1.0,500,118,900118,186.14000000000001
+small_bernoulli,ensemble + kappa=1.0,500,119,900119,172.49
+small_bernoulli,ensemble + kappa=1.0,500,120,900120,176.54
+small_bernoulli,ensemble + kappa=1.0,500,121,900121,167.44
+small_bernoulli,ensemble + kappa=1.0,500,122,900122,186.54
+small_bernoulli,ensemble + kappa=1.0,500,123,900123,145.04
+small_bernoulli,ensemble + kappa=1.0,500,124,900124,136.64000000000001
+small_bernoulli,ensemble + kappa=1.0,500,125,900125,148.64000000000001
+small_bernoulli,ensemble + kappa=1.0,500,126,900126,144.14
+small_bernoulli,ensemble + kappa=1.0,500,127,900127,138.70999999999998
+small_bernoulli,ensemble + kappa=1.0,500,128,900128,192.82999999999998
+small_bernoulli,ensemble + kappa=1.0,500,129,900129,138.04
+small_bernoulli,ensemble + kappa=1.0,500,130,900130,177.14
+small_bernoulli,ensemble + kappa=1.0,500,131,900131,189.69
+small_bernoulli,ensemble + kappa=1.0,500,132,900132,156.94
+small_bernoulli,ensemble + kappa=1.0,500,133,900133,146.64
+small_bernoulli,ensemble + kappa=1.0,500,134,900134,169.24
+small_bernoulli,ensemble + kappa=1.0,500,135,900135,177.24
+small_bernoulli,ensemble + kappa=1.0,500,136,900136,167.04
+small_bernoulli,ensemble + kappa=1.0,500,137,900137,185.54000000000002
+small_bernoulli,ensemble + kappa=1.0,500,138,900138,164.34
+small_bernoulli,ensemble + kappa=1.0,500,139,900139,175.46
+small_bernoulli,ensemble + kappa=1.0,500,140,900140,184.5
+small_bernoulli,ensemble + kappa=1.0,500,141,900141,168.44
+small_bernoulli,ensemble + kappa=1.0,500,142,900142,156.44
+small_bernoulli,ensemble + kappa=1.0,500,143,900143,176.23000000000002
+small_bernoulli,ensemble + kappa=1.0,500,144,900144,166.64
+small_bernoulli,ensemble + kappa=1.0,500,145,900145,190.95999999999998
+small_bernoulli,ensemble + kappa=1.0,500,146,900146,141.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,147,900147,148.23000000000002
+small_bernoulli,ensemble + kappa=1.0,500,148,900148,156.14
+small_bernoulli,ensemble + kappa=1.0,500,149,900149,157.4
+small_bernoulli,ensemble + kappa=1.0,500,150,900150,160.14
+small_bernoulli,ensemble + kappa=1.0,500,151,900151,141.51
+small_bernoulli,ensemble + kappa=1.0,500,152,900152,157.54
+small_bernoulli,ensemble + kappa=1.0,500,153,900153,187.83999999999997
+small_bernoulli,ensemble + kappa=1.0,500,154,900154,157.23999999999998
+small_bernoulli,ensemble + kappa=1.0,500,155,900155,158.5
+small_bernoulli,ensemble + kappa=1.0,500,156,900156,157.14
+small_bernoulli,ensemble + kappa=1.0,500,157,900157,174.54
+small_bernoulli,ensemble + kappa=1.0,500,158,900158,143.60999999999999
+small_bernoulli,ensemble + kappa=1.0,500,159,900159,184.45999999999998
+small_bernoulli,ensemble + kappa=1.0,500,160,900160,175.13
+small_bernoulli,ensemble + kappa=1.0,500,161,900161,140.64
+small_bernoulli,ensemble + kappa=1.0,500,162,900162,167.14
+small_bernoulli,ensemble + kappa=1.0,500,163,900163,142.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,164,900164,157.4
+small_bernoulli,ensemble + kappa=1.0,500,165,900165,158.21
+small_bernoulli,ensemble + kappa=1.0,500,166,900166,149.54
+small_bernoulli,ensemble + kappa=1.0,500,167,900167,175.85999999999999
+small_bernoulli,ensemble + kappa=1.0,500,168,900168,183.16
+small_bernoulli,ensemble + kappa=1.0,500,169,900169,139.44
+small_bernoulli,ensemble + kappa=1.0,500,170,900170,142.41
+small_bernoulli,ensemble + kappa=1.0,500,171,900171,172.89000000000001
+small_bernoulli,ensemble + kappa=1.0,500,172,900172,155.13
+small_bernoulli,ensemble + kappa=1.0,500,173,900173,182.16
+small_bernoulli,ensemble + kappa=1.0,500,174,900174,154.59
+small_bernoulli,ensemble + kappa=1.0,500,175,900175,156.43
+small_bernoulli,ensemble + kappa=1.0,500,176,900176,137.64000000000001
+small_bernoulli,ensemble + kappa=1.0,500,177,900177,175.24
+small_bernoulli,ensemble + kappa=1.0,500,178,900178,163.73999999999998
+small_bernoulli,ensemble + kappa=1.0,500,179,900179,171.79
+small_bernoulli,ensemble + kappa=1.0,500,180,900180,149.64
+small_bernoulli,ensemble + kappa=1.0,500,181,900181,140.54
+small_bernoulli,ensemble + kappa=1.0,500,182,900182,178.6
+small_bernoulli,ensemble + kappa=1.0,500,183,900183,159.68
+small_bernoulli,ensemble + kappa=1.0,500,184,900184,156.32999999999998
+small_bernoulli,ensemble + kappa=1.0,500,185,900185,182.26
+small_bernoulli,ensemble + kappa=1.0,500,186,900186,168.44
+small_bernoulli,ensemble + kappa=1.0,500,187,900187,163.9
+small_bernoulli,ensemble + kappa=1.0,500,188,900188,192.42
+small_bernoulli,ensemble + kappa=1.0,500,189,900189,139.94
+small_bernoulli,ensemble + kappa=1.0,500,190,900190,167.34
+small_bernoulli,ensemble + kappa=1.0,500,191,900191,177.34
+small_bernoulli,ensemble + kappa=1.0,500,192,900192,154.26
+small_bernoulli,ensemble + kappa=1.0,500,193,900193,159.84
+small_bernoulli,ensemble + kappa=1.0,500,194,900194,138.54
+small_bernoulli,ensemble + kappa=1.0,500,195,900195,136.54
+small_bernoulli,ensemble + kappa=1.0,500,196,900196,175.23999999999998
+small_bernoulli,ensemble + kappa=1.0,500,197,900197,147.54
+small_bernoulli,ensemble + kappa=1.0,500,198,900198,138.64
+small_bernoulli,ensemble + kappa=1.0,500,199,900199,138.71
+small_bernoulli,ensemble + kappa=1.0,500,200,900200,174.64
+small_bernoulli,ensemble + kappa=1.0,500,201,900201,178.00000000000003
+small_bernoulli,ensemble + kappa=1.0,500,202,900202,156.43
+small_bernoulli,ensemble + kappa=1.0,500,203,900203,152.23999999999998
+small_bernoulli,ensemble + kappa=1.0,500,204,900204,145.04
+small_bernoulli,ensemble + kappa=1.0,500,205,900205,185.24
+small_bernoulli,ensemble + kappa=1.0,500,206,900206,148.54000000000002
+small_bernoulli,ensemble + kappa=1.0,500,207,900207,139.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,208,900208,142.94
+small_bernoulli,ensemble + kappa=1.0,500,209,900209,143.70999999999998
+small_bernoulli,ensemble + kappa=1.0,500,210,900210,149.54
+small_bernoulli,ensemble + kappa=1.0,500,211,900211,137.33999999999997
+small_bernoulli,ensemble + kappa=1.0,500,212,900212,153.99
+small_bernoulli,ensemble + kappa=1.0,500,213,900213,181.79
+small_bernoulli,ensemble + kappa=1.0,500,214,900214,148.1
+small_bernoulli,ensemble + kappa=1.0,500,215,900215,162.79
+small_bernoulli,ensemble + kappa=1.0,500,216,900216,148.24
+small_bernoulli,ensemble + kappa=1.0,500,217,900217,195.02999999999997
+small_bernoulli,ensemble + kappa=1.0,500,218,900218,192.94
+small_bernoulli,ensemble + kappa=1.0,500,219,900219,148.16
+small_bernoulli,ensemble + kappa=1.0,500,220,900220,192.12
+small_bernoulli,ensemble + kappa=1.0,500,221,900221,183.32999999999998
+small_bernoulli,ensemble + kappa=1.0,500,222,900222,148.14
+small_bernoulli,ensemble + kappa=1.0,500,223,900223,145.45999999999998
+small_bernoulli,ensemble + kappa=1.0,500,224,900224,198.60000000000002
+small_bernoulli,ensemble + kappa=1.0,500,225,900225,162.94
+small_bernoulli,ensemble + kappa=1.0,500,226,900226,156.14
+small_bernoulli,ensemble + kappa=1.0,500,227,900227,150.23999999999998
+small_bernoulli,ensemble + kappa=1.0,500,228,900228,168.24
+small_bernoulli,ensemble + kappa=1.0,500,229,900229,144.64
+small_bernoulli,ensemble + kappa=1.0,500,230,900230,175.24
+small_bernoulli,ensemble + kappa=1.0,500,231,900231,163.96
+small_bernoulli,ensemble + kappa=1.0,500,232,900232,143.50999999999996
+small_bernoulli,ensemble + kappa=1.0,500,233,900233,144.40999999999997
+small_bernoulli,ensemble + kappa=1.0,500,234,900234,214.14
+small_bernoulli,ensemble + kappa=1.0,500,235,900235,165.5
+small_bernoulli,ensemble + kappa=1.0,500,236,900236,179.8
+small_bernoulli,ensemble + kappa=1.0,500,237,900237,154.94000000000003
+small_bernoulli,ensemble + kappa=1.0,500,238,900238,166.9
+small_bernoulli,ensemble + kappa=1.0,500,239,900239,175.96
+small_bernoulli,ensemble + kappa=1.0,500,240,900240,176.14
+small_bernoulli,ensemble + kappa=1.0,500,241,900241,165.43
+small_bernoulli,ensemble + kappa=1.0,500,242,900242,175.04000000000002
+small_bernoulli,ensemble + kappa=1.0,500,243,900243,164.06
+small_bernoulli,ensemble + kappa=1.0,500,244,900244,148.24
+small_bernoulli,ensemble + kappa=1.0,500,245,900245,158.03
+small_bernoulli,ensemble + kappa=1.0,500,246,900246,151.94
+small_bernoulli,ensemble + kappa=1.0,500,247,900247,153.03999999999996
+small_bernoulli,ensemble + kappa=1.0,500,248,900248,142.14
+small_bernoulli,ensemble + kappa=1.0,500,249,900249,147.74

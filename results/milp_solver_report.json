@@ -1,0 +1,74 @@
+{
+  "small_bernoulli": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 4,
+    "mean_build_ms": 1.627,
+    "mean_solve_ms": 10.573,
+    "p95_solve_ms": 13.549,
+    "mean_ppo_ms": 0.5135,
+    "pct_optimal": 100.0
+  },
+  "small_custom": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 4,
+    "mean_build_ms": 1.529,
+    "mean_solve_ms": 9.327,
+    "p95_solve_ms": 11.9,
+    "mean_ppo_ms": 0.4418,
+    "pct_optimal": 100.0
+  },
+  "large_5w": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 10,
+    "mean_build_ms": 2.968,
+    "mean_solve_ms": 31.307,
+    "p95_solve_ms": 86.252,
+    "mean_ppo_ms": 0.5147,
+    "pct_optimal": 100.0
+  },
+  "large_10w": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 20,
+    "mean_build_ms": 5.156,
+    "mean_solve_ms": 554.909,
+    "p95_solve_ms": 2011.396,
+    "mean_ppo_ms": 0.4685,
+    "pct_optimal": 100.0
+  },
+  "long_horizon_24": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 6,
+    "mean_build_ms": 1.81,
+    "mean_solve_ms": 11.8,
+    "p95_solve_ms": 14.697,
+    "mean_ppo_ms": 0.4933,
+    "pct_optimal": 100.0
+  },
+  "high_backorder": {
+    "solver": "CBC (PuLP 3.3.2)",
+    "scenarios": 10,
+    "time_limit_s": 2.0,
+    "gap_rel": 0.0001,
+    "integer_vars_per_solve": 6,
+    "mean_build_ms": 1.837,
+    "mean_solve_ms": 11.481,
+    "p95_solve_ms": 14.694,
+    "mean_ppo_ms": 0.4879,
+    "pct_optimal": 100.0
+  }
+}

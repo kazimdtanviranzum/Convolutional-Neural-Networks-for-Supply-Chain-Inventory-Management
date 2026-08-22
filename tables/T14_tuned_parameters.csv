@@ -1,0 +1,13 @@
+setting,policy,s,Q,x_target,train_cost,nfev,S
+small_bernoulli,"Tuned (s,Q)",3.389,9.56,4.096,167.2,832,
+small_bernoulli,"Base-stock (s,S)",6.556,,0.479,161.95,672,9.625
+small_custom,"Tuned (s,Q)",9.966,9.51,0.177,579.24,544,
+small_custom,"Base-stock (s,S)",8.385,,2.141,576.67,288,9.668
+large_5w,"Tuned (s,Q)",0.653,5.626,2.358,2443.32,288,
+large_5w,"Base-stock (s,S)",1.673,,10.028,2384.91,224,2.854
+large_10w,"Tuned (s,Q)",0.029,5.01,23.15,5617.02,320,
+large_10w,"Base-stock (s,S)",0.069,,8.74,5520.61,192,2.834
+long_horizon_24,"Tuned (s,Q)",7.699,7.77,0.166,1776.23,640,
+long_horizon_24,"Base-stock (s,S)",6.033,,6.292,1767.83,448,7.833
+high_backorder,"Tuned (s,Q)",6.628,7.855,0.422,752.17,672,
+high_backorder,"Base-stock (s,S)",6.83,,4.768,746.7,576,7.575

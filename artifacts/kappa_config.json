@@ -1,0 +1,10 @@
+{
+  "large_5w": {
+    "kappa": 0.5,
+    "val_cost": 2565.93
+  },
+  "small_bernoulli": {
+    "kappa": 1.0,
+    "val_cost": 160.56
+  }
+}

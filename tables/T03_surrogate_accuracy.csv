@@ -1,0 +1,13 @@
+setting,target,val_R2,val_MAE,epochs,train_rows,val_rows,parameters
+high_backorder,one-step cost c(t),0.9805,52.182,10,144000,36000,36705
+high_backorder,3-step cost-to-go G(t),0.9681,163.795,31,48000,12000,36705
+large_10w,one-step cost c(t),0.9858,51.358,9,240000,60000,38945
+large_10w,3-step cost-to-go G(t),0.9824,135.766,34,48000,12000,38945
+large_5w,one-step cost c(t),0.9767,32.446,9,240000,60000,37345
+large_5w,3-step cost-to-go G(t),0.9731,85.743,32,48000,12000,37345
+long_horizon_24,one-step cost c(t),0.993,33.15,9,288000,72000,36705
+long_horizon_24,3-step cost-to-go G(t),0.9911,97.334,17,96000,24000,36705
+small_bernoulli,one-step cost c(t),0.9909,7.783,10,140000,35000,36385
+small_bernoulli,3-step cost-to-go G(t),0.9729,30.165,31,28000,7000,36385
+small_custom,one-step cost c(t),0.9515,28.896,11,140000,35000,36385
+small_custom,3-step cost-to-go G(t),0.916,86.393,34,28000,7000,36385

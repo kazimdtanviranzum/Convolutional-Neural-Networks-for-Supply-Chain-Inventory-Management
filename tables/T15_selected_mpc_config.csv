@@ -1,0 +1,7 @@
+setting,proposal,horizon,terminal,val_cost
+small_bernoulli,uniform,1,True,165.36
+small_custom,uniform,2,True,579.21
+large_5w,guided,4,True,2581.56
+large_10w,uniform,3,True,6867.26
+long_horizon_24,guided,1,True,1944.05
+high_backorder,guided,3,True,846.31

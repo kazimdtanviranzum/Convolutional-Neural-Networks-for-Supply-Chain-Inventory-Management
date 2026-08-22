@@ -1,0 +1,38 @@
+{
+  "small_bernoulli": {
+    "proposal": "uniform",
+    "horizon": 1,
+    "terminal": true,
+    "val_cost": 165.36
+  },
+  "small_custom": {
+    "proposal": "uniform",
+    "horizon": 2,
+    "terminal": true,
+    "val_cost": 579.21
+  },
+  "large_5w": {
+    "proposal": "guided",
+    "horizon": 4,
+    "terminal": true,
+    "val_cost": 2581.56
+  },
+  "large_10w": {
+    "proposal": "uniform",
+    "horizon": 3,
+    "terminal": true,
+    "val_cost": 6867.26
+  },
+  "long_horizon_24": {
+    "proposal": "guided",
+    "horizon": 1,
+    "terminal": true,
+    "val_cost": 1944.05
+  },
+  "high_backorder": {
+    "proposal": "guided",
+    "horizon": 3,
+    "terminal": true,
+    "val_cost": 846.31
+  }
+}

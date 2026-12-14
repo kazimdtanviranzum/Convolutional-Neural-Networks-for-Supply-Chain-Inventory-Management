@@ -1,0 +1,2 @@
+setting,states,identical_decision,max_obj_gap,min_obj_gap,share_equal_obj,nonoptimal
+long_horizon_24,720,0.9277777777777778,7.105427357601002e-15,-3.552713678800501e-15,1.0,0

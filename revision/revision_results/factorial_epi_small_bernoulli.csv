@@ -1,0 +1,2501 @@
+setting,production,shipping,episode,cost
+small_bernoulli,PPO,Greedy fill,0,184.89999999999998
+small_bernoulli,PPO,Greedy fill,1,200.16
+small_bernoulli,PPO,Greedy fill,2,182.17
+small_bernoulli,PPO,Greedy fill,3,166.57
+small_bernoulli,PPO,Greedy fill,4,208.69
+small_bernoulli,PPO,Greedy fill,5,216.43999999999997
+small_bernoulli,PPO,Greedy fill,6,212.7
+small_bernoulli,PPO,Greedy fill,7,200.23
+small_bernoulli,PPO,Greedy fill,8,181.42999999999998
+small_bernoulli,PPO,Greedy fill,9,172.5
+small_bernoulli,PPO,Greedy fill,10,191.16
+small_bernoulli,PPO,Greedy fill,11,180.95999999999998
+small_bernoulli,PPO,Greedy fill,12,201.42999999999998
+small_bernoulli,PPO,Greedy fill,13,214.17
+small_bernoulli,PPO,Greedy fill,14,189.42999999999998
+small_bernoulli,PPO,Greedy fill,15,200.62999999999997
+small_bernoulli,PPO,Greedy fill,16,210.42999999999998
+small_bernoulli,PPO,Greedy fill,17,211.42999999999998
+small_bernoulli,PPO,Greedy fill,18,176.36999999999998
+small_bernoulli,PPO,Greedy fill,19,185.07
+small_bernoulli,PPO,Greedy fill,20,193.89999999999998
+small_bernoulli,PPO,Greedy fill,21,217.59
+small_bernoulli,PPO,Greedy fill,22,183.5
+small_bernoulli,PPO,Greedy fill,23,207.16
+small_bernoulli,PPO,Greedy fill,24,190.70000000000002
+small_bernoulli,PPO,Greedy fill,25,221.16
+small_bernoulli,PPO,Greedy fill,26,192.16
+small_bernoulli,PPO,Greedy fill,27,201.23
+small_bernoulli,PPO,Greedy fill,28,193.76999999999998
+small_bernoulli,PPO,Greedy fill,29,185.96999999999997
+small_bernoulli,PPO,Greedy fill,30,182.7
+small_bernoulli,PPO,Greedy fill,31,190.89
+small_bernoulli,PPO,Greedy fill,32,190.95999999999998
+small_bernoulli,PPO,Greedy fill,33,220.59
+small_bernoulli,PPO,Greedy fill,34,219.95999999999998
+small_bernoulli,PPO,Greedy fill,35,199.42999999999998
+small_bernoulli,PPO,Greedy fill,36,174.7
+small_bernoulli,PPO,Greedy fill,37,193.97
+small_bernoulli,PPO,Greedy fill,38,206.52
+small_bernoulli,PPO,Greedy fill,39,184.96999999999997
+small_bernoulli,PPO,Greedy fill,40,177.87999999999997
+small_bernoulli,PPO,Greedy fill,41,198.79
+small_bernoulli,PPO,Greedy fill,42,182.23
+small_bernoulli,PPO,Greedy fill,43,191.7
+small_bernoulli,PPO,Greedy fill,44,203.5
+small_bernoulli,PPO,Greedy fill,45,178.89
+small_bernoulli,PPO,Greedy fill,46,177.10999999999999
+small_bernoulli,PPO,Greedy fill,47,212.1
+small_bernoulli,PPO,Greedy fill,48,193.5
+small_bernoulli,PPO,Greedy fill,49,174.47
+small_bernoulli,PPO,Greedy fill,50,177.27999999999997
+small_bernoulli,PPO,Greedy fill,51,228.89
+small_bernoulli,PPO,Greedy fill,52,188.07999999999998
+small_bernoulli,PPO,Greedy fill,53,222.92999999999998
+small_bernoulli,PPO,Greedy fill,54,190.62999999999997
+small_bernoulli,PPO,Greedy fill,55,175.26999999999998
+small_bernoulli,PPO,Greedy fill,56,174.3
+small_bernoulli,PPO,Greedy fill,57,166.04
+small_bernoulli,PPO,Greedy fill,58,185.96999999999997
+small_bernoulli,PPO,Greedy fill,59,211.76
+small_bernoulli,PPO,Greedy fill,60,174.2
+small_bernoulli,PPO,Greedy fill,61,180.73
+small_bernoulli,PPO,Greedy fill,62,191.62999999999997
+small_bernoulli,PPO,Greedy fill,63,203.36999999999998
+small_bernoulli,PPO,Greedy fill,64,200.16
+small_bernoulli,PPO,Greedy fill,65,178.87999999999997
+small_bernoulli,PPO,Greedy fill,66,195.23999999999998
+small_bernoulli,PPO,Greedy fill,67,218.32
+small_bernoulli,PPO,Greedy fill,68,191.35999999999999
+small_bernoulli,PPO,Greedy fill,69,174.96999999999997
+small_bernoulli,PPO,Greedy fill,70,193.7
+small_bernoulli,PPO,Greedy fill,71,194.87
+small_bernoulli,PPO,Greedy fill,72,191.16
+small_bernoulli,PPO,Greedy fill,73,201.7
+small_bernoulli,PPO,Greedy fill,74,188.80999999999997
+small_bernoulli,PPO,Greedy fill,75,219.16
+small_bernoulli,PPO,Greedy fill,76,192.62999999999997
+small_bernoulli,PPO,Greedy fill,77,192.89999999999998
+small_bernoulli,PPO,Greedy fill,78,188.89
+small_bernoulli,PPO,Greedy fill,79,184.96999999999997
+small_bernoulli,PPO,Greedy fill,80,174.47
+small_bernoulli,PPO,Greedy fill,81,197.52
+small_bernoulli,PPO,Greedy fill,82,213.3
+small_bernoulli,PPO,Greedy fill,83,168.17999999999998
+small_bernoulli,PPO,Greedy fill,84,192.97
+small_bernoulli,PPO,Greedy fill,85,191.70000000000002
+small_bernoulli,PPO,Greedy fill,86,209.09
+small_bernoulli,PPO,Greedy fill,87,176.2
+small_bernoulli,PPO,Greedy fill,88,221.32999999999998
+small_bernoulli,PPO,Greedy fill,89,194.62999999999997
+small_bernoulli,PPO,Greedy fill,90,226.05
+small_bernoulli,PPO,Greedy fill,91,183.26999999999998
+small_bernoulli,PPO,Greedy fill,92,183.36999999999998
+small_bernoulli,PPO,Greedy fill,93,176.17
+small_bernoulli,PPO,Greedy fill,94,219.06
+small_bernoulli,PPO,Greedy fill,95,177.70999999999998
+small_bernoulli,PPO,Greedy fill,96,194.26999999999998
+small_bernoulli,PPO,Greedy fill,97,198.9
+small_bernoulli,PPO,Greedy fill,98,191.89
+small_bernoulli,PPO,Greedy fill,99,222.92999999999998
+small_bernoulli,PPO,Greedy fill,100,229.85999999999999
+small_bernoulli,PPO,Greedy fill,101,173.73999999999998
+small_bernoulli,PPO,Greedy fill,102,194.23999999999998
+small_bernoulli,PPO,Greedy fill,103,211.76
+small_bernoulli,PPO,Greedy fill,104,213.89999999999998
+small_bernoulli,PPO,Greedy fill,105,219.66
+small_bernoulli,PPO,Greedy fill,106,189.42999999999998
+small_bernoulli,PPO,Greedy fill,107,175.33999999999997
+small_bernoulli,PPO,Greedy fill,108,186.57
+small_bernoulli,PPO,Greedy fill,109,211.9
+small_bernoulli,PPO,Greedy fill,110,193.12999999999997
+small_bernoulli,PPO,Greedy fill,111,221.97
+small_bernoulli,PPO,Greedy fill,112,176.76999999999998
+small_bernoulli,PPO,Greedy fill,113,212.17
+small_bernoulli,PPO,Greedy fill,114,221.02999999999997
+small_bernoulli,PPO,Greedy fill,115,211.62999999999997
+small_bernoulli,PPO,Greedy fill,116,213.62999999999997
+small_bernoulli,PPO,Greedy fill,117,192.7
+small_bernoulli,PPO,Greedy fill,118,212.76999999999998
+small_bernoulli,PPO,Greedy fill,119,216.99
+small_bernoulli,PPO,Greedy fill,120,191.76999999999998
+small_bernoulli,PPO,Greedy fill,121,183.42999999999998
+small_bernoulli,PPO,Greedy fill,122,191.89999999999998
+small_bernoulli,PPO,Greedy fill,123,193.7
+small_bernoulli,PPO,Greedy fill,124,184.17
+small_bernoulli,PPO,Greedy fill,125,184.96999999999997
+small_bernoulli,PPO,Greedy fill,126,176.73999999999998
+small_bernoulli,PPO,Greedy fill,127,187.30999999999997
+small_bernoulli,PPO,Greedy fill,128,228.13
+small_bernoulli,PPO,Greedy fill,129,184.64
+small_bernoulli,PPO,Greedy fill,130,211.17
+small_bernoulli,PPO,Greedy fill,131,226.59
+small_bernoulli,PPO,Greedy fill,132,173.47
+small_bernoulli,PPO,Greedy fill,133,204.43999999999997
+small_bernoulli,PPO,Greedy fill,134,183.76999999999998
+small_bernoulli,PPO,Greedy fill,135,192.7
+small_bernoulli,PPO,Greedy fill,136,182.7
+small_bernoulli,PPO,Greedy fill,137,180.62999999999997
+small_bernoulli,PPO,Greedy fill,138,223.76999999999998
+small_bernoulli,PPO,Greedy fill,139,190.16
+small_bernoulli,PPO,Greedy fill,140,211.3
+small_bernoulli,PPO,Greedy fill,141,195.57
+small_bernoulli,PPO,Greedy fill,142,193.89999999999998
+small_bernoulli,PPO,Greedy fill,143,210.42999999999998
+small_bernoulli,PPO,Greedy fill,144,182.76999999999998
+small_bernoulli,PPO,Greedy fill,145,218.45999999999998
+small_bernoulli,PPO,Greedy fill,146,174.43999999999997
+small_bernoulli,PPO,Greedy fill,147,182.42999999999998
+small_bernoulli,PPO,Greedy fill,148,192.7
+small_bernoulli,PPO,Greedy fill,149,190.5
+small_bernoulli,PPO,Greedy fill,150,185.5
+small_bernoulli,PPO,Greedy fill,151,186.50999999999996
+small_bernoulli,PPO,Greedy fill,152,194.76999999999998
+small_bernoulli,PPO,Greedy fill,153,190.9
+small_bernoulli,PPO,Greedy fill,154,193.96999999999997
+small_bernoulli,PPO,Greedy fill,155,194.3
+small_bernoulli,PPO,Greedy fill,156,182.7
+small_bernoulli,PPO,Greedy fill,157,223.17
+small_bernoulli,PPO,Greedy fill,158,166.10999999999999
+small_bernoulli,PPO,Greedy fill,159,210.35999999999999
+small_bernoulli,PPO,Greedy fill,160,199.23
+small_bernoulli,PPO,Greedy fill,161,177.14
+small_bernoulli,PPO,Greedy fill,162,181.7
+small_bernoulli,PPO,Greedy fill,163,177.03999999999996
+small_bernoulli,PPO,Greedy fill,164,192.5
+small_bernoulli,PPO,Greedy fill,165,186.60999999999999
+small_bernoulli,PPO,Greedy fill,166,175.26999999999998
+small_bernoulli,PPO,Greedy fill,167,211.16
+small_bernoulli,PPO,Greedy fill,168,208.35999999999999
+small_bernoulli,PPO,Greedy fill,169,197.23999999999998
+small_bernoulli,PPO,Greedy fill,170,176.60999999999999
+small_bernoulli,PPO,Greedy fill,171,198.09
+small_bernoulli,PPO,Greedy fill,172,201.23
+small_bernoulli,PPO,Greedy fill,173,229.35999999999999
+small_bernoulli,PPO,Greedy fill,174,199.79
+small_bernoulli,PPO,Greedy fill,175,181.23
+small_bernoulli,PPO,Greedy fill,176,185.36999999999998
+small_bernoulli,PPO,Greedy fill,177,201.9
+small_bernoulli,PPO,Greedy fill,178,183.7
+small_bernoulli,PPO,Greedy fill,179,197.69
+small_bernoulli,PPO,Greedy fill,180,185.23999999999998
+small_bernoulli,PPO,Greedy fill,181,197.64
+small_bernoulli,PPO,Greedy fill,182,193.3
+small_bernoulli,PPO,Greedy fill,183,167.57999999999998
+small_bernoulli,PPO,Greedy fill,184,191.42999999999998
+small_bernoulli,PPO,Greedy fill,185,209.76
+small_bernoulli,PPO,Greedy fill,186,172.92999999999998
+small_bernoulli,PPO,Greedy fill,187,201.5
+small_bernoulli,PPO,Greedy fill,188,217.62
+small_bernoulli,PPO,Greedy fill,189,175.73999999999998
+small_bernoulli,PPO,Greedy fill,190,183.5
+small_bernoulli,PPO,Greedy fill,191,193.7
+small_bernoulli,PPO,Greedy fill,192,200.35999999999999
+small_bernoulli,PPO,Greedy fill,193,203.23999999999998
+small_bernoulli,PPO,Greedy fill,194,176.5
+small_bernoulli,PPO,Greedy fill,195,184.96999999999997
+small_bernoulli,PPO,Greedy fill,196,190.89999999999998
+small_bernoulli,PPO,Greedy fill,197,184.96999999999997
+small_bernoulli,PPO,Greedy fill,198,185.43999999999997
+small_bernoulli,PPO,Greedy fill,199,177.20999999999998
+small_bernoulli,PPO,Greedy fill,200,181.62999999999997
+small_bernoulli,PPO,Greedy fill,201,211.5
+small_bernoulli,PPO,Greedy fill,202,181.42999999999998
+small_bernoulli,PPO,Greedy fill,203,223.76999999999998
+small_bernoulli,PPO,Greedy fill,204,176.73999999999998
+small_bernoulli,PPO,Greedy fill,205,211.7
+small_bernoulli,PPO,Greedy fill,206,173.4
+small_bernoulli,PPO,Greedy fill,207,185.96999999999997
+small_bernoulli,PPO,Greedy fill,208,176.03999999999996
+small_bernoulli,PPO,Greedy fill,209,177.70999999999998
+small_bernoulli,PPO,Greedy fill,210,193.17
+small_bernoulli,PPO,Greedy fill,211,195.87
+small_bernoulli,PPO,Greedy fill,212,188.69
+small_bernoulli,PPO,Greedy fill,213,218.89
+small_bernoulli,PPO,Greedy fill,214,193.5
+small_bernoulli,PPO,Greedy fill,215,220.79
+small_bernoulli,PPO,Greedy fill,216,183.17
+small_bernoulli,PPO,Greedy fill,217,209.92999999999998
+small_bernoulli,PPO,Greedy fill,218,219.82999999999998
+small_bernoulli,PPO,Greedy fill,219,182.35999999999999
+small_bernoulli,PPO,Greedy fill,220,208.12
+small_bernoulli,PPO,Greedy fill,221,220.42999999999998
+small_bernoulli,PPO,Greedy fill,222,175.47
+small_bernoulli,PPO,Greedy fill,223,193.16
+small_bernoulli,PPO,Greedy fill,224,202.3
+small_bernoulli,PPO,Greedy fill,225,214.96999999999997
+small_bernoulli,PPO,Greedy fill,226,181.7
+small_bernoulli,PPO,Greedy fill,227,185.36999999999998
+small_bernoulli,PPO,Greedy fill,228,194.7
+small_bernoulli,PPO,Greedy fill,229,193.76999999999998
+small_bernoulli,PPO,Greedy fill,230,191.62999999999997
+small_bernoulli,PPO,Greedy fill,231,220.35999999999999
+small_bernoulli,PPO,Greedy fill,232,166.70999999999998
+small_bernoulli,PPO,Greedy fill,233,176.80999999999997
+small_bernoulli,PPO,Greedy fill,234,207.82999999999998
+small_bernoulli,PPO,Greedy fill,235,201.5
+small_bernoulli,PPO,Greedy fill,236,211.70000000000002
+small_bernoulli,PPO,Greedy fill,237,193.96999999999997
+small_bernoulli,PPO,Greedy fill,238,199.70000000000002
+small_bernoulli,PPO,Greedy fill,239,201.16
+small_bernoulli,PPO,Greedy fill,240,180.62999999999997
+small_bernoulli,PPO,Greedy fill,241,190.42999999999998
+small_bernoulli,PPO,Greedy fill,242,189.82999999999998
+small_bernoulli,PPO,Greedy fill,243,210.16
+small_bernoulli,PPO,Greedy fill,244,204.43999999999997
+small_bernoulli,PPO,Greedy fill,245,202.32999999999998
+small_bernoulli,PPO,Greedy fill,246,174.26999999999998
+small_bernoulli,PPO,Greedy fill,247,162.97
+small_bernoulli,PPO,Greedy fill,248,188.03999999999996
+small_bernoulli,PPO,Greedy fill,249,205.57
+small_bernoulli,PPO,"Base-stock (s,S)",0,161.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",1,163.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",2,160.17
+small_bernoulli,PPO,"Base-stock (s,S)",3,162.97
+small_bernoulli,PPO,"Base-stock (s,S)",4,173.19
+small_bernoulli,PPO,"Base-stock (s,S)",5,183.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",6,178.1
+small_bernoulli,PPO,"Base-stock (s,S)",7,164.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",8,157.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",9,161.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",10,168.26
+small_bernoulli,PPO,"Base-stock (s,S)",11,155.76
+small_bernoulli,PPO,"Base-stock (s,S)",12,166.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",13,181.17
+small_bernoulli,PPO,"Base-stock (s,S)",14,176.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",15,166.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",16,175.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",17,175.22999999999996
+small_bernoulli,PPO,"Base-stock (s,S)",18,165.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",19,160.57
+small_bernoulli,PPO,"Base-stock (s,S)",20,159.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",21,182.99
+small_bernoulli,PPO,"Base-stock (s,S)",22,158.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",23,184.26
+small_bernoulli,PPO,"Base-stock (s,S)",24,180.4
+small_bernoulli,PPO,"Base-stock (s,S)",25,184.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",26,155.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",27,176.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",28,181.17
+small_bernoulli,PPO,"Base-stock (s,S)",29,162.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",30,159.1
+small_bernoulli,PPO,"Base-stock (s,S)",31,154.69
+small_bernoulli,PPO,"Base-stock (s,S)",32,177.45999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",33,185.99
+small_bernoulli,PPO,"Base-stock (s,S)",34,194.76
+small_bernoulli,PPO,"Base-stock (s,S)",35,164.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",36,162.1
+small_bernoulli,PPO,"Base-stock (s,S)",37,171.97
+small_bernoulli,PPO,"Base-stock (s,S)",38,182.92000000000002
+small_bernoulli,PPO,"Base-stock (s,S)",39,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",40,159.57999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",41,175.19
+small_bernoulli,PPO,"Base-stock (s,S)",42,157.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",43,168.1
+small_bernoulli,PPO,"Base-stock (s,S)",44,168.9
+small_bernoulli,PPO,"Base-stock (s,S)",45,153.69
+small_bernoulli,PPO,"Base-stock (s,S)",46,164.10999999999999
+small_bernoulli,PPO,"Base-stock (s,S)",47,179.1
+small_bernoulli,PPO,"Base-stock (s,S)",48,157.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",49,164.17
+small_bernoulli,PPO,"Base-stock (s,S)",50,160.57999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",51,193.39
+small_bernoulli,PPO,"Base-stock (s,S)",52,166.77999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",53,188.32999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",54,156.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",55,163.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",56,160.1
+small_bernoulli,PPO,"Base-stock (s,S)",57,159.44
+small_bernoulli,PPO,"Base-stock (s,S)",58,162.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",59,176.26
+small_bernoulli,PPO,"Base-stock (s,S)",60,162.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",61,156.22999999999996
+small_bernoulli,PPO,"Base-stock (s,S)",62,157.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",63,170.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",64,163.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",65,160.57999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",66,173.23999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",67,192.42000000000002
+small_bernoulli,PPO,"Base-stock (s,S)",68,167.76
+small_bernoulli,PPO,"Base-stock (s,S)",69,162.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",70,170.1
+small_bernoulli,PPO,"Base-stock (s,S)",71,170.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",72,176.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",73,167.1
+small_bernoulli,PPO,"Base-stock (s,S)",74,159.51
+small_bernoulli,PPO,"Base-stock (s,S)",75,185.26
+small_bernoulli,PPO,"Base-stock (s,S)",76,158.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",77,158.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",78,163.69
+small_bernoulli,PPO,"Base-stock (s,S)",79,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",80,162.57
+small_bernoulli,PPO,"Base-stock (s,S)",81,184.92000000000002
+small_bernoulli,PPO,"Base-stock (s,S)",82,177.1
+small_bernoulli,PPO,"Base-stock (s,S)",83,166.17999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",84,170.97
+small_bernoulli,PPO,"Base-stock (s,S)",85,181.4
+small_bernoulli,PPO,"Base-stock (s,S)",86,175.19
+small_bernoulli,PPO,"Base-stock (s,S)",87,164.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",88,188.32999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",89,160.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",90,200.85000000000002
+small_bernoulli,PPO,"Base-stock (s,S)",91,160.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",92,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",93,161.76999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",94,197.06
+small_bernoulli,PPO,"Base-stock (s,S)",95,163.10999999999999
+small_bernoulli,PPO,"Base-stock (s,S)",96,171.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",97,188.6
+small_bernoulli,PPO,"Base-stock (s,S)",98,166.69
+small_bernoulli,PPO,"Base-stock (s,S)",99,188.32999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",100,195.26
+small_bernoulli,PPO,"Base-stock (s,S)",101,163.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",102,172.23999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",103,176.26
+small_bernoulli,PPO,"Base-stock (s,S)",104,179.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",105,196.06
+small_bernoulli,PPO,"Base-stock (s,S)",106,176.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",107,160.04
+small_bernoulli,PPO,"Base-stock (s,S)",108,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",109,179.6
+small_bernoulli,PPO,"Base-stock (s,S)",110,179.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",111,188.97
+small_bernoulli,PPO,"Base-stock (s,S)",112,162.57
+small_bernoulli,PPO,"Base-stock (s,S)",113,179.17
+small_bernoulli,PPO,"Base-stock (s,S)",114,185.52999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",115,177.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",116,179.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",117,169.1
+small_bernoulli,PPO,"Base-stock (s,S)",118,178.17
+small_bernoulli,PPO,"Base-stock (s,S)",119,183.99
+small_bernoulli,PPO,"Base-stock (s,S)",120,168.17
+small_bernoulli,PPO,"Base-stock (s,S)",121,158.22999999999996
+small_bernoulli,PPO,"Base-stock (s,S)",122,157.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",123,181.1
+small_bernoulli,PPO,"Base-stock (s,S)",124,162.17
+small_bernoulli,PPO,"Base-stock (s,S)",125,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",126,166.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",127,163.70999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",128,206.13
+small_bernoulli,PPO,"Base-stock (s,S)",129,173.64
+small_bernoulli,PPO,"Base-stock (s,S)",130,178.17
+small_bernoulli,PPO,"Base-stock (s,S)",131,202.99
+small_bernoulli,PPO,"Base-stock (s,S)",132,161.57
+small_bernoulli,PPO,"Base-stock (s,S)",133,171.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",134,160.17
+small_bernoulli,PPO,"Base-stock (s,S)",135,158.1
+small_bernoulli,PPO,"Base-stock (s,S)",136,159.1
+small_bernoulli,PPO,"Base-stock (s,S)",137,157.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",138,189.17
+small_bernoulli,PPO,"Base-stock (s,S)",139,164.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",140,175.1
+small_bernoulli,PPO,"Base-stock (s,S)",141,159.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",142,159.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",143,176.52999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",144,159.17
+small_bernoulli,PPO,"Base-stock (s,S)",145,192.56
+small_bernoulli,PPO,"Base-stock (s,S)",146,163.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",147,158.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",148,169.1
+small_bernoulli,PPO,"Base-stock (s,S)",149,178.6
+small_bernoulli,PPO,"Base-stock (s,S)",150,160.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",151,164.50999999999996
+small_bernoulli,PPO,"Base-stock (s,S)",152,158.57
+small_bernoulli,PPO,"Base-stock (s,S)",153,157.9
+small_bernoulli,PPO,"Base-stock (s,S)",154,159.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",155,169.1
+small_bernoulli,PPO,"Base-stock (s,S)",156,159.1
+small_bernoulli,PPO,"Base-stock (s,S)",157,190.17
+small_bernoulli,PPO,"Base-stock (s,S)",158,159.51
+small_bernoulli,PPO,"Base-stock (s,S)",159,176.45999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",160,187.32999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",161,163.64
+small_bernoulli,PPO,"Base-stock (s,S)",162,169.1
+small_bernoulli,PPO,"Base-stock (s,S)",163,164.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",164,169.6
+small_bernoulli,PPO,"Base-stock (s,S)",165,163.70999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",166,163.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",167,177.26
+small_bernoulli,PPO,"Base-stock (s,S)",168,173.76
+small_bernoulli,PPO,"Base-stock (s,S)",169,162.64
+small_bernoulli,PPO,"Base-stock (s,S)",170,164.70999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",171,164.19
+small_bernoulli,PPO,"Base-stock (s,S)",172,165.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",173,195.45999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",174,176.19
+small_bernoulli,PPO,"Base-stock (s,S)",175,156.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",176,163.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",177,168.9
+small_bernoulli,PPO,"Base-stock (s,S)",178,160.1
+small_bernoulli,PPO,"Base-stock (s,S)",179,184.19
+small_bernoulli,PPO,"Base-stock (s,S)",180,163.23999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",181,164.64
+small_bernoulli,PPO,"Base-stock (s,S)",182,157.1
+small_bernoulli,PPO,"Base-stock (s,S)",183,162.57999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",184,168.52999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",185,174.26
+small_bernoulli,PPO,"Base-stock (s,S)",186,161.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",187,188.9
+small_bernoulli,PPO,"Base-stock (s,S)",188,193.12
+small_bernoulli,PPO,"Base-stock (s,S)",189,157.44
+small_bernoulli,PPO,"Base-stock (s,S)",190,158.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",191,159.1
+small_bernoulli,PPO,"Base-stock (s,S)",192,176.76
+small_bernoulli,PPO,"Base-stock (s,S)",193,170.23999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",194,162.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",195,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",196,156.29999999999995
+small_bernoulli,PPO,"Base-stock (s,S)",197,161.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",198,163.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",199,160.51
+small_bernoulli,PPO,"Base-stock (s,S)",200,158.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",201,176.9
+small_bernoulli,PPO,"Base-stock (s,S)",202,157.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",203,189.17
+small_bernoulli,PPO,"Base-stock (s,S)",204,166.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",205,177.1
+small_bernoulli,PPO,"Base-stock (s,S)",206,163.1
+small_bernoulli,PPO,"Base-stock (s,S)",207,162.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",208,163.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",209,166.70999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",210,182.17
+small_bernoulli,PPO,"Base-stock (s,S)",211,171.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",212,175.19
+small_bernoulli,PPO,"Base-stock (s,S)",213,183.39
+small_bernoulli,PPO,"Base-stock (s,S)",214,158.9
+small_bernoulli,PPO,"Base-stock (s,S)",215,186.19
+small_bernoulli,PPO,"Base-stock (s,S)",216,172.17
+small_bernoulli,PPO,"Base-stock (s,S)",217,185.63
+small_bernoulli,PPO,"Base-stock (s,S)",218,187.52999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",219,158.76
+small_bernoulli,PPO,"Base-stock (s,S)",220,182.92000000000002
+small_bernoulli,PPO,"Base-stock (s,S)",221,185.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",222,161.76999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",223,167.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",224,177.1
+small_bernoulli,PPO,"Base-stock (s,S)",225,180.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",226,169.1
+small_bernoulli,PPO,"Base-stock (s,S)",227,163.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",228,160.1
+small_bernoulli,PPO,"Base-stock (s,S)",229,170.17
+small_bernoulli,PPO,"Base-stock (s,S)",230,168.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",231,185.76
+small_bernoulli,PPO,"Base-stock (s,S)",232,163.10999999999999
+small_bernoulli,PPO,"Base-stock (s,S)",233,166.50999999999996
+small_bernoulli,PPO,"Base-stock (s,S)",234,185.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",235,189.6
+small_bernoulli,PPO,"Base-stock (s,S)",236,179.4
+small_bernoulli,PPO,"Base-stock (s,S)",237,181.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",238,167.4
+small_bernoulli,PPO,"Base-stock (s,S)",239,167.26
+small_bernoulli,PPO,"Base-stock (s,S)",240,157.02999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",241,177.82999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",242,168.52999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",243,173.95999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",244,171.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",245,180.32999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",246,162.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",247,164.36999999999998
+small_bernoulli,PPO,"Base-stock (s,S)",248,164.43999999999997
+small_bernoulli,PPO,"Base-stock (s,S)",249,169.36999999999998
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),0,354.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),1,324.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),2,376.17
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),3,314.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),4,353.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),5,299.91
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),6,306.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),7,401.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),8,383.87000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),9,354.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),10,327.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),11,324.44000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),12,316.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),13,299.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),14,337.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),15,402.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),16,336.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),17,334.71000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),18,325.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),19,343.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),20,363.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),21,384.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),22,374.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),23,365.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),24,318.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),25,344.64000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),26,381.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),27,326.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),28,288.44000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),29,345.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),30,363.37000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),31,322.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),32,315.14
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),33,365.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),34,354.43999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),35,412.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),36,354.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),37,301.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),38,383.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),39,355.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),40,317.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),41,354.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),42,307.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),43,394.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),44,297.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),45,343.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),46,316.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),47,317.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),48,362.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),49,336.1700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),50,317.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),51,363.13999999999993
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),52,307.17
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),53,337.74
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),54,393.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),55,335.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),56,364.37000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),57,315.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),58,333.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),59,335.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),60,344.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),61,391.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),62,383.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),63,296.9100000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),64,411.27
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),65,307.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),66,345.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),67,383.23999999999995
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),68,316.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),69,344.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),70,298.44000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),71,353.7700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),72,314.64000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),73,393.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),74,305.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),75,366.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),76,373.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),77,362.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),78,355.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),79,344.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),80,333.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),81,374.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),82,306.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),83,296.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),84,375.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),85,308.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),86,344.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),87,323.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),88,347.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),89,353.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),90,412.73999999999995
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),91,353.87000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),92,354.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),93,323.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),94,365.93999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),95,316.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),96,353.87000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),97,348.3399999999999
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),98,315.14000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),99,348.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),100,365.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),101,346.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),102,366.46999999999997
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),103,335.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),104,316.81
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),105,365.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),106,337.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),107,334.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),108,345.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),109,318.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),110,296.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),111,339.34
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),112,334.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),113,307.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),114,335.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),115,326.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),116,306.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),117,384.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),118,318.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),119,384.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),120,395.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),121,306.71000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),122,383.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),123,286.74
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),124,365.57
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),125,344.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),126,316.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),127,326.77
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),128,386.93999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),129,345.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),130,317.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),131,404.84
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),132,354.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),133,299.61000000000007
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),134,364.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),135,374.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),136,385.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),137,392.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),138,318.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),139,412.27
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),140,326.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),141,353.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),142,352.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),143,325.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),144,384.77
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),145,385.23999999999995
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),146,346.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),147,297.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),148,308.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),149,317.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),150,354.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),151,327.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),152,352.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),153,394.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),154,353.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),155,298.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),156,364.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),157,319.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),158,315.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),159,324.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),160,347.73999999999995
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),161,325.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),162,384.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),163,325.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),164,308.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),165,325.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),166,334.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),167,336.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),168,355.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),169,335.77
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),170,326.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),171,355.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),172,315.3400000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),173,354.93999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),174,345.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),175,393.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),176,346.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),177,318.34
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),178,375.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),179,364.93999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),180,347.17
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),181,325.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),182,373.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),183,296.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),184,317.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),185,344.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),186,354.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),187,328.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),188,372.93999999999994
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),189,335.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),190,374.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),191,374.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),192,335.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),193,299.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),194,333.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),195,355.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),196,382.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),197,344.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),198,346.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),199,305.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),200,394.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),201,327.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),202,394.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),203,318.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),204,317.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),205,327.44
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),206,345.1700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),207,334.57000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),208,335.87000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),209,316.97
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),210,298.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),211,343.7700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),212,344.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),213,353.14
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),214,287.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),215,343.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),216,365.46999999999997
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),217,357.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),218,336.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),219,296.94000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),220,373.74
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),221,346.24
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),222,334.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),223,306.3400000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),224,393.27
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),225,307.81
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),226,374.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),227,346.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),228,354.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),229,299.44000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),230,383.07000000000005
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),231,344.54
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),232,316.27000000000004
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),233,317.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),234,356.34
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),235,317.94
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),236,317.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),237,364.57
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),238,327.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),239,326.04
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),240,393.37
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),241,403.87
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),242,328.03999999999996
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),243,334.34000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),244,287.9100000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),245,317.84000000000003
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),246,344.87000000000006
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),247,335.47
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),248,314.6700000000001
+small_bernoulli,PPO,Two-stage MILP (DRLBD module),249,286.7100000000001
+small_bernoulli,PPO,Exact one-step DP,0,356.37
+small_bernoulli,PPO,Exact one-step DP,1,325.44
+small_bernoulli,PPO,Exact one-step DP,2,377.97
+small_bernoulli,PPO,Exact one-step DP,3,315.37
+small_bernoulli,PPO,Exact one-step DP,4,355.03999999999996
+small_bernoulli,PPO,Exact one-step DP,5,301.71000000000004
+small_bernoulli,PPO,Exact one-step DP,6,308.23999999999995
+small_bernoulli,PPO,Exact one-step DP,7,323.54
+small_bernoulli,PPO,Exact one-step DP,8,306.14000000000004
+small_bernoulli,PPO,Exact one-step DP,9,356.37
+small_bernoulli,PPO,Exact one-step DP,10,328.84
+small_bernoulli,PPO,Exact one-step DP,11,324.44000000000005
+small_bernoulli,PPO,Exact one-step DP,12,318.0400000000001
+small_bernoulli,PPO,Exact one-step DP,13,300.34000000000003
+small_bernoulli,PPO,Exact one-step DP,14,338.34000000000003
+small_bernoulli,PPO,Exact one-step DP,15,325.53999999999996
+small_bernoulli,PPO,Exact one-step DP,16,337.34000000000003
+small_bernoulli,PPO,Exact one-step DP,17,335.81
+small_bernoulli,PPO,Exact one-step DP,18,326.57000000000005
+small_bernoulli,PPO,Exact one-step DP,19,344.87000000000006
+small_bernoulli,PPO,Exact one-step DP,20,365.37000000000006
+small_bernoulli,PPO,Exact one-step DP,21,385.94000000000005
+small_bernoulli,PPO,Exact one-step DP,22,297.64000000000004
+small_bernoulli,PPO,Exact one-step DP,23,366.84
+small_bernoulli,PPO,Exact one-step DP,24,320.64
+small_bernoulli,PPO,Exact one-step DP,25,345.74
+small_bernoulli,PPO,Exact one-step DP,26,303.54
+small_bernoulli,PPO,Exact one-step DP,27,326.74
+small_bernoulli,PPO,Exact one-step DP,28,290.24
+small_bernoulli,PPO,Exact one-step DP,29,347.37
+small_bernoulli,PPO,Exact one-step DP,30,286.54
+small_bernoulli,PPO,Exact one-step DP,31,322.44
+small_bernoulli,PPO,Exact one-step DP,32,316.94
+small_bernoulli,PPO,Exact one-step DP,33,366.93999999999994
+small_bernoulli,PPO,Exact one-step DP,34,356.23999999999995
+small_bernoulli,PPO,Exact one-step DP,35,335.14
+small_bernoulli,PPO,Exact one-step DP,36,277.64000000000004
+small_bernoulli,PPO,Exact one-step DP,37,302.84000000000003
+small_bernoulli,PPO,Exact one-step DP,38,384.94000000000005
+small_bernoulli,PPO,Exact one-step DP,39,357.37
+small_bernoulli,PPO,Exact one-step DP,40,318.47
+small_bernoulli,PPO,Exact one-step DP,41,356.14
+small_bernoulli,PPO,Exact one-step DP,42,308.44000000000005
+small_bernoulli,PPO,Exact one-step DP,43,317.53999999999996
+small_bernoulli,PPO,Exact one-step DP,44,299.74000000000007
+small_bernoulli,PPO,Exact one-step DP,45,343.44
+small_bernoulli,PPO,Exact one-step DP,46,317.47
+small_bernoulli,PPO,Exact one-step DP,47,319.34000000000003
+small_bernoulli,PPO,Exact one-step DP,48,285.64000000000004
+small_bernoulli,PPO,Exact one-step DP,49,337.97
+small_bernoulli,PPO,Exact one-step DP,50,319.27000000000004
+small_bernoulli,PPO,Exact one-step DP,51,364.93999999999994
+small_bernoulli,PPO,Exact one-step DP,52,308.27000000000004
+small_bernoulli,PPO,Exact one-step DP,53,338.14
+small_bernoulli,PPO,Exact one-step DP,54,316.24
+small_bernoulli,PPO,Exact one-step DP,55,337.37
+small_bernoulli,PPO,Exact one-step DP,56,286.64000000000004
+small_bernoulli,PPO,Exact one-step DP,57,316.47
+small_bernoulli,PPO,Exact one-step DP,58,335.47
+small_bernoulli,PPO,Exact one-step DP,59,337.04
+small_bernoulli,PPO,Exact one-step DP,60,346.37
+small_bernoulli,PPO,Exact one-step DP,61,315.04
+small_bernoulli,PPO,Exact one-step DP,62,306.24
+small_bernoulli,PPO,Exact one-step DP,63,298.7100000000001
+small_bernoulli,PPO,Exact one-step DP,64,332.84
+small_bernoulli,PPO,Exact one-step DP,65,308.47
+small_bernoulli,PPO,Exact one-step DP,66,347.27000000000004
+small_bernoulli,PPO,Exact one-step DP,67,384.3399999999999
+small_bernoulli,PPO,Exact one-step DP,68,318.0400000000001
+small_bernoulli,PPO,Exact one-step DP,69,346.47
+small_bernoulli,PPO,Exact one-step DP,70,300.24
+small_bernoulli,PPO,Exact one-step DP,71,287.94000000000005
+small_bernoulli,PPO,Exact one-step DP,72,315.74
+small_bernoulli,PPO,Exact one-step DP,73,316.53999999999996
+small_bernoulli,PPO,Exact one-step DP,74,306.47
+small_bernoulli,PPO,Exact one-step DP,75,367.8399999999999
+small_bernoulli,PPO,Exact one-step DP,76,296.24
+small_bernoulli,PPO,Exact one-step DP,77,364.37000000000006
+small_bernoulli,PPO,Exact one-step DP,78,357.24
+small_bernoulli,PPO,Exact one-step DP,79,346.37
+small_bernoulli,PPO,Exact one-step DP,80,334.97
+small_bernoulli,PPO,Exact one-step DP,81,375.93999999999994
+small_bernoulli,PPO,Exact one-step DP,82,308.14
+small_bernoulli,PPO,Exact one-step DP,83,297.57000000000005
+small_bernoulli,PPO,Exact one-step DP,84,299.14
+small_bernoulli,PPO,Exact one-step DP,85,310.64
+small_bernoulli,PPO,Exact one-step DP,86,345.84
+small_bernoulli,PPO,Exact one-step DP,87,325.47
+small_bernoulli,PPO,Exact one-step DP,88,348.93999999999994
+small_bernoulli,PPO,Exact one-step DP,89,276.24
+small_bernoulli,PPO,Exact one-step DP,90,413.84
+small_bernoulli,PPO,Exact one-step DP,91,355.6700000000001
+small_bernoulli,PPO,Exact one-step DP,92,355.7700000000001
+small_bernoulli,PPO,Exact one-step DP,93,324.97
+small_bernoulli,PPO,Exact one-step DP,94,367.73999999999995
+small_bernoulli,PPO,Exact one-step DP,95,317.37
+small_bernoulli,PPO,Exact one-step DP,96,355.6700000000001
+small_bernoulli,PPO,Exact one-step DP,97,350.13999999999993
+small_bernoulli,PPO,Exact one-step DP,98,316.94000000000005
+small_bernoulli,PPO,Exact one-step DP,99,338.8399999999999
+small_bernoulli,PPO,Exact one-step DP,100,366.8399999999999
+small_bernoulli,PPO,Exact one-step DP,101,347.7700000000001
+small_bernoulli,PPO,Exact one-step DP,102,368.27
+small_bernoulli,PPO,Exact one-step DP,103,337.04
+small_bernoulli,PPO,Exact one-step DP,104,318.60999999999996
+small_bernoulli,PPO,Exact one-step DP,105,366.94
+small_bernoulli,PPO,Exact one-step DP,106,338.34000000000003
+small_bernoulli,PPO,Exact one-step DP,107,335.37
+small_bernoulli,PPO,Exact one-step DP,108,268.64000000000004
+small_bernoulli,PPO,Exact one-step DP,109,319.84
+small_bernoulli,PPO,Exact one-step DP,110,297.34000000000003
+small_bernoulli,PPO,Exact one-step DP,111,341.14
+small_bernoulli,PPO,Exact one-step DP,112,335.87
+small_bernoulli,PPO,Exact one-step DP,113,309.34000000000003
+small_bernoulli,PPO,Exact one-step DP,114,336.94
+small_bernoulli,PPO,Exact one-step DP,115,328.23999999999995
+small_bernoulli,PPO,Exact one-step DP,116,308.23999999999995
+small_bernoulli,PPO,Exact one-step DP,117,307.53999999999996
+small_bernoulli,PPO,Exact one-step DP,118,320.23999999999995
+small_bernoulli,PPO,Exact one-step DP,119,386.74
+small_bernoulli,PPO,Exact one-step DP,120,318.53999999999996
+small_bernoulli,PPO,Exact one-step DP,121,307.81000000000006
+small_bernoulli,PPO,Exact one-step DP,122,385.37000000000006
+small_bernoulli,PPO,Exact one-step DP,123,288.53999999999996
+small_bernoulli,PPO,Exact one-step DP,124,357.97
+small_bernoulli,PPO,Exact one-step DP,125,346.37000000000006
+small_bernoulli,PPO,Exact one-step DP,126,317.57000000000005
+small_bernoulli,PPO,Exact one-step DP,127,327.87
+small_bernoulli,PPO,Exact one-step DP,128,388.73999999999995
+small_bernoulli,PPO,Exact one-step DP,129,346.97
+small_bernoulli,PPO,Exact one-step DP,130,319.34000000000003
+small_bernoulli,PPO,Exact one-step DP,131,405.93999999999994
+small_bernoulli,PPO,Exact one-step DP,132,355.97
+small_bernoulli,PPO,Exact one-step DP,133,300.7100000000001
+small_bernoulli,PPO,Exact one-step DP,134,298.64000000000004
+small_bernoulli,PPO,Exact one-step DP,135,297.24
+small_bernoulli,PPO,Exact one-step DP,136,308.54
+small_bernoulli,PPO,Exact one-step DP,137,315.64
+small_bernoulli,PPO,Exact one-step DP,138,319.53999999999996
+small_bernoulli,PPO,Exact one-step DP,139,333.84
+small_bernoulli,PPO,Exact one-step DP,140,328.14
+small_bernoulli,PPO,Exact one-step DP,141,288.64000000000004
+small_bernoulli,PPO,Exact one-step DP,142,354.37000000000006
+small_bernoulli,PPO,Exact one-step DP,143,327.04
+small_bernoulli,PPO,Exact one-step DP,144,307.94
+small_bernoulli,PPO,Exact one-step DP,145,386.3399999999999
+small_bernoulli,PPO,Exact one-step DP,146,347.7700000000001
+small_bernoulli,PPO,Exact one-step DP,147,299.0400000000001
+small_bernoulli,PPO,Exact one-step DP,148,310.23999999999995
+small_bernoulli,PPO,Exact one-step DP,149,319.74
+small_bernoulli,PPO,Exact one-step DP,150,277.64000000000004
+small_bernoulli,PPO,Exact one-step DP,151,328.47
+small_bernoulli,PPO,Exact one-step DP,152,354.77000000000004
+small_bernoulli,PPO,Exact one-step DP,153,318.14
+small_bernoulli,PPO,Exact one-step DP,154,355.37000000000006
+small_bernoulli,PPO,Exact one-step DP,155,300.14
+small_bernoulli,PPO,Exact one-step DP,156,287.24
+small_bernoulli,PPO,Exact one-step DP,157,320.34000000000003
+small_bernoulli,PPO,Exact one-step DP,158,317.47
+small_bernoulli,PPO,Exact one-step DP,159,326.04
+small_bernoulli,PPO,Exact one-step DP,160,348.8399999999999
+small_bernoulli,PPO,Exact one-step DP,161,327.07000000000005
+small_bernoulli,PPO,Exact one-step DP,162,307.53999999999996
+small_bernoulli,PPO,Exact one-step DP,163,327.47
+small_bernoulli,PPO,Exact one-step DP,164,310.74
+small_bernoulli,PPO,Exact one-step DP,165,326.97
+small_bernoulli,PPO,Exact one-step DP,166,336.47
+small_bernoulli,PPO,Exact one-step DP,167,337.84
+small_bernoulli,PPO,Exact one-step DP,168,356.34000000000003
+small_bernoulli,PPO,Exact one-step DP,169,336.87
+small_bernoulli,PPO,Exact one-step DP,170,327.97
+small_bernoulli,PPO,Exact one-step DP,171,356.84
+small_bernoulli,PPO,Exact one-step DP,172,316.44000000000005
+small_bernoulli,PPO,Exact one-step DP,173,356.03999999999996
+small_bernoulli,PPO,Exact one-step DP,174,346.14
+small_bernoulli,PPO,Exact one-step DP,175,315.54
+small_bernoulli,PPO,Exact one-step DP,176,347.47
+small_bernoulli,PPO,Exact one-step DP,177,320.14
+small_bernoulli,PPO,Exact one-step DP,178,298.54
+small_bernoulli,PPO,Exact one-step DP,179,366.03999999999996
+small_bernoulli,PPO,Exact one-step DP,180,348.97
+small_bernoulli,PPO,Exact one-step DP,181,326.97
+small_bernoulli,PPO,Exact one-step DP,182,296.24
+small_bernoulli,PPO,Exact one-step DP,183,298.37
+small_bernoulli,PPO,Exact one-step DP,184,319.04
+small_bernoulli,PPO,Exact one-step DP,185,346.03999999999996
+small_bernoulli,PPO,Exact one-step DP,186,277.24
+small_bernoulli,PPO,Exact one-step DP,187,330.04
+small_bernoulli,PPO,Exact one-step DP,188,374.03999999999996
+small_bernoulli,PPO,Exact one-step DP,189,336.47
+small_bernoulli,PPO,Exact one-step DP,190,297.64000000000004
+small_bernoulli,PPO,Exact one-step DP,191,297.53999999999996
+small_bernoulli,PPO,Exact one-step DP,192,336.64000000000004
+small_bernoulli,PPO,Exact one-step DP,193,301.34000000000003
+small_bernoulli,PPO,Exact one-step DP,194,256.74
+small_bernoulli,PPO,Exact one-step DP,195,357.37000000000006
+small_bernoulli,PPO,Exact one-step DP,196,384.37000000000006
+small_bernoulli,PPO,Exact one-step DP,197,346.37000000000006
+small_bernoulli,PPO,Exact one-step DP,198,348.47
+small_bernoulli,PPO,Exact one-step DP,199,307.27000000000004
+small_bernoulli,PPO,Exact one-step DP,200,317.53999999999996
+small_bernoulli,PPO,Exact one-step DP,201,329.04
+small_bernoulli,PPO,Exact one-step DP,202,316.44
+small_bernoulli,PPO,Exact one-step DP,203,308.53999999999996
+small_bernoulli,PPO,Exact one-step DP,204,318.47
+small_bernoulli,PPO,Exact one-step DP,205,329.23999999999995
+small_bernoulli,PPO,Exact one-step DP,206,346.97
+small_bernoulli,PPO,Exact one-step DP,207,336.37
+small_bernoulli,PPO,Exact one-step DP,208,337.6700000000001
+small_bernoulli,PPO,Exact one-step DP,209,318.07000000000005
+small_bernoulli,PPO,Exact one-step DP,210,300.64000000000004
+small_bernoulli,PPO,Exact one-step DP,211,277.94000000000005
+small_bernoulli,PPO,Exact one-step DP,212,346.03999999999996
+small_bernoulli,PPO,Exact one-step DP,213,354.94
+small_bernoulli,PPO,Exact one-step DP,214,289.74
+small_bernoulli,PPO,Exact one-step DP,215,345.14
+small_bernoulli,PPO,Exact one-step DP,216,367.27
+small_bernoulli,PPO,Exact one-step DP,217,358.14
+small_bernoulli,PPO,Exact one-step DP,218,337.84
+small_bernoulli,PPO,Exact one-step DP,219,298.0400000000001
+small_bernoulli,PPO,Exact one-step DP,220,374.84000000000003
+small_bernoulli,PPO,Exact one-step DP,221,347.34000000000003
+small_bernoulli,PPO,Exact one-step DP,222,335.97
+small_bernoulli,PPO,Exact one-step DP,223,307.44000000000005
+small_bernoulli,PPO,Exact one-step DP,224,315.53999999999996
+small_bernoulli,PPO,Exact one-step DP,225,309.60999999999996
+small_bernoulli,PPO,Exact one-step DP,226,297.24
+small_bernoulli,PPO,Exact one-step DP,227,347.47
+small_bernoulli,PPO,Exact one-step DP,228,277.24
+small_bernoulli,PPO,Exact one-step DP,229,301.24
+small_bernoulli,PPO,Exact one-step DP,230,306.24
+small_bernoulli,PPO,Exact one-step DP,231,345.64000000000004
+small_bernoulli,PPO,Exact one-step DP,232,317.37
+small_bernoulli,PPO,Exact one-step DP,233,318.7700000000001
+small_bernoulli,PPO,Exact one-step DP,234,358.14
+small_bernoulli,PPO,Exact one-step DP,235,319.74
+small_bernoulli,PPO,Exact one-step DP,236,319.64
+small_bernoulli,PPO,Exact one-step DP,237,366.37
+small_bernoulli,PPO,Exact one-step DP,238,329.64
+small_bernoulli,PPO,Exact one-step DP,239,327.84
+small_bernoulli,PPO,Exact one-step DP,240,316.54
+small_bernoulli,PPO,Exact one-step DP,241,326.14
+small_bernoulli,PPO,Exact one-step DP,242,329.84
+small_bernoulli,PPO,Exact one-step DP,243,335.44
+small_bernoulli,PPO,Exact one-step DP,244,300.7100000000001
+small_bernoulli,PPO,Exact one-step DP,245,318.24
+small_bernoulli,PPO,Exact one-step DP,246,346.6700000000001
+small_bernoulli,PPO,Exact one-step DP,247,336.57000000000005
+small_bernoulli,PPO,Exact one-step DP,248,316.47
+small_bernoulli,PPO,Exact one-step DP,249,288.51000000000005
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",0,153.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",1,190.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",2,162.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",3,138.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",4,199.38999999999996
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",5,156.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",6,170.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",7,210.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",8,183.64000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",9,165.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",10,160.96
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",11,188.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",12,180.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",13,163.33999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",14,180.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",15,210.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",16,181.04000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",17,179.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",18,146.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",19,163.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",20,183.14000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",21,174.19
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",22,161.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",23,229.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",24,164.8
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",25,189.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",26,187.14000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",27,182.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",28,328.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",29,144.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",30,162.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",31,198.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",32,162.06
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",33,168.68999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",34,186.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",35,208.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",36,164.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",37,141.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",38,210.02
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",39,154.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",40,147.88
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",41,160.29
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",42,161.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",43,184.54000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",44,163.2
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",45,194.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",46,138.80999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",47,170.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",48,182.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",49,147.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",50,137.88000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",51,178.09
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",52,151.38
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",53,161.13
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",54,202.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",55,137.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",56,328.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",57,139.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",58,144.04000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",59,158.26
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",60,155.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",61,187.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",62,188.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",63,175.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",64,174.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",65,148.88
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",66,146.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",67,212.54000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",68,167.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",69,154.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",70,151.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",71,142.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",72,169.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",73,179.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",74,148.70999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",75,169.26000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",76,184.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",77,172.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",78,148.39
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",79,320.14000000000004
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",80,144.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",81,167.11999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",82,160.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",83,138.88
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",84,173.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",85,165.8
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",86,156.49
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",87,145.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",88,172.33000000000004
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",89,172.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",90,391.15
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",91,155.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",92,156.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",93,145.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",94,200.35999999999999
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",95,138.70999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",96,143.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",97,182.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",98,165.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",99,172.33000000000004
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",100,178.35999999999999
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",101,136.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",102,166.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",103,169.26
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",104,172.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",105,188.35999999999999
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",106,181.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",107,143.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",108,155.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",109,172.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",110,149.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",111,160.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",112,143.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",113,163.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",114,177.63
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",115,192.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",116,171.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",117,181.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",118,182.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",119,174.08999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",120,185.54000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",121,164.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",122,194.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",123,152.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",124,144.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",125,157.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",126,138.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",127,149.91
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",128,190.13000000000005
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",129,146.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",130,173.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",131,186.99000000000004
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",132,155.14000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",133,156.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",134,151.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",135,163.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",136,163.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",137,203.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",138,162.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",139,200.14000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",140,200.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",141,163.04000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",142,174.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",143,179.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",144,182.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",145,214.54000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",146,136.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",147,144.63
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",148,172.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",149,163.20000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",150,143.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",151,149.60999999999999
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",152,163.33999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",153,193.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",154,177.64000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",155,162.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",156,174.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",157,171.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",158,149.80999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",159,197.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",160,170.43
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",161,139.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",162,161.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",163,136.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",164,350.20000000000005
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",165,168.30999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",166,146.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",167,176.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",168,185.64000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",169,158.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",170,148.70999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",171,216.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",172,191.54000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",173,197.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",174,161.29
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",175,191.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",176,141.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",177,192.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",178,160.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",179,167.48999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",180,155.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",181,159.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",182,171.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",183,140.38000000000002
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",184,169.14000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",185,199.75999999999996
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",186,164.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",187,179.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",188,214.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",189,134.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",190,172.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",191,182.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",192,170.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",193,178.63999999999996
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",194,144.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",195,152.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",196,194.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",197,156.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",198,133.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",199,149.20999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",200,160.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",201,171.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",202,153.32999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",203,162.74
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",204,150.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",205,190.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",206,166.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",207,145.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",208,137.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",209,137.60999999999999
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",210,144.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",211,144.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",212,160.29
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",213,165.39
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",214,175.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",215,159.19000000000003
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",216,154.93999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",217,231.43999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",218,199.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",219,161.64000000000001
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",220,207.52
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",221,197.54
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",222,134.44
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",223,140.95999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",224,202.73999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",225,153.33999999999997
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",226,161.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",227,156.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",228,160.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",229,152.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",230,192.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",231,189.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",232,149.70999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",233,139.20999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",234,222.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",235,160.04
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",236,170.24
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",237,153.64
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",238,183.7
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",239,193.66
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",240,160.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",241,177.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",242,180.84
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",243,189.94
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",244,166.14
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",245,165.43
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",246,134.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",247,157.23999999999998
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",248,138.34
+small_bernoulli,PPO,"CNN-MPC (selected, N=200)",249,163.14
+small_bernoulli,Base-stock rule,Greedy fill,0,173.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,1,189.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,2,171.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,3,148.37
+small_bernoulli,Base-stock rule,Greedy fill,4,199.89
+small_bernoulli,Base-stock rule,Greedy fill,5,204.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,6,201.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,7,188.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,8,171.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,9,160.10000000000002
+small_bernoulli,Base-stock rule,Greedy fill,10,182.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,11,170.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,12,191.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,13,203.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,14,179.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,15,190.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,16,200.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,17,199.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,18,165.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,19,169.77
+small_bernoulli,Base-stock rule,Greedy fill,20,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,21,210.59
+small_bernoulli,Base-stock rule,Greedy fill,22,170.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,23,198.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,24,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,25,210.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,26,181.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,27,189.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,28,181.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,29,173.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,30,171.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,31,181.89
+small_bernoulli,Base-stock rule,Greedy fill,32,180.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,33,213.59
+small_bernoulli,Base-stock rule,Greedy fill,34,209.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,35,189.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,36,163.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,37,183.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,38,200.62
+small_bernoulli,Base-stock rule,Greedy fill,39,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,40,160.68
+small_bernoulli,Base-stock rule,Greedy fill,41,191.58999999999997
+small_bernoulli,Base-stock rule,Greedy fill,42,170.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,43,180.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,44,192.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,45,169.89
+small_bernoulli,Base-stock rule,Greedy fill,46,156.31
+small_bernoulli,Base-stock rule,Greedy fill,47,202.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,48,180.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,49,164.07
+small_bernoulli,Base-stock rule,Greedy fill,50,156.98000000000002
+small_bernoulli,Base-stock rule,Greedy fill,51,219.89
+small_bernoulli,Base-stock rule,Greedy fill,52,167.98000000000002
+small_bernoulli,Base-stock rule,Greedy fill,53,213.52999999999997
+small_bernoulli,Base-stock rule,Greedy fill,54,180.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,55,163.07
+small_bernoulli,Base-stock rule,Greedy fill,56,161.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,57,148.33999999999997
+small_bernoulli,Base-stock rule,Greedy fill,58,173.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,59,201.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,60,163.1
+small_bernoulli,Base-stock rule,Greedy fill,61,167.83
+small_bernoulli,Base-stock rule,Greedy fill,62,181.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,63,192.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,64,189.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,65,161.68
+small_bernoulli,Base-stock rule,Greedy fill,66,183.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,67,210.61999999999998
+small_bernoulli,Base-stock rule,Greedy fill,68,182.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,69,162.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,70,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,71,179.77
+small_bernoulli,Base-stock rule,Greedy fill,72,180.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,73,190.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,74,168.01
+small_bernoulli,Base-stock rule,Greedy fill,75,210.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,76,182.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,77,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,78,179.89
+small_bernoulli,Base-stock rule,Greedy fill,79,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,80,160.77
+small_bernoulli,Base-stock rule,Greedy fill,81,191.62
+small_bernoulli,Base-stock rule,Greedy fill,82,200.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,83,146.28000000000003
+small_bernoulli,Base-stock rule,Greedy fill,84,182.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,85,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,86,201.89
+small_bernoulli,Base-stock rule,Greedy fill,87,165.1
+small_bernoulli,Base-stock rule,Greedy fill,88,213.52999999999997
+small_bernoulli,Base-stock rule,Greedy fill,89,184.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,90,219.65
+small_bernoulli,Base-stock rule,Greedy fill,91,165.07
+small_bernoulli,Base-stock rule,Greedy fill,92,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,93,163.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,94,212.56
+small_bernoulli,Base-stock rule,Greedy fill,95,160.01000000000002
+small_bernoulli,Base-stock rule,Greedy fill,96,180.77
+small_bernoulli,Base-stock rule,Greedy fill,97,189.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,98,182.89
+small_bernoulli,Base-stock rule,Greedy fill,99,213.52999999999997
+small_bernoulli,Base-stock rule,Greedy fill,100,221.55999999999997
+small_bernoulli,Base-stock rule,Greedy fill,101,156.04000000000002
+small_bernoulli,Base-stock rule,Greedy fill,102,182.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,103,201.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,104,202.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,105,211.56
+small_bernoulli,Base-stock rule,Greedy fill,106,179.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,107,158.74
+small_bernoulli,Base-stock rule,Greedy fill,108,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,109,202.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,110,183.53
+small_bernoulli,Base-stock rule,Greedy fill,111,211.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,112,162.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,113,201.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,114,209.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,115,201.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,116,203.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,117,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,118,200.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,119,211.59
+small_bernoulli,Base-stock rule,Greedy fill,120,179.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,121,171.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,122,180.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,123,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,124,173.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,125,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,126,165.04
+small_bernoulli,Base-stock rule,Greedy fill,127,172.70999999999998
+small_bernoulli,Base-stock rule,Greedy fill,128,220.53
+small_bernoulli,Base-stock rule,Greedy fill,129,172.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,130,200.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,131,219.59
+small_bernoulli,Base-stock rule,Greedy fill,132,159.77
+small_bernoulli,Base-stock rule,Greedy fill,133,192.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,134,171.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,135,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,136,171.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,137,170.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,138,211.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,139,179.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,140,198.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,141,181.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,142,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,143,200.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,144,164.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,145,208.55999999999997
+small_bernoulli,Base-stock rule,Greedy fill,146,162.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,147,172.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,148,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,149,179.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,150,172.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,151,173.70999999999998
+small_bernoulli,Base-stock rule,Greedy fill,152,180.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,153,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,154,181.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,155,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,156,171.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,157,212.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,158,147.31
+small_bernoulli,Base-stock rule,Greedy fill,159,201.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,160,189.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,161,160.74
+small_bernoulli,Base-stock rule,Greedy fill,162,170.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,163,163.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,164,181.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,165,166.01
+small_bernoulli,Base-stock rule,Greedy fill,166,163.07
+small_bernoulli,Base-stock rule,Greedy fill,167,202.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,168,199.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,169,183.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,170,160.71
+small_bernoulli,Base-stock rule,Greedy fill,171,190.89
+small_bernoulli,Base-stock rule,Greedy fill,172,189.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,173,220.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,174,192.58999999999997
+small_bernoulli,Base-stock rule,Greedy fill,175,169.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,176,174.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,177,192.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,178,172.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,179,188.89
+small_bernoulli,Base-stock rule,Greedy fill,180,173.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,181,185.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,182,180.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,183,149.28
+small_bernoulli,Base-stock rule,Greedy fill,184,181.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,185,199.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,186,163.13
+small_bernoulli,Base-stock rule,Greedy fill,187,190.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,188,209.92
+small_bernoulli,Base-stock rule,Greedy fill,189,156.04000000000002
+small_bernoulli,Base-stock rule,Greedy fill,190,170.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,191,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,192,191.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,193,191.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,194,163.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,195,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,196,179.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,197,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,198,173.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,199,158.01
+small_bernoulli,Base-stock rule,Greedy fill,200,171.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,201,200.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,202,171.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,203,211.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,204,165.04
+small_bernoulli,Base-stock rule,Greedy fill,205,200.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,206,164.1
+small_bernoulli,Base-stock rule,Greedy fill,207,173.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,208,162.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,209,164.70999999999998
+small_bernoulli,Base-stock rule,Greedy fill,210,176.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,211,180.77
+small_bernoulli,Base-stock rule,Greedy fill,212,179.89
+small_bernoulli,Base-stock rule,Greedy fill,213,209.89
+small_bernoulli,Base-stock rule,Greedy fill,214,182.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,215,213.58999999999997
+small_bernoulli,Base-stock rule,Greedy fill,216,172.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,217,200.52999999999997
+small_bernoulli,Base-stock rule,Greedy fill,218,211.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,219,173.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,220,200.62
+small_bernoulli,Base-stock rule,Greedy fill,221,210.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,222,161.77
+small_bernoulli,Base-stock rule,Greedy fill,223,182.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,224,189.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,225,202.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,226,170.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,227,174.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,228,183.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,229,181.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,230,181.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,231,211.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,232,146.31
+small_bernoulli,Base-stock rule,Greedy fill,233,158.01
+small_bernoulli,Base-stock rule,Greedy fill,234,199.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,235,190.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,236,202.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,237,181.76999999999998
+small_bernoulli,Base-stock rule,Greedy fill,238,190.79999999999998
+small_bernoulli,Base-stock rule,Greedy fill,239,192.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,240,170.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,241,180.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,242,181.82999999999998
+small_bernoulli,Base-stock rule,Greedy fill,243,199.85999999999999
+small_bernoulli,Base-stock rule,Greedy fill,244,192.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,245,194.52999999999997
+small_bernoulli,Base-stock rule,Greedy fill,246,156.07
+small_bernoulli,Base-stock rule,Greedy fill,247,146.37
+small_bernoulli,Base-stock rule,Greedy fill,248,174.73999999999998
+small_bernoulli,Base-stock rule,Greedy fill,249,191.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",0,151.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",1,156.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",2,149.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",3,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",4,167.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",5,171.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",6,168.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",7,155.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",8,149.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",9,151.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",10,161.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",11,148.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",12,158.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",13,170.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",14,168.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",15,157.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",16,167.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",17,166.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",18,154.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",19,149.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",20,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",21,177.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",22,148.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",23,177.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",24,171.49999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",25,177.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",26,148.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",27,167.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",28,170.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",29,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",30,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",31,148.89
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",32,170.56
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",33,180.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",34,187.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",35,156.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",36,152.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",37,161.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",38,178.62
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",39,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",40,144.98000000000002
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",41,169.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",42,148.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",43,158.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",44,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",45,147.89
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",46,150.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",47,169.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",48,147.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",49,153.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",50,145.98000000000002
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",51,187.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",52,152.67999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",53,180.52999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",54,147.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",55,152.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",56,150.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",57,147.04000000000002
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",58,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",59,169.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",60,152.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",61,147.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",62,148.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",63,159.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",64,156.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",65,145.98000000000002
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",66,161.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",67,187.92
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",68,160.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",69,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",70,160.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",71,159.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",72,169.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",73,157.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",74,146.01
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",75,178.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",76,149.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",77,148.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",78,157.89
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",79,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",80,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",81,180.62
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",82,167.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",83,151.67999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",84,160.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",85,172.49999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",86,169.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",87,154.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",88,180.52999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",89,151.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",90,197.65
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",91,149.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",92,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",93,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",94,190.56
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",95,149.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",96,160.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",97,179.5
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",98,160.89
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",99,180.52999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",100,188.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",101,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",102,160.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",103,169.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",104,169.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",105,189.56
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",106,168.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",107,147.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",108,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",109,170.5
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",110,171.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",111,178.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",112,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",113,168.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",114,177.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",115,168.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",116,170.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",117,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",118,167.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",119,178.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",120,157.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",121,149.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",122,147.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",123,171.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",124,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",125,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",126,154.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",127,150.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",128,198.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",129,161.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",130,167.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",131,197.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",132,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",133,159.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",134,149.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",135,148.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",136,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",137,148.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",138,178.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",139,157.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",140,165.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",141,148.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",142,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",143,168.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",144,148.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",145,185.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",146,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",147,150.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",148,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",149,169.5
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",150,150.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",151,151.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",152,147.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",153,148.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",154,148.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",155,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",156,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",157,179.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",158,146.01
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",159,169.56
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",160,179.52999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",161,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",162,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",163,152.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",164,160.5
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",165,150.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",166,152.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",167,170.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",168,166.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",169,150.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",170,151.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",171,158.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",172,156.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",173,188.56
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",174,170.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",175,147.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",176,152.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",177,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",178,150.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",179,178.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",180,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",181,152.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",182,147.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",183,147.98000000000002
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",184,160.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",185,167.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",186,152.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",187,179.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",188,188.61999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",189,145.04
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",190,148.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",191,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",192,169.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",193,158.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",194,152.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",195,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",196,146.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",197,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",198,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",199,147.01
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",200,149.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",201,167.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",202,149.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",203,178.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",204,154.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",205,167.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",206,153.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",207,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",208,151.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",209,153.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",210,171.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",211,160.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",212,169.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",213,177.59
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",214,149.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",215,180.58999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",216,161.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",217,177.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",218,179.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",219,151.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",220,178.62
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",221,177.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",222,150.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",223,160.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",224,167.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",225,169.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",226,159.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",227,152.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",228,150.79999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",229,159.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",230,159.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",231,178.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",232,149.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",233,153.70999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",234,177.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",235,180.5
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",236,170.49999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",237,170.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",238,158.49999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",239,160.55999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",240,148.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",241,169.82999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",242,160.53
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",243,166.85999999999999
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",244,159.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",245,172.52999999999997
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",246,151.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",247,153.76999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",248,152.73999999999998
+small_bernoulli,Base-stock rule,"Base-stock (s,S)",249,158.76999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),0,115.2
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),1,123.05999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),2,124.07000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),3,115.67
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),4,133.79
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),5,123.34
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),6,130.76999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),7,120.42999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),8,114.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),9,114.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),10,126.75999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),11,114.16
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),12,123.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),13,122.36999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),14,134.73
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),15,122.12999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),16,133.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),17,120.42999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),18,116.97000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),19,123.07
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),20,124.2
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),21,144.39
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),22,112.5
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),23,143.66
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),24,124.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),25,133.05999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),26,125.66
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),27,132.42999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),28,111.67
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),29,114.47
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),30,113.9
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),31,126.59
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),32,136.06
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),33,148.09
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),34,154.26
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),35,121.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),36,116.20000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),37,113.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),38,146.11999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),39,113.47
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),40,112.08
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),41,125.19000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),42,113.42999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),43,133.6
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),44,113.10000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),45,113.89
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),46,112.91
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),47,122.80000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),48,111.5
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),49,115.27000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),50,112.78
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),51,153.05999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),52,113.67999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),53,134.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),54,123.83
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),55,114.57
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),56,114.5
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),57,114.64
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),58,114.27000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),59,135.06
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),60,115.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),61,122.53
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),62,112.93000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),63,111.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),64,122.15999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),65,113.08
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),66,122.74000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),67,155.71999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),68,114.86
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),69,114.27000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),70,113.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),71,122.07
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),72,123.46
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),73,121.39999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),74,114.50999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),75,154.05999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),76,125.83
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),77,112.2
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),78,124.78999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),79,113.47
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),80,114.27
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),81,148.11999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),82,132.6
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),83,112.98
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),84,134.37000000000003
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),85,136.70000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),86,135.48999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),87,117.10000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),88,146.32999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),89,115.93000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),90,166.34999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),91,113.16999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),92,113.87
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),93,115.97000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),94,155.65999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),95,112.21
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),96,122.77000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),97,143.89999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),98,115.89
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),99,146.63
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),100,154.65999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),101,113.44000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),102,112.34
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),103,135.76
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),104,122.39999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),105,154.95999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),106,123.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),107,111.83999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),108,113.77
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),109,134.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),110,124.43
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),111,142.27
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),112,114.57
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),113,120.36999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),114,143.23
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),115,134.73
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),116,124.12999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),117,113.1
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),118,131.57
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),119,145.08999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),120,122.27
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),121,114.42999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),122,111.39999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),123,114.1
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),124,114.17000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),125,114.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),126,115.34000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),127,112.01
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),128,163.83
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),129,123.44
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),130,131.26999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),131,164.59
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),132,113.47000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),133,132.64000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),134,113.17
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),135,112.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),136,113.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),137,125.52999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),138,132.27
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),139,134.35999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),140,130.6
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),141,111.77
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),142,113.2
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),143,133.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),144,124.06999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),145,152.26
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),146,113.44000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),147,115.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),148,124.29999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),149,122.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),150,114.5
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),151,113.41
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),152,110.77
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),153,123.80000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),154,111.66999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),155,124.59999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),156,113.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),157,143.26999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),158,112.91
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),159,134.76
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),160,145.63
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),161,114.03999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),162,124.1
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),163,114.54
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),164,124.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),165,123.00999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),166,114.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),167,135.76
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),168,132.76
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),169,113.44
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),170,112.80999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),171,124.49
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),172,110.42999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),173,154.65999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),174,136.48999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),175,113.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),176,115.17000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),177,124.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),178,114.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),179,146.39
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),180,125.34
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),181,114.44000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),182,122.69999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),183,113.68
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),184,125.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),185,133.06
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),186,116.03000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),187,134.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),188,155.71999999999997
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),189,113.54
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),190,112.69999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),191,113.4
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),192,125.46
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),193,121.53999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),194,116.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),195,113.47
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),196,110.39999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),197,113.66999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),198,113.44000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),199,114.51
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),200,125.83
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),201,132.3
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),202,124.23000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),203,130.67
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),204,115.54
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),205,132.29999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),206,116.00000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),207,115.16999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),208,113.74
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),209,114.51
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),210,113.07000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),211,113.46999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),212,124.78999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),213,143.79
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),214,114.10000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),215,135.48999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),216,125.07000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),217,143.93
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),218,143.73
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),219,116.86
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),220,146.42
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),221,143.03
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),222,115.27
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),223,115.16
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),224,132.6
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),225,122.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),226,112.20000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),227,115.37
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),228,114.20000000000002
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),229,111.67
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),230,113.83
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),231,133.76
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),232,112.21
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),233,114.71000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),234,143.63
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),235,134.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),236,134.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),237,122.66999999999999
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),238,122.0
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),239,137.46
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),240,113.13000000000001
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),241,123.13
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),242,124.73
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),243,121.15999999999998
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),244,122.34
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),245,126.43
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),246,114.47
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),247,124.44000000000003
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),248,115.24
+small_bernoulli,Base-stock rule,Two-stage MILP (DRLBD module),249,122.66999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,0,115.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,1,123.45999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,2,125.17
+small_bernoulli,Base-stock rule,Exact one-step DP,3,116.07
+small_bernoulli,Base-stock rule,Exact one-step DP,4,134.89000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,5,123.73999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,6,122.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,7,121.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,8,115.23
+small_bernoulli,Base-stock rule,Exact one-step DP,9,114.7
+small_bernoulli,Base-stock rule,Exact one-step DP,10,127.86
+small_bernoulli,Base-stock rule,Exact one-step DP,11,115.26
+small_bernoulli,Base-stock rule,Exact one-step DP,12,135.23000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,13,123.46999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,14,124.12999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,15,122.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,16,134.13
+small_bernoulli,Base-stock rule,Exact one-step DP,17,120.82999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,18,117.37
+small_bernoulli,Base-stock rule,Exact one-step DP,19,124.17
+small_bernoulli,Base-stock rule,Exact one-step DP,20,113.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,21,145.49
+small_bernoulli,Base-stock rule,Exact one-step DP,22,113.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,23,144.76
+small_bernoulli,Base-stock rule,Exact one-step DP,24,125.80000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,25,133.45999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,26,114.36
+small_bernoulli,Base-stock rule,Exact one-step DP,27,133.73000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,28,113.47
+small_bernoulli,Base-stock rule,Exact one-step DP,29,115.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,30,114.3
+small_bernoulli,Base-stock rule,Exact one-step DP,31,126.99
+small_bernoulli,Base-stock rule,Exact one-step DP,32,126.15999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,33,148.49
+small_bernoulli,Base-stock rule,Exact one-step DP,34,155.36
+small_bernoulli,Base-stock rule,Exact one-step DP,35,122.22999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,36,117.3
+small_bernoulli,Base-stock rule,Exact one-step DP,37,115.17000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,38,146.52
+small_bernoulli,Base-stock rule,Exact one-step DP,39,114.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,40,113.88
+small_bernoulli,Base-stock rule,Exact one-step DP,41,135.19000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,42,114.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,43,134.70000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,44,136.20000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,45,125.99
+small_bernoulli,Base-stock rule,Exact one-step DP,46,114.01
+small_bernoulli,Base-stock rule,Exact one-step DP,47,122.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,48,112.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,49,116.37
+small_bernoulli,Base-stock rule,Exact one-step DP,50,113.88
+small_bernoulli,Base-stock rule,Exact one-step DP,51,155.09
+small_bernoulli,Base-stock rule,Exact one-step DP,52,114.78
+small_bernoulli,Base-stock rule,Exact one-step DP,53,135.83
+small_bernoulli,Base-stock rule,Exact one-step DP,54,124.23
+small_bernoulli,Base-stock rule,Exact one-step DP,55,115.67
+small_bernoulli,Base-stock rule,Exact one-step DP,56,116.30000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,57,115.04
+small_bernoulli,Base-stock rule,Exact one-step DP,58,115.36999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,59,136.86
+small_bernoulli,Base-stock rule,Exact one-step DP,60,115.7
+small_bernoulli,Base-stock rule,Exact one-step DP,61,122.92999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,62,113.33
+small_bernoulli,Base-stock rule,Exact one-step DP,63,111.77
+small_bernoulli,Base-stock rule,Exact one-step DP,64,122.55999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,65,114.88
+small_bernoulli,Base-stock rule,Exact one-step DP,66,124.54000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,67,156.12
+small_bernoulli,Base-stock rule,Exact one-step DP,68,115.26
+small_bernoulli,Base-stock rule,Exact one-step DP,69,115.36999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,70,114.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,71,123.87
+small_bernoulli,Base-stock rule,Exact one-step DP,72,123.85999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,73,122.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,74,114.90999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,75,145.76
+small_bernoulli,Base-stock rule,Exact one-step DP,76,126.23
+small_bernoulli,Base-stock rule,Exact one-step DP,77,112.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,78,125.18999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,79,114.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,80,114.67
+small_bernoulli,Base-stock rule,Exact one-step DP,81,148.52
+small_bernoulli,Base-stock rule,Exact one-step DP,82,134.4
+small_bernoulli,Base-stock rule,Exact one-step DP,83,114.78
+small_bernoulli,Base-stock rule,Exact one-step DP,84,136.17000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,85,126.80000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,86,135.89000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,87,117.50000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,88,146.73
+small_bernoulli,Base-stock rule,Exact one-step DP,89,116.33
+small_bernoulli,Base-stock rule,Exact one-step DP,90,166.75
+small_bernoulli,Base-stock rule,Exact one-step DP,91,113.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,92,113.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,93,115.67
+small_bernoulli,Base-stock rule,Exact one-step DP,94,156.76
+small_bernoulli,Base-stock rule,Exact one-step DP,95,114.01000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,96,123.86999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,97,145.0
+small_bernoulli,Base-stock rule,Exact one-step DP,98,116.28999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,99,147.73
+small_bernoulli,Base-stock rule,Exact one-step DP,100,155.76
+small_bernoulli,Base-stock rule,Exact one-step DP,101,114.54
+small_bernoulli,Base-stock rule,Exact one-step DP,102,135.44000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,103,136.86
+small_bernoulli,Base-stock rule,Exact one-step DP,104,122.79999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,105,156.76
+small_bernoulli,Base-stock rule,Exact one-step DP,106,124.12999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,107,112.93999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,108,115.57000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,109,135.1
+small_bernoulli,Base-stock rule,Exact one-step DP,110,125.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,111,144.07
+small_bernoulli,Base-stock rule,Exact one-step DP,112,115.67
+small_bernoulli,Base-stock rule,Exact one-step DP,113,121.46999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,114,145.03
+small_bernoulli,Base-stock rule,Exact one-step DP,115,134.43
+small_bernoulli,Base-stock rule,Exact one-step DP,116,124.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,117,135.50000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,118,133.37
+small_bernoulli,Base-stock rule,Exact one-step DP,119,145.49
+small_bernoulli,Base-stock rule,Exact one-step DP,120,133.67000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,121,114.82999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,122,123.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,123,124.8
+small_bernoulli,Base-stock rule,Exact one-step DP,124,115.27000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,125,114.77
+small_bernoulli,Base-stock rule,Exact one-step DP,126,116.44000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,127,113.81
+small_bernoulli,Base-stock rule,Exact one-step DP,128,165.63000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,129,112.84
+small_bernoulli,Base-stock rule,Exact one-step DP,130,132.37
+small_bernoulli,Base-stock rule,Exact one-step DP,131,165.69000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,132,113.86999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,133,133.74
+small_bernoulli,Base-stock rule,Exact one-step DP,134,124.57000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,135,125.2
+small_bernoulli,Base-stock rule,Exact one-step DP,136,114.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,137,123.83
+small_bernoulli,Base-stock rule,Exact one-step DP,138,133.37
+small_bernoulli,Base-stock rule,Exact one-step DP,139,134.76
+small_bernoulli,Base-stock rule,Exact one-step DP,140,132.4
+small_bernoulli,Base-stock rule,Exact one-step DP,141,113.57000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,142,113.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,143,134.13
+small_bernoulli,Base-stock rule,Exact one-step DP,144,123.77000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,145,154.06
+small_bernoulli,Base-stock rule,Exact one-step DP,146,114.54
+small_bernoulli,Base-stock rule,Exact one-step DP,147,116.23
+small_bernoulli,Base-stock rule,Exact one-step DP,148,125.39999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,149,124.1
+small_bernoulli,Base-stock rule,Exact one-step DP,150,115.60000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,151,114.51000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,152,111.86999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,153,124.9
+small_bernoulli,Base-stock rule,Exact one-step DP,154,124.46999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,155,126.4
+small_bernoulli,Base-stock rule,Exact one-step DP,156,114.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,157,144.37
+small_bernoulli,Base-stock rule,Exact one-step DP,158,114.01
+small_bernoulli,Base-stock rule,Exact one-step DP,159,135.16
+small_bernoulli,Base-stock rule,Exact one-step DP,160,146.73
+small_bernoulli,Base-stock rule,Exact one-step DP,161,115.84
+small_bernoulli,Base-stock rule,Exact one-step DP,162,125.2
+small_bernoulli,Base-stock rule,Exact one-step DP,163,116.34
+small_bernoulli,Base-stock rule,Exact one-step DP,164,126.1
+small_bernoulli,Base-stock rule,Exact one-step DP,165,124.11000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,166,115.47000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,167,136.86
+small_bernoulli,Base-stock rule,Exact one-step DP,168,133.16
+small_bernoulli,Base-stock rule,Exact one-step DP,169,113.83999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,170,114.61000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,171,124.89
+small_bernoulli,Base-stock rule,Exact one-step DP,172,111.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,173,155.06
+small_bernoulli,Base-stock rule,Exact one-step DP,174,136.19000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,175,113.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,176,115.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,177,125.1
+small_bernoulli,Base-stock rule,Exact one-step DP,178,115.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,179,146.79
+small_bernoulli,Base-stock rule,Exact one-step DP,180,127.14000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,181,114.84
+small_bernoulli,Base-stock rule,Exact one-step DP,182,125.20000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,183,114.78
+small_bernoulli,Base-stock rule,Exact one-step DP,184,126.12999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,185,134.86
+small_bernoulli,Base-stock rule,Exact one-step DP,186,116.42999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,187,135.1
+small_bernoulli,Base-stock rule,Exact one-step DP,188,156.12
+small_bernoulli,Base-stock rule,Exact one-step DP,189,113.93999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,190,113.8
+small_bernoulli,Base-stock rule,Exact one-step DP,191,126.2
+small_bernoulli,Base-stock rule,Exact one-step DP,192,135.46
+small_bernoulli,Base-stock rule,Exact one-step DP,193,123.34
+small_bernoulli,Base-stock rule,Exact one-step DP,194,117.39999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,195,114.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,196,122.49999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,197,114.77
+small_bernoulli,Base-stock rule,Exact one-step DP,198,114.54
+small_bernoulli,Base-stock rule,Exact one-step DP,199,114.91
+small_bernoulli,Base-stock rule,Exact one-step DP,200,126.23
+small_bernoulli,Base-stock rule,Exact one-step DP,201,134.1
+small_bernoulli,Base-stock rule,Exact one-step DP,202,126.92999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,203,133.37
+small_bernoulli,Base-stock rule,Exact one-step DP,204,116.64
+small_bernoulli,Base-stock rule,Exact one-step DP,205,133.4
+small_bernoulli,Base-stock rule,Exact one-step DP,206,116.4
+small_bernoulli,Base-stock rule,Exact one-step DP,207,115.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,208,115.54000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,209,115.61
+small_bernoulli,Base-stock rule,Exact one-step DP,210,123.77
+small_bernoulli,Base-stock rule,Exact one-step DP,211,124.87
+small_bernoulli,Base-stock rule,Exact one-step DP,212,125.89
+small_bernoulli,Base-stock rule,Exact one-step DP,213,144.19
+small_bernoulli,Base-stock rule,Exact one-step DP,214,115.20000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,215,135.89000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,216,126.17
+small_bernoulli,Base-stock rule,Exact one-step DP,217,145.73
+small_bernoulli,Base-stock rule,Exact one-step DP,218,144.13
+small_bernoulli,Base-stock rule,Exact one-step DP,219,117.26
+small_bernoulli,Base-stock rule,Exact one-step DP,220,147.52
+small_bernoulli,Base-stock rule,Exact one-step DP,221,144.13
+small_bernoulli,Base-stock rule,Exact one-step DP,222,115.67
+small_bernoulli,Base-stock rule,Exact one-step DP,223,115.55999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,224,134.4
+small_bernoulli,Base-stock rule,Exact one-step DP,225,122.76999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,226,113.3
+small_bernoulli,Base-stock rule,Exact one-step DP,227,115.77
+small_bernoulli,Base-stock rule,Exact one-step DP,228,115.3
+small_bernoulli,Base-stock rule,Exact one-step DP,229,113.47
+small_bernoulli,Base-stock rule,Exact one-step DP,230,135.53000000000003
+small_bernoulli,Base-stock rule,Exact one-step DP,231,134.16
+small_bernoulli,Base-stock rule,Exact one-step DP,232,114.01000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,233,116.51000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,234,144.03
+small_bernoulli,Base-stock rule,Exact one-step DP,235,135.1
+small_bernoulli,Base-stock rule,Exact one-step DP,236,135.8
+small_bernoulli,Base-stock rule,Exact one-step DP,237,123.76999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,238,123.80000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,239,126.86
+small_bernoulli,Base-stock rule,Exact one-step DP,240,113.52999999999999
+small_bernoulli,Base-stock rule,Exact one-step DP,241,124.22999999999998
+small_bernoulli,Base-stock rule,Exact one-step DP,242,125.13
+small_bernoulli,Base-stock rule,Exact one-step DP,243,121.55999999999997
+small_bernoulli,Base-stock rule,Exact one-step DP,244,111.74
+small_bernoulli,Base-stock rule,Exact one-step DP,245,137.13000000000002
+small_bernoulli,Base-stock rule,Exact one-step DP,246,115.57000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,247,115.47000000000001
+small_bernoulli,Base-stock rule,Exact one-step DP,248,116.34
+small_bernoulli,Base-stock rule,Exact one-step DP,249,112.77000000000001
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",0,145.49999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",1,168.66
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",2,155.07
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",3,140.17
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",4,195.98999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",5,154.83999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",6,165.7
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",7,186.52999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",8,158.82999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",9,147.9
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",10,157.06
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",11,155.26
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",12,156.63
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",13,154.57
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",14,157.32999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",15,186.83
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",16,167.23000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",17,156.23
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",18,147.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",19,167.17000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",20,165.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",21,167.08999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",22,145.09999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",23,197.56
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",24,157.70000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",25,155.15999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",26,165.16
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",27,156.42999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",28,145.67
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",29,147.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",30,146.7
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",31,177.98999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",32,159.65999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",33,167.18999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",34,175.45999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",35,185.63
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",36,159.59999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",37,145.07
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",38,209.42
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",39,146.07
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",40,145.37999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",41,157.48999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",42,138.43
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",43,178.60000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",44,155.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",45,153.39
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",46,137.41
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",47,153.6
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",48,165.9
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",49,149.87
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",50,135.28
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",51,175.19
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",52,145.68
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",53,155.42999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",54,177.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",55,140.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",56,156.1
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",57,139.14000000000001
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",58,147.76999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",59,154.66
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",60,150.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",61,164.33
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",62,165.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",63,168.47000000000003
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",64,153.85999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",65,146.37999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",66,146.64
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",67,185.82
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",68,145.16
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",69,145.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",70,146.0
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",71,144.87
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",72,146.65999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",73,174.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",74,147.31
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",75,165.35999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",76,169.42999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",77,166.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",78,145.48999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",79,138.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",80,146.36999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",81,166.71999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",82,155.6
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",83,136.38
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",84,166.06999999999996
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",85,158.70000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",86,153.69
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",87,139.3
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",88,166.32999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",89,159.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",90,186.35
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",91,148.46999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",92,144.47
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",93,147.36999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",94,198.15999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",95,137.41
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",96,145.96999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",97,165.5
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",98,146.19
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",99,167.33
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",100,174.46
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",101,136.14
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",102,166.93999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",103,165.66
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",104,154.6
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",105,186.46
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",106,155.03000000000003
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",107,144.64
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",108,146.17
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",109,166.2
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",110,146.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",111,163.47
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",112,134.76999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",113,154.37
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",114,169.53
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",115,166.42999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",116,157.02999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",117,165.39999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",118,186.67
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",119,168.69
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",120,177.57000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",121,149.23
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",122,176.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",123,147.59999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",124,135.17
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",125,156.07
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",126,138.24
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",127,145.41
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",128,186.13000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",129,145.94
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",130,165.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",131,186.19
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",132,144.47
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",133,153.44
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",134,154.76999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",135,157.39999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",136,148.09999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",137,178.03
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",138,154.36999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",139,177.26
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",140,186.39999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",141,166.86999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",142,168.70000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",143,165.42999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",144,176.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",145,183.76
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",146,136.84
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",147,138.53
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",148,156.89999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",149,157.6
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",150,137.0
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",151,150.10999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",152,166.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",153,176.79999999999995
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",154,176.47000000000003
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",155,157.9
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",156,159.39999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",157,175.46999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",158,148.40999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",159,187.55999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",160,164.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",161,139.04
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",162,153.59999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",163,135.44
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",164,155.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",165,167.10999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",166,137.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",167,166.55999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",168,151.85999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",169,158.54
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",170,147.51
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",171,177.68999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",172,166.63
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",173,174.45999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",174,158.48999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",175,154.82999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",176,145.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",177,177.89999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",178,157.1
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",179,166.39000000000001
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",180,157.04
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",181,155.83999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",182,167.49999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",183,137.78
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",184,155.32999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",185,195.95999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",186,149.92999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",187,164.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",188,187.22
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",189,134.64
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",190,156.3
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",191,177.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",192,149.06
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",193,177.54
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",194,137.2
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",195,145.67
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",196,173.8
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",197,157.07
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",198,133.94
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",199,144.41
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",200,146.73
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",201,155.49999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",202,147.23
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",203,156.36999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",204,151.73999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",205,173.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",206,149.9
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",207,149.76999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",208,140.14
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",209,134.70999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",210,147.26999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",211,146.97
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",212,157.79000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",213,162.48999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",214,159.2
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",215,156.39
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",216,153.87
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",217,206.23
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",218,173.62999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",219,149.85999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",220,207.92
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",221,173.62999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",222,136.37
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",223,135.85999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",224,199.39999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",225,153.86999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",226,145.0
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",227,158.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",228,155.79999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",229,144.97
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",230,167.03
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",231,166.26000000000002
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",232,148.41
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",233,138.10999999999999
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",234,193.52999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",235,154.29999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",236,167.99999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",237,154.87
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",238,177.49999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",239,189.75999999999996
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",240,137.43
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",241,164.92999999999998
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",242,155.03
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",243,156.05999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",244,162.83999999999997
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",245,159.43
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",246,137.17
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",247,148.27
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",248,136.84
+small_bernoulli,Base-stock rule,"CNN-MPC (selected, N=200)",249,165.76999999999998

@@ -1,0 +1,2 @@
+policy,setting,mean_cost,std_cost,ci_lo,ci_hi,ms_per_decision,ms_p95,ms_per_episode,fill_rate,backorder_freq,avg_onhand,shipments_per_ep,vehicles_per_ep,c_prod,c_var_log,c_fix_log,c_hold_f,c_hold_w,c_back
+Exact DP optimum,small_custom,545.5322,246.12236793993645,515.0225551804753,576.0418448195247,0.00800026457149475,0.004620550032541359,0.05600185200046326,0.6438580189555845,0.5885714285714285,2.156,13.928,35.984,101.18,3.0354000000000507,25.188799999999876,0.35600000000000015,11.532,404.24

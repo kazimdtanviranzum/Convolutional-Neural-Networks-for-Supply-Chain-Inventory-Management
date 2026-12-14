@@ -1,0 +1,2 @@
+setting,states,identical_decision,max_obj_gap,min_obj_gap,share_equal_obj,nonoptimal
+small_bernoulli,210,0.8666666666666667,0.0,0.0,1.0,0

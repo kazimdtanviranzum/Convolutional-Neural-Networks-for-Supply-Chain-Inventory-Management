@@ -1,0 +1,2501 @@
+setting,production,shipping,episode,cost
+large_5w,PPO,Greedy fill,0,3289.1400000000012
+large_5w,PPO,Greedy fill,1,3618.1400000000012
+large_5w,PPO,Greedy fill,2,3691.1400000000012
+large_5w,PPO,Greedy fill,3,1400.14
+large_5w,PPO,Greedy fill,4,3134.1400000000012
+large_5w,PPO,Greedy fill,5,2235.14
+large_5w,PPO,Greedy fill,6,2135.6400000000003
+large_5w,PPO,Greedy fill,7,3955.6400000000012
+large_5w,PPO,Greedy fill,8,2840.6400000000003
+large_5w,PPO,Greedy fill,9,3402.1400000000012
+large_5w,PPO,Greedy fill,10,2985.64
+large_5w,PPO,Greedy fill,11,2029.14
+large_5w,PPO,Greedy fill,12,1988.14
+large_5w,PPO,Greedy fill,13,3775.1400000000012
+large_5w,PPO,Greedy fill,14,2748.1400000000003
+large_5w,PPO,Greedy fill,15,2654.64
+large_5w,PPO,Greedy fill,16,3360.1400000000003
+large_5w,PPO,Greedy fill,17,2636.14
+large_5w,PPO,Greedy fill,18,3385.6400000000003
+large_5w,PPO,Greedy fill,19,1606.14
+large_5w,PPO,Greedy fill,20,3344.6400000000012
+large_5w,PPO,Greedy fill,21,3781.6400000000012
+large_5w,PPO,Greedy fill,22,3681.6400000000003
+large_5w,PPO,Greedy fill,23,3102.6400000000012
+large_5w,PPO,Greedy fill,24,3318.6400000000012
+large_5w,PPO,Greedy fill,25,2096.64
+large_5w,PPO,Greedy fill,26,2092.6400000000003
+large_5w,PPO,Greedy fill,27,2799.1400000000003
+large_5w,PPO,Greedy fill,28,2811.6400000000003
+large_5w,PPO,Greedy fill,29,1973.14
+large_5w,PPO,Greedy fill,30,3898.6400000000003
+large_5w,PPO,Greedy fill,31,3536.6400000000003
+large_5w,PPO,Greedy fill,32,4292.640000000001
+large_5w,PPO,Greedy fill,33,3724.1400000000012
+large_5w,PPO,Greedy fill,34,2842.64
+large_5w,PPO,Greedy fill,35,1646.14
+large_5w,PPO,Greedy fill,36,1683.1400000000003
+large_5w,PPO,Greedy fill,37,4120.640000000001
+large_5w,PPO,Greedy fill,38,3019.6400000000003
+large_5w,PPO,Greedy fill,39,2981.1400000000003
+large_5w,PPO,Greedy fill,40,2828.1399999999994
+large_5w,PPO,Greedy fill,41,3469.1400000000012
+large_5w,PPO,Greedy fill,42,2767.14
+large_5w,PPO,Greedy fill,43,3728.1400000000012
+large_5w,PPO,Greedy fill,44,2023.64
+large_5w,PPO,Greedy fill,45,2061.64
+large_5w,PPO,Greedy fill,46,3980.1400000000012
+large_5w,PPO,Greedy fill,47,2287.64
+large_5w,PPO,Greedy fill,48,2448.64
+large_5w,PPO,Greedy fill,49,2473.64
+large_5w,PPO,Greedy fill,50,3664.1400000000012
+large_5w,PPO,Greedy fill,51,1447.64
+large_5w,PPO,Greedy fill,52,1948.14
+large_5w,PPO,Greedy fill,53,2233.14
+large_5w,PPO,Greedy fill,54,2967.6400000000012
+large_5w,PPO,Greedy fill,55,1991.64
+large_5w,PPO,Greedy fill,56,3263.1400000000003
+large_5w,PPO,Greedy fill,57,3038.14
+large_5w,PPO,Greedy fill,58,2512.64
+large_5w,PPO,Greedy fill,59,3047.1400000000003
+large_5w,PPO,Greedy fill,60,3808.1400000000012
+large_5w,PPO,Greedy fill,61,1909.64
+large_5w,PPO,Greedy fill,62,2406.14
+large_5w,PPO,Greedy fill,63,4227.140000000001
+large_5w,PPO,Greedy fill,64,2197.64
+large_5w,PPO,Greedy fill,65,2039.64
+large_5w,PPO,Greedy fill,66,3035.6400000000003
+large_5w,PPO,Greedy fill,67,2895.64
+large_5w,PPO,Greedy fill,68,3465.6400000000003
+large_5w,PPO,Greedy fill,69,2126.64
+large_5w,PPO,Greedy fill,70,2512.14
+large_5w,PPO,Greedy fill,71,3183.6400000000003
+large_5w,PPO,Greedy fill,72,3609.6400000000012
+large_5w,PPO,Greedy fill,73,2779.1400000000003
+large_5w,PPO,Greedy fill,74,2718.14
+large_5w,PPO,Greedy fill,75,4690.640000000001
+large_5w,PPO,Greedy fill,76,2412.64
+large_5w,PPO,Greedy fill,77,2276.14
+large_5w,PPO,Greedy fill,78,2409.64
+large_5w,PPO,Greedy fill,79,4228.140000000001
+large_5w,PPO,Greedy fill,80,3182.1400000000012
+large_5w,PPO,Greedy fill,81,2246.14
+large_5w,PPO,Greedy fill,82,2224.14
+large_5w,PPO,Greedy fill,83,2868.1400000000003
+large_5w,PPO,Greedy fill,84,1793.64
+large_5w,PPO,Greedy fill,85,3248.1400000000012
+large_5w,PPO,Greedy fill,86,4061.1400000000012
+large_5w,PPO,Greedy fill,87,2892.1400000000003
+large_5w,PPO,Greedy fill,88,3662.1400000000012
+large_5w,PPO,Greedy fill,89,2669.6400000000003
+large_5w,PPO,Greedy fill,90,1857.14
+large_5w,PPO,Greedy fill,91,2946.1400000000003
+large_5w,PPO,Greedy fill,92,3732.1400000000012
+large_5w,PPO,Greedy fill,93,1738.64
+large_5w,PPO,Greedy fill,94,3055.1400000000003
+large_5w,PPO,Greedy fill,95,2385.64
+large_5w,PPO,Greedy fill,96,3652.6400000000012
+large_5w,PPO,Greedy fill,97,3142.6400000000012
+large_5w,PPO,Greedy fill,98,3415.6400000000012
+large_5w,PPO,Greedy fill,99,3016.1400000000003
+large_5w,PPO,Greedy fill,100,3366.6400000000012
+large_5w,PPO,Greedy fill,101,2331.14
+large_5w,PPO,Greedy fill,102,3450.1400000000012
+large_5w,PPO,Greedy fill,103,2977.1400000000003
+large_5w,PPO,Greedy fill,104,4012.6400000000012
+large_5w,PPO,Greedy fill,105,2150.64
+large_5w,PPO,Greedy fill,106,2501.6400000000003
+large_5w,PPO,Greedy fill,107,3086.1400000000003
+large_5w,PPO,Greedy fill,108,3278.1400000000012
+large_5w,PPO,Greedy fill,109,2805.1400000000003
+large_5w,PPO,Greedy fill,110,3197.1400000000003
+large_5w,PPO,Greedy fill,111,1804.14
+large_5w,PPO,Greedy fill,112,2927.14
+large_5w,PPO,Greedy fill,113,2938.1400000000003
+large_5w,PPO,Greedy fill,114,1648.0900000000001
+large_5w,PPO,Greedy fill,115,3129.1400000000003
+large_5w,PPO,Greedy fill,116,2362.6400000000003
+large_5w,PPO,Greedy fill,117,2483.1399999999994
+large_5w,PPO,Greedy fill,118,2868.1400000000003
+large_5w,PPO,Greedy fill,119,3027.1399999999994
+large_5w,PPO,Greedy fill,120,4206.640000000001
+large_5w,PPO,Greedy fill,121,3641.6400000000012
+large_5w,PPO,Greedy fill,122,2016.14
+large_5w,PPO,Greedy fill,123,3201.6400000000012
+large_5w,PPO,Greedy fill,124,2593.64
+large_5w,PPO,Greedy fill,125,2540.6400000000003
+large_5w,PPO,Greedy fill,126,2418.64
+large_5w,PPO,Greedy fill,127,2300.14
+large_5w,PPO,Greedy fill,128,1820.64
+large_5w,PPO,Greedy fill,129,3204.6400000000003
+large_5w,PPO,Greedy fill,130,3765.1400000000012
+large_5w,PPO,Greedy fill,131,2778.6400000000003
+large_5w,PPO,Greedy fill,132,3334.1400000000003
+large_5w,PPO,Greedy fill,133,2962.1400000000003
+large_5w,PPO,Greedy fill,134,2969.1400000000003
+large_5w,PPO,Greedy fill,135,1823.14
+large_5w,PPO,Greedy fill,136,2987.1400000000003
+large_5w,PPO,Greedy fill,137,2500.1399999999994
+large_5w,PPO,Greedy fill,138,1660.14
+large_5w,PPO,Greedy fill,139,1771.14
+large_5w,PPO,Greedy fill,140,2648.6400000000003
+large_5w,PPO,Greedy fill,141,2006.14
+large_5w,PPO,Greedy fill,142,3284.1400000000003
+large_5w,PPO,Greedy fill,143,3050.640000000001
+large_5w,PPO,Greedy fill,144,2039.64
+large_5w,PPO,Greedy fill,145,3117.4900000000007
+large_5w,PPO,Greedy fill,146,2946.1400000000003
+large_5w,PPO,Greedy fill,147,3844.1400000000012
+large_5w,PPO,Greedy fill,148,2001.64
+large_5w,PPO,Greedy fill,149,2434.6399999999994
+large_5w,PPO,Greedy fill,150,2370.14
+large_5w,PPO,Greedy fill,151,2577.64
+large_5w,PPO,Greedy fill,152,3270.6400000000003
+large_5w,PPO,Greedy fill,153,2621.64
+large_5w,PPO,Greedy fill,154,2011.14
+large_5w,PPO,Greedy fill,155,3339.6400000000012
+large_5w,PPO,Greedy fill,156,2351.64
+large_5w,PPO,Greedy fill,157,3959.6400000000012
+large_5w,PPO,Greedy fill,158,2869.6400000000003
+large_5w,PPO,Greedy fill,159,2191.64
+large_5w,PPO,Greedy fill,160,2328.14
+large_5w,PPO,Greedy fill,161,2046.64
+large_5w,PPO,Greedy fill,162,2294.14
+large_5w,PPO,Greedy fill,163,1901.64
+large_5w,PPO,Greedy fill,164,1961.49
+large_5w,PPO,Greedy fill,165,3009.640000000001
+large_5w,PPO,Greedy fill,166,3498.6400000000012
+large_5w,PPO,Greedy fill,167,1435.64
+large_5w,PPO,Greedy fill,168,3561.1400000000012
+large_5w,PPO,Greedy fill,169,2091.64
+large_5w,PPO,Greedy fill,170,3615.1400000000012
+large_5w,PPO,Greedy fill,171,2806.6400000000003
+large_5w,PPO,Greedy fill,172,4229.140000000001
+large_5w,PPO,Greedy fill,173,2500.6400000000003
+large_5w,PPO,Greedy fill,174,3180.640000000001
+large_5w,PPO,Greedy fill,175,2079.64
+large_5w,PPO,Greedy fill,176,1992.64
+large_5w,PPO,Greedy fill,177,3277.6400000000003
+large_5w,PPO,Greedy fill,178,4491.640000000001
+large_5w,PPO,Greedy fill,179,3933.1400000000012
+large_5w,PPO,Greedy fill,180,2726.6399999999994
+large_5w,PPO,Greedy fill,181,2884.14
+large_5w,PPO,Greedy fill,182,2613.14
+large_5w,PPO,Greedy fill,183,3562.6400000000003
+large_5w,PPO,Greedy fill,184,2871.1400000000003
+large_5w,PPO,Greedy fill,185,2361.14
+large_5w,PPO,Greedy fill,186,1734.14
+large_5w,PPO,Greedy fill,187,2962.6400000000003
+large_5w,PPO,Greedy fill,188,3782.6400000000012
+large_5w,PPO,Greedy fill,189,3339.6400000000012
+large_5w,PPO,Greedy fill,190,2778.14
+large_5w,PPO,Greedy fill,191,2771.1400000000003
+large_5w,PPO,Greedy fill,192,3093.6400000000003
+large_5w,PPO,Greedy fill,193,2740.6400000000003
+large_5w,PPO,Greedy fill,194,4084.1400000000012
+large_5w,PPO,Greedy fill,195,3345.6400000000012
+large_5w,PPO,Greedy fill,196,2630.1400000000003
+large_5w,PPO,Greedy fill,197,3028.6400000000003
+large_5w,PPO,Greedy fill,198,3446.6400000000012
+large_5w,PPO,Greedy fill,199,2803.14
+large_5w,PPO,Greedy fill,200,4049.6400000000012
+large_5w,PPO,Greedy fill,201,2971.1400000000003
+large_5w,PPO,Greedy fill,202,2532.64
+large_5w,PPO,Greedy fill,203,2352.14
+large_5w,PPO,Greedy fill,204,2598.1400000000003
+large_5w,PPO,Greedy fill,205,2776.1400000000003
+large_5w,PPO,Greedy fill,206,4093.6400000000012
+large_5w,PPO,Greedy fill,207,3297.1400000000012
+large_5w,PPO,Greedy fill,208,2381.64
+large_5w,PPO,Greedy fill,209,3072.64
+large_5w,PPO,Greedy fill,210,4478.640000000001
+large_5w,PPO,Greedy fill,211,3634.6400000000003
+large_5w,PPO,Greedy fill,212,2873.1400000000003
+large_5w,PPO,Greedy fill,213,1972.64
+large_5w,PPO,Greedy fill,214,2239.14
+large_5w,PPO,Greedy fill,215,2740.6400000000003
+large_5w,PPO,Greedy fill,216,2285.64
+large_5w,PPO,Greedy fill,217,3079.6400000000012
+large_5w,PPO,Greedy fill,218,3285.6400000000003
+large_5w,PPO,Greedy fill,219,4836.140000000001
+large_5w,PPO,Greedy fill,220,3032.1400000000012
+large_5w,PPO,Greedy fill,221,2687.64
+large_5w,PPO,Greedy fill,222,1589.64
+large_5w,PPO,Greedy fill,223,2675.6399999999994
+large_5w,PPO,Greedy fill,224,2165.49
+large_5w,PPO,Greedy fill,225,2012.14
+large_5w,PPO,Greedy fill,226,1773.14
+large_5w,PPO,Greedy fill,227,2555.6400000000003
+large_5w,PPO,Greedy fill,228,2503.6400000000003
+large_5w,PPO,Greedy fill,229,3698.6400000000012
+large_5w,PPO,Greedy fill,230,2312.14
+large_5w,PPO,Greedy fill,231,3648.6400000000012
+large_5w,PPO,Greedy fill,232,1937.64
+large_5w,PPO,Greedy fill,233,2361.14
+large_5w,PPO,Greedy fill,234,2990.6400000000003
+large_5w,PPO,Greedy fill,235,1993.64
+large_5w,PPO,Greedy fill,236,1662.14
+large_5w,PPO,Greedy fill,237,4315.140000000001
+large_5w,PPO,Greedy fill,238,3011.6400000000003
+large_5w,PPO,Greedy fill,239,1996.64
+large_5w,PPO,Greedy fill,240,2618.1400000000003
+large_5w,PPO,Greedy fill,241,2433.64
+large_5w,PPO,Greedy fill,242,3615.6400000000012
+large_5w,PPO,Greedy fill,243,2006.14
+large_5w,PPO,Greedy fill,244,2739.64
+large_5w,PPO,Greedy fill,245,3749.6400000000012
+large_5w,PPO,Greedy fill,246,3507.1400000000012
+large_5w,PPO,Greedy fill,247,3384.6400000000012
+large_5w,PPO,Greedy fill,248,2661.64
+large_5w,PPO,Greedy fill,249,1975.14
+large_5w,PPO,"Base-stock (s,S)",0,2872.9900000000002
+large_5w,PPO,"Base-stock (s,S)",1,3146.19
+large_5w,PPO,"Base-stock (s,S)",2,3182.9900000000002
+large_5w,PPO,"Base-stock (s,S)",3,1102.6799999999998
+large_5w,PPO,"Base-stock (s,S)",4,2615.34
+large_5w,PPO,"Base-stock (s,S)",5,1601.3399999999997
+large_5w,PPO,"Base-stock (s,S)",6,1794.54
+large_5w,PPO,"Base-stock (s,S)",7,3427.0400000000004
+large_5w,PPO,"Base-stock (s,S)",8,2229.8399999999997
+large_5w,PPO,"Base-stock (s,S)",9,2788.7900000000004
+large_5w,PPO,"Base-stock (s,S)",10,2442.9900000000002
+large_5w,PPO,"Base-stock (s,S)",11,1428.1399999999999
+large_5w,PPO,"Base-stock (s,S)",12,1406.1399999999999
+large_5w,PPO,"Base-stock (s,S)",13,3335.9900000000002
+large_5w,PPO,"Base-stock (s,S)",14,2309.84
+large_5w,PPO,"Base-stock (s,S)",15,2088.99
+large_5w,PPO,"Base-stock (s,S)",16,2819.19
+large_5w,PPO,"Base-stock (s,S)",17,2035.1399999999996
+large_5w,PPO,"Base-stock (s,S)",18,2866.84
+large_5w,PPO,"Base-stock (s,S)",19,1124.92
+large_5w,PPO,"Base-stock (s,S)",20,2767.49
+large_5w,PPO,"Base-stock (s,S)",21,3436.1900000000005
+large_5w,PPO,"Base-stock (s,S)",22,3377.3
+large_5w,PPO,"Base-stock (s,S)",23,2595.34
+large_5w,PPO,"Base-stock (s,S)",24,2777.69
+large_5w,PPO,"Base-stock (s,S)",25,1514.0399999999997
+large_5w,PPO,"Base-stock (s,S)",26,1660.9899999999998
+large_5w,PPO,"Base-stock (s,S)",27,2382.99
+large_5w,PPO,"Base-stock (s,S)",28,2256.64
+large_5w,PPO,"Base-stock (s,S)",29,1428.7899999999997
+large_5w,PPO,"Base-stock (s,S)",30,3581.1
+large_5w,PPO,"Base-stock (s,S)",31,3086.84
+large_5w,PPO,"Base-stock (s,S)",32,3814.95
+large_5w,PPO,"Base-stock (s,S)",33,3248.1500000000005
+large_5w,PPO,"Base-stock (s,S)",34,2139.8399999999997
+large_5w,PPO,"Base-stock (s,S)",35,1181.6899999999998
+large_5w,PPO,"Base-stock (s,S)",36,1501.53
+large_5w,PPO,"Base-stock (s,S)",37,3475.3400000000006
+large_5w,PPO,"Base-stock (s,S)",38,2570.69
+large_5w,PPO,"Base-stock (s,S)",39,2542.84
+large_5w,PPO,"Base-stock (s,S)",40,2113.8399999999997
+large_5w,PPO,"Base-stock (s,S)",41,2846.84
+large_5w,PPO,"Base-stock (s,S)",42,2280.29
+large_5w,PPO,"Base-stock (s,S)",43,3243.84
+large_5w,PPO,"Base-stock (s,S)",44,1410.29
+large_5w,PPO,"Base-stock (s,S)",45,1415.74
+large_5w,PPO,"Base-stock (s,S)",46,3417.0400000000004
+large_5w,PPO,"Base-stock (s,S)",47,1731.7899999999997
+large_5w,PPO,"Base-stock (s,S)",48,1709.6399999999996
+large_5w,PPO,"Base-stock (s,S)",49,1872.6399999999996
+large_5w,PPO,"Base-stock (s,S)",50,3146.1900000000005
+large_5w,PPO,"Base-stock (s,S)",51,917.0
+large_5w,PPO,"Base-stock (s,S)",52,1364.3399999999997
+large_5w,PPO,"Base-stock (s,S)",53,1700.2899999999997
+large_5w,PPO,"Base-stock (s,S)",54,2390.49
+large_5w,PPO,"Base-stock (s,S)",55,1513.1399999999999
+large_5w,PPO,"Base-stock (s,S)",56,2915.9900000000002
+large_5w,PPO,"Base-stock (s,S)",57,2564.4900000000002
+large_5w,PPO,"Base-stock (s,S)",58,2037.2899999999995
+large_5w,PPO,"Base-stock (s,S)",59,2516.84
+large_5w,PPO,"Base-stock (s,S)",60,3446.61
+large_5w,PPO,"Base-stock (s,S)",61,1152.49
+large_5w,PPO,"Base-stock (s,S)",62,1829.8399999999995
+large_5w,PPO,"Base-stock (s,S)",63,3685.3400000000006
+large_5w,PPO,"Base-stock (s,S)",64,1621.3399999999997
+large_5w,PPO,"Base-stock (s,S)",65,1576.6399999999996
+large_5w,PPO,"Base-stock (s,S)",66,2515.99
+large_5w,PPO,"Base-stock (s,S)",67,2388.3399999999997
+large_5w,PPO,"Base-stock (s,S)",68,2935.34
+large_5w,PPO,"Base-stock (s,S)",69,1578.7899999999997
+large_5w,PPO,"Base-stock (s,S)",70,2072.99
+large_5w,PPO,"Base-stock (s,S)",71,2502.14
+large_5w,PPO,"Base-stock (s,S)",72,3113.84
+large_5w,PPO,"Base-stock (s,S)",73,2189.64
+large_5w,PPO,"Base-stock (s,S)",74,2268.34
+large_5w,PPO,"Base-stock (s,S)",75,4276.1900000000005
+large_5w,PPO,"Base-stock (s,S)",76,1696.6399999999996
+large_5w,PPO,"Base-stock (s,S)",77,1664.4899999999998
+large_5w,PPO,"Base-stock (s,S)",78,1922.7899999999995
+large_5w,PPO,"Base-stock (s,S)",79,3765.9900000000002
+large_5w,PPO,"Base-stock (s,S)",80,2767.69
+large_5w,PPO,"Base-stock (s,S)",81,1714.1399999999996
+large_5w,PPO,"Base-stock (s,S)",82,1773.4899999999998
+large_5w,PPO,"Base-stock (s,S)",83,2438.79
+large_5w,PPO,"Base-stock (s,S)",84,1283.1899999999998
+large_5w,PPO,"Base-stock (s,S)",85,2776.19
+large_5w,PPO,"Base-stock (s,S)",86,3599.8400000000006
+large_5w,PPO,"Base-stock (s,S)",87,2498.14
+large_5w,PPO,"Base-stock (s,S)",88,3235.34
+large_5w,PPO,"Base-stock (s,S)",89,2229.64
+large_5w,PPO,"Base-stock (s,S)",90,1371.9899999999998
+large_5w,PPO,"Base-stock (s,S)",91,2345.14
+large_5w,PPO,"Base-stock (s,S)",92,3292.1400000000003
+large_5w,PPO,"Base-stock (s,S)",93,1107.9899999999998
+large_5w,PPO,"Base-stock (s,S)",94,2408.99
+large_5w,PPO,"Base-stock (s,S)",95,1852.79
+large_5w,PPO,"Base-stock (s,S)",96,3145.3400000000006
+large_5w,PPO,"Base-stock (s,S)",97,2622.9900000000002
+large_5w,PPO,"Base-stock (s,S)",98,2872.14
+large_5w,PPO,"Base-stock (s,S)",99,2660.8900000000003
+large_5w,PPO,"Base-stock (s,S)",100,2893.8400000000006
+large_5w,PPO,"Base-stock (s,S)",101,1879.6399999999996
+large_5w,PPO,"Base-stock (s,S)",102,2908.34
+large_5w,PPO,"Base-stock (s,S)",103,2457.49
+large_5w,PPO,"Base-stock (s,S)",104,3493.84
+large_5w,PPO,"Base-stock (s,S)",105,1927.0399999999997
+large_5w,PPO,"Base-stock (s,S)",106,2015.0399999999997
+large_5w,PPO,"Base-stock (s,S)",107,2508.1400000000003
+large_5w,PPO,"Base-stock (s,S)",108,2793.84
+large_5w,PPO,"Base-stock (s,S)",109,2356.19
+large_5w,PPO,"Base-stock (s,S)",110,2666.84
+large_5w,PPO,"Base-stock (s,S)",111,1164.04
+large_5w,PPO,"Base-stock (s,S)",112,2395.99
+large_5w,PPO,"Base-stock (s,S)",113,2488.3399999999997
+large_5w,PPO,"Base-stock (s,S)",114,1002.4299999999998
+large_5w,PPO,"Base-stock (s,S)",115,2736.84
+large_5w,PPO,"Base-stock (s,S)",116,1946.4899999999998
+large_5w,PPO,"Base-stock (s,S)",117,1938.7899999999997
+large_5w,PPO,"Base-stock (s,S)",118,2419.19
+large_5w,PPO,"Base-stock (s,S)",119,2485.34
+large_5w,PPO,"Base-stock (s,S)",120,3734.6900000000005
+large_5w,PPO,"Base-stock (s,S)",121,3089.1900000000005
+large_5w,PPO,"Base-stock (s,S)",122,1345.2899999999997
+large_5w,PPO,"Base-stock (s,S)",123,2636.84
+large_5w,PPO,"Base-stock (s,S)",124,1968.7899999999997
+large_5w,PPO,"Base-stock (s,S)",125,2146.64
+large_5w,PPO,"Base-stock (s,S)",126,1875.9899999999996
+large_5w,PPO,"Base-stock (s,S)",127,1746.8399999999997
+large_5w,PPO,"Base-stock (s,S)",128,1034.79
+large_5w,PPO,"Base-stock (s,S)",129,2852.6
+large_5w,PPO,"Base-stock (s,S)",130,3338.34
+large_5w,PPO,"Base-stock (s,S)",131,2224.49
+large_5w,PPO,"Base-stock (s,S)",132,3087.2999999999997
+large_5w,PPO,"Base-stock (s,S)",133,2533.64
+large_5w,PPO,"Base-stock (s,S)",134,2358.3399999999997
+large_5w,PPO,"Base-stock (s,S)",135,1291.06
+large_5w,PPO,"Base-stock (s,S)",136,2455.1400000000003
+large_5w,PPO,"Base-stock (s,S)",137,1945.9899999999998
+large_5w,PPO,"Base-stock (s,S)",138,988.4399999999999
+large_5w,PPO,"Base-stock (s,S)",139,1287.2999999999997
+large_5w,PPO,"Base-stock (s,S)",140,2081.29
+large_5w,PPO,"Base-stock (s,S)",141,1485.89
+large_5w,PPO,"Base-stock (s,S)",142,2775.14
+large_5w,PPO,"Base-stock (s,S)",143,2648.5400000000004
+large_5w,PPO,"Base-stock (s,S)",144,1456.1899999999998
+large_5w,PPO,"Base-stock (s,S)",145,2458.14
+large_5w,PPO,"Base-stock (s,S)",146,2566.19
+large_5w,PPO,"Base-stock (s,S)",147,3565.9900000000007
+large_5w,PPO,"Base-stock (s,S)",148,1355.4899999999998
+large_5w,PPO,"Base-stock (s,S)",149,1661.1399999999996
+large_5w,PPO,"Base-stock (s,S)",150,1861.1399999999996
+large_5w,PPO,"Base-stock (s,S)",151,1965.1399999999996
+large_5w,PPO,"Base-stock (s,S)",152,2635.9900000000002
+large_5w,PPO,"Base-stock (s,S)",153,2032.9899999999996
+large_5w,PPO,"Base-stock (s,S)",154,1415.59
+large_5w,PPO,"Base-stock (s,S)",155,2856.19
+large_5w,PPO,"Base-stock (s,S)",156,1821.3399999999997
+large_5w,PPO,"Base-stock (s,S)",157,3704.4900000000007
+large_5w,PPO,"Base-stock (s,S)",158,2406.64
+large_5w,PPO,"Base-stock (s,S)",159,1701.8899999999999
+large_5w,PPO,"Base-stock (s,S)",160,1658.99
+large_5w,PPO,"Base-stock (s,S)",161,1473.2399999999998
+large_5w,PPO,"Base-stock (s,S)",162,1775.3399999999995
+large_5w,PPO,"Base-stock (s,S)",163,1184.19
+large_5w,PPO,"Base-stock (s,S)",164,1225.6399999999999
+large_5w,PPO,"Base-stock (s,S)",165,2537.69
+large_5w,PPO,"Base-stock (s,S)",166,2932.9900000000002
+large_5w,PPO,"Base-stock (s,S)",167,990.1000000000001
+large_5w,PPO,"Base-stock (s,S)",168,3065.34
+large_5w,PPO,"Base-stock (s,S)",169,1637.24
+large_5w,PPO,"Base-stock (s,S)",170,3165.34
+large_5w,PPO,"Base-stock (s,S)",171,2137.49
+large_5w,PPO,"Base-stock (s,S)",172,3836.84
+large_5w,PPO,"Base-stock (s,S)",173,1875.7899999999997
+large_5w,PPO,"Base-stock (s,S)",174,2754.69
+large_5w,PPO,"Base-stock (s,S)",175,1555.05
+large_5w,PPO,"Base-stock (s,S)",176,1387.8899999999999
+large_5w,PPO,"Base-stock (s,S)",177,2666.84
+large_5w,PPO,"Base-stock (s,S)",178,3925.9900000000002
+large_5w,PPO,"Base-stock (s,S)",179,3604.1
+large_5w,PPO,"Base-stock (s,S)",180,2044.2899999999997
+large_5w,PPO,"Base-stock (s,S)",181,2364.49
+large_5w,PPO,"Base-stock (s,S)",182,2058.14
+large_5w,PPO,"Base-stock (s,S)",183,3055.34
+large_5w,PPO,"Base-stock (s,S)",184,2387.69
+large_5w,PPO,"Base-stock (s,S)",185,1669.8399999999997
+large_5w,PPO,"Base-stock (s,S)",186,1173.09
+large_5w,PPO,"Base-stock (s,S)",187,2442.14
+large_5w,PPO,"Base-stock (s,S)",188,3275.34
+large_5w,PPO,"Base-stock (s,S)",189,2646.64
+large_5w,PPO,"Base-stock (s,S)",190,2187.79
+large_5w,PPO,"Base-stock (s,S)",191,2296.64
+large_5w,PPO,"Base-stock (s,S)",192,2642.9900000000002
+large_5w,PPO,"Base-stock (s,S)",193,2312.14
+large_5w,PPO,"Base-stock (s,S)",194,3564.4900000000002
+large_5w,PPO,"Base-stock (s,S)",195,2825.9900000000002
+large_5w,PPO,"Base-stock (s,S)",196,2086.6399999999994
+large_5w,PPO,"Base-stock (s,S)",197,2484.29
+large_5w,PPO,"Base-stock (s,S)",198,2984.4900000000002
+large_5w,PPO,"Base-stock (s,S)",199,2293.29
+large_5w,PPO,"Base-stock (s,S)",200,3564.4900000000002
+large_5w,PPO,"Base-stock (s,S)",201,2464.69
+large_5w,PPO,"Base-stock (s,S)",202,1826.4399999999998
+large_5w,PPO,"Base-stock (s,S)",203,1738.7899999999997
+large_5w,PPO,"Base-stock (s,S)",204,1939.64
+large_5w,PPO,"Base-stock (s,S)",205,2209.64
+large_5w,PPO,"Base-stock (s,S)",206,3667.6900000000005
+large_5w,PPO,"Base-stock (s,S)",207,2754.4900000000002
+large_5w,PPO,"Base-stock (s,S)",208,1849.6399999999999
+large_5w,PPO,"Base-stock (s,S)",209,2589.19
+large_5w,PPO,"Base-stock (s,S)",210,4144.6900000000005
+large_5w,PPO,"Base-stock (s,S)",211,3047.69
+large_5w,PPO,"Base-stock (s,S)",212,2283.64
+large_5w,PPO,"Base-stock (s,S)",213,1421.04
+large_5w,PPO,"Base-stock (s,S)",214,1648.7899999999995
+large_5w,PPO,"Base-stock (s,S)",215,2114.94
+large_5w,PPO,"Base-stock (s,S)",216,1864.8899999999999
+large_5w,PPO,"Base-stock (s,S)",217,2582.9900000000002
+large_5w,PPO,"Base-stock (s,S)",218,2995.9900000000002
+large_5w,PPO,"Base-stock (s,S)",219,4443.840000000001
+large_5w,PPO,"Base-stock (s,S)",220,2431.14
+large_5w,PPO,"Base-stock (s,S)",221,2075.99
+large_5w,PPO,"Base-stock (s,S)",222,1083.79
+large_5w,PPO,"Base-stock (s,S)",223,2155.99
+large_5w,PPO,"Base-stock (s,S)",224,1597.2899999999997
+large_5w,PPO,"Base-stock (s,S)",225,1411.1399999999999
+large_5w,PPO,"Base-stock (s,S)",226,1174.6899999999998
+large_5w,PPO,"Base-stock (s,S)",227,2035.1399999999996
+large_5w,PPO,"Base-stock (s,S)",228,2132.64
+large_5w,PPO,"Base-stock (s,S)",229,3132.9900000000002
+large_5w,PPO,"Base-stock (s,S)",230,1711.9899999999998
+large_5w,PPO,"Base-stock (s,S)",231,3096.1900000000005
+large_5w,PPO,"Base-stock (s,S)",232,1242.9399999999998
+large_5w,PPO,"Base-stock (s,S)",233,1690.2899999999997
+large_5w,PPO,"Base-stock (s,S)",234,2575.3399999999997
+large_5w,PPO,"Base-stock (s,S)",235,1656.29
+large_5w,PPO,"Base-stock (s,S)",236,1027.49
+large_5w,PPO,"Base-stock (s,S)",237,3887.4900000000002
+large_5w,PPO,"Base-stock (s,S)",238,2446.8399999999997
+large_5w,PPO,"Base-stock (s,S)",239,1385.84
+large_5w,PPO,"Base-stock (s,S)",240,2156.8399999999997
+large_5w,PPO,"Base-stock (s,S)",241,1774.29
+large_5w,PPO,"Base-stock (s,S)",242,3072.1400000000003
+large_5w,PPO,"Base-stock (s,S)",243,1450.29
+large_5w,PPO,"Base-stock (s,S)",244,2288.9900000000002
+large_5w,PPO,"Base-stock (s,S)",245,3252.9900000000002
+large_5w,PPO,"Base-stock (s,S)",246,2966.19
+large_5w,PPO,"Base-stock (s,S)",247,2840.2899999999995
+large_5w,PPO,"Base-stock (s,S)",248,2178.1899999999996
+large_5w,PPO,"Base-stock (s,S)",249,1374.1399999999999
+large_5w,PPO,Two-stage MILP (DRLBD module),0,2910.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),1,3136.8400000000006
+large_5w,PPO,Two-stage MILP (DRLBD module),2,3175.340000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),3,1000.1900000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),4,2595.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),5,1594.54
+large_5w,PPO,Two-stage MILP (DRLBD module),6,1724.19
+large_5w,PPO,Two-stage MILP (DRLBD module),7,3404.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),8,2174.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),9,2724.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),10,2470.6899999999996
+large_5w,PPO,Two-stage MILP (DRLBD module),11,1444.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),12,1380.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),13,3327.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),14,2290.69
+large_5w,PPO,Two-stage MILP (DRLBD module),15,2070.69
+large_5w,PPO,Two-stage MILP (DRLBD module),16,2786.84
+large_5w,PPO,Two-stage MILP (DRLBD module),17,2040.69
+large_5w,PPO,Two-stage MILP (DRLBD module),18,2845.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),19,1036.93
+large_5w,PPO,Two-stage MILP (DRLBD module),20,2736.84
+large_5w,PPO,Two-stage MILP (DRLBD module),21,3414.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),22,3355.6000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),23,2598.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),24,2744.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),25,1485.69
+large_5w,PPO,Two-stage MILP (DRLBD module),26,1622.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),27,2386.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),28,2215.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),29,1412.19
+large_5w,PPO,Two-stage MILP (DRLBD module),30,3584.1000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),31,3065.990000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),32,3794.1000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),33,3202.6000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),34,2097.69
+large_5w,PPO,Two-stage MILP (DRLBD module),35,1196.3600000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),36,1246.39
+large_5w,PPO,Two-stage MILP (DRLBD module),37,3454.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),38,2548.99
+large_5w,PPO,Two-stage MILP (DRLBD module),39,2511.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),40,2115.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),41,2825.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),42,2240.69
+large_5w,PPO,Two-stage MILP (DRLBD module),43,3245.1400000000012
+large_5w,PPO,Two-stage MILP (DRLBD module),44,1383.0400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),45,1394.0400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),46,3395.340000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),47,1702.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),48,1681.54
+large_5w,PPO,Two-stage MILP (DRLBD module),49,1818.14
+large_5w,PPO,Two-stage MILP (DRLBD module),50,3136.8400000000006
+large_5w,PPO,Two-stage MILP (DRLBD module),51,850.9500000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),52,1341.1900000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),53,1647.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),54,2373.04
+large_5w,PPO,Two-stage MILP (DRLBD module),55,1476.69
+large_5w,PPO,Two-stage MILP (DRLBD module),56,2933.0400000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),57,2591.34
+large_5w,PPO,Two-stage MILP (DRLBD module),58,1996.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),59,2496.8400000000006
+large_5w,PPO,Two-stage MILP (DRLBD module),60,3344.1000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),61,1140.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),62,1799.19
+large_5w,PPO,Two-stage MILP (DRLBD module),63,3675.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),64,1612.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),65,1593.69
+large_5w,PPO,Two-stage MILP (DRLBD module),66,2495.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),67,2366.64
+large_5w,PPO,Two-stage MILP (DRLBD module),68,2913.64
+large_5w,PPO,Two-stage MILP (DRLBD module),69,1542.69
+large_5w,PPO,Two-stage MILP (DRLBD module),70,2099.84
+large_5w,PPO,Two-stage MILP (DRLBD module),71,2505.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),72,3104.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),73,2147.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),74,2247.49
+large_5w,PPO,Two-stage MILP (DRLBD module),75,4284.1
+large_5w,PPO,Two-stage MILP (DRLBD module),76,1724.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),77,1668.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),78,1962.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),79,3745.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),80,2758.34
+large_5w,PPO,Two-stage MILP (DRLBD module),81,1705.64
+large_5w,PPO,Two-stage MILP (DRLBD module),82,1731.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),83,2385.14
+large_5w,PPO,Two-stage MILP (DRLBD module),84,1271.88
+large_5w,PPO,Two-stage MILP (DRLBD module),85,2765.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),86,3555.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),87,2444.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),88,3238.340000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),89,2199.84
+large_5w,PPO,Two-stage MILP (DRLBD module),90,1343.0400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),91,2328.5399999999995
+large_5w,PPO,Two-stage MILP (DRLBD module),92,3284.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),93,1095.74
+large_5w,PPO,Two-stage MILP (DRLBD module),94,2412.84
+large_5w,PPO,Two-stage MILP (DRLBD module),95,1857.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),96,3124.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),97,2625.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),98,2875.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),99,2626.8400000000006
+large_5w,PPO,Two-stage MILP (DRLBD module),100,2931.34
+large_5w,PPO,Two-stage MILP (DRLBD module),101,1826.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),102,2886.64
+large_5w,PPO,Two-stage MILP (DRLBD module),103,2425.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),104,3484.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),105,1680.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),106,2019.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),107,2523.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),108,2796.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),109,2357.49
+large_5w,PPO,Two-stage MILP (DRLBD module),110,2634.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),111,1130.74
+large_5w,PPO,Two-stage MILP (DRLBD module),112,2399.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),113,2478.99
+large_5w,PPO,Two-stage MILP (DRLBD module),114,823.59
+large_5w,PPO,Two-stage MILP (DRLBD module),115,2751.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),116,1892.8400000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),117,1898.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),118,2387.69
+large_5w,PPO,Two-stage MILP (DRLBD module),119,2465.34
+large_5w,PPO,Two-stage MILP (DRLBD module),120,3747.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),121,3067.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),122,1328.69
+large_5w,PPO,Two-stage MILP (DRLBD module),123,2661.99
+large_5w,PPO,Two-stage MILP (DRLBD module),124,1952.19
+large_5w,PPO,Two-stage MILP (DRLBD module),125,2151.34
+large_5w,PPO,Two-stage MILP (DRLBD module),126,1880.69
+large_5w,PPO,Two-stage MILP (DRLBD module),127,1750.69
+large_5w,PPO,Two-stage MILP (DRLBD module),128,1029.6900000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),129,2867.1000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),130,3317.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),131,2217.69
+large_5w,PPO,Two-stage MILP (DRLBD module),132,3054.1000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),133,2525.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),134,2337.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),135,1248.6399999999999
+large_5w,PPO,Two-stage MILP (DRLBD module),136,2435.99
+large_5w,PPO,Two-stage MILP (DRLBD module),137,1975.3899999999999
+large_5w,PPO,Two-stage MILP (DRLBD module),138,1007.1900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),139,1254.7400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),140,2109.84
+large_5w,PPO,Two-stage MILP (DRLBD module),141,1446.0400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),142,2766.6400000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),143,2637.49
+large_5w,PPO,Two-stage MILP (DRLBD module),144,1410.5400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),145,2427.49
+large_5w,PPO,Two-stage MILP (DRLBD module),146,2555.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),147,3557.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),148,1368.5000000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),149,1598.54
+large_5w,PPO,Two-stage MILP (DRLBD module),150,1921.64
+large_5w,PPO,Two-stage MILP (DRLBD module),151,1946.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),152,2615.99
+large_5w,PPO,Two-stage MILP (DRLBD module),153,2025.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),154,1358.19
+large_5w,PPO,Two-stage MILP (DRLBD module),155,2845.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),156,1834.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),157,3707.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),158,2387.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),159,1723.54
+large_5w,PPO,Two-stage MILP (DRLBD module),160,1651.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),161,1452.89
+large_5w,PPO,Two-stage MILP (DRLBD module),162,1779.19
+large_5w,PPO,Two-stage MILP (DRLBD module),163,1168.1900000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),164,1193.5400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),165,2515.99
+large_5w,PPO,Two-stage MILP (DRLBD module),166,2935.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),167,941.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),168,3044.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),169,1611.1900000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),170,3144.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),171,2118.34
+large_5w,PPO,Two-stage MILP (DRLBD module),172,3815.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),173,1881.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),174,2767.49
+large_5w,PPO,Two-stage MILP (DRLBD module),175,1470.3899999999999
+large_5w,PPO,Two-stage MILP (DRLBD module),176,1315.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),177,2657.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),178,3917.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),179,3595.6000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),180,2025.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),181,2366.64
+large_5w,PPO,Two-stage MILP (DRLBD module),182,2051.34
+large_5w,PPO,Two-stage MILP (DRLBD module),183,3046.84
+large_5w,PPO,Two-stage MILP (DRLBD module),184,2366.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),185,1640.04
+large_5w,PPO,Two-stage MILP (DRLBD module),186,1105.89
+large_5w,PPO,Two-stage MILP (DRLBD module),187,2447.69
+large_5w,PPO,Two-stage MILP (DRLBD module),188,3289.8400000000006
+large_5w,PPO,Two-stage MILP (DRLBD module),189,2604.49
+large_5w,PPO,Two-stage MILP (DRLBD module),190,2089.84
+large_5w,PPO,Two-stage MILP (DRLBD module),191,2288.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),192,2634.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),193,2303.64
+large_5w,PPO,Two-stage MILP (DRLBD module),194,3585.6000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),195,2816.6400000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),196,2078.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),197,2465.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),198,2986.64
+large_5w,PPO,Two-stage MILP (DRLBD module),199,2253.6899999999996
+large_5w,PPO,Two-stage MILP (DRLBD module),200,3552.6000000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),201,2466.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),202,1808.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),203,1720.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),204,1897.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),205,2155.14
+large_5w,PPO,Two-stage MILP (DRLBD module),206,3645.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),207,2747.69
+large_5w,PPO,Two-stage MILP (DRLBD module),208,1876.49
+large_5w,PPO,Two-stage MILP (DRLBD module),209,2556.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),210,4158.34
+large_5w,PPO,Two-stage MILP (DRLBD module),211,3013.6400000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),212,2265.34
+large_5w,PPO,Two-stage MILP (DRLBD module),213,1366.5400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),214,1655.19
+large_5w,PPO,Two-stage MILP (DRLBD module),215,2099.19
+large_5w,PPO,Two-stage MILP (DRLBD module),216,1804.3400000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),217,2598.3399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),218,3010.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),219,4434.490000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),220,2400.49
+large_5w,PPO,Two-stage MILP (DRLBD module),221,2091.34
+large_5w,PPO,Two-stage MILP (DRLBD module),222,1060.89
+large_5w,PPO,Two-stage MILP (DRLBD module),223,2159.84
+large_5w,PPO,Two-stage MILP (DRLBD module),224,1579.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),225,1451.19
+large_5w,PPO,Two-stage MILP (DRLBD module),226,1144.0400000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),227,2016.8400000000004
+large_5w,PPO,Two-stage MILP (DRLBD module),228,2091.34
+large_5w,PPO,Two-stage MILP (DRLBD module),229,3135.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),230,1681.3400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),231,3073.640000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),232,1228.89
+large_5w,PPO,Two-stage MILP (DRLBD module),233,1672.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),234,2566.84
+large_5w,PPO,Two-stage MILP (DRLBD module),235,1651.19
+large_5w,PPO,Two-stage MILP (DRLBD module),236,960.8900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),237,3855.1400000000003
+large_5w,PPO,Two-stage MILP (DRLBD module),238,2449.8399999999997
+large_5w,PPO,Two-stage MILP (DRLBD module),239,1376.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),240,2181.9900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),241,1836.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),242,3064.4900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),243,1455.8400000000001
+large_5w,PPO,Two-stage MILP (DRLBD module),244,2282.19
+large_5w,PPO,Two-stage MILP (DRLBD module),245,3255.9900000000007
+large_5w,PPO,Two-stage MILP (DRLBD module),246,2944.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),247,2765.34
+large_5w,PPO,Two-stage MILP (DRLBD module),248,2087.4900000000002
+large_5w,PPO,Two-stage MILP (DRLBD module),249,1379.69
+large_5w,PPO,Exact one-step DP,0,2911.3400000000006
+large_5w,PPO,Exact one-step DP,1,3148.3400000000006
+large_5w,PPO,Exact one-step DP,2,3175.340000000001
+large_5w,PPO,Exact one-step DP,3,943.3400000000003
+large_5w,PPO,Exact one-step DP,4,2605.9900000000002
+large_5w,PPO,Exact one-step DP,5,1569.8400000000001
+large_5w,PPO,Exact one-step DP,6,1711.8400000000001
+large_5w,PPO,Exact one-step DP,7,3404.4900000000007
+large_5w,PPO,Exact one-step DP,8,2209.8399999999997
+large_5w,PPO,Exact one-step DP,9,2724.4900000000002
+large_5w,PPO,Exact one-step DP,10,2468.99
+large_5w,PPO,Exact one-step DP,11,1467.3400000000001
+large_5w,PPO,Exact one-step DP,12,1347.5400000000002
+large_5w,PPO,Exact one-step DP,13,3315.9900000000002
+large_5w,PPO,Exact one-step DP,14,2289.8399999999997
+large_5w,PPO,Exact one-step DP,15,2069.84
+large_5w,PPO,Exact one-step DP,16,2786.84
+large_5w,PPO,Exact one-step DP,17,2005.3400000000001
+large_5w,PPO,Exact one-step DP,18,2845.9900000000007
+large_5w,PPO,Exact one-step DP,19,998.3400000000003
+large_5w,PPO,Exact one-step DP,20,2736.84
+large_5w,PPO,Exact one-step DP,21,3437.4900000000007
+large_5w,PPO,Exact one-step DP,22,3344.1000000000004
+large_5w,PPO,Exact one-step DP,23,2586.8399999999997
+large_5w,PPO,Exact one-step DP,24,2745.34
+large_5w,PPO,Exact one-step DP,25,1511.8400000000001
+large_5w,PPO,Exact one-step DP,26,1633.4900000000002
+large_5w,PPO,Exact one-step DP,27,2409.8399999999997
+large_5w,PPO,Exact one-step DP,28,2226.8399999999997
+large_5w,PPO,Exact one-step DP,29,1435.19
+large_5w,PPO,Exact one-step DP,30,3584.1000000000004
+large_5w,PPO,Exact one-step DP,31,3088.9900000000007
+large_5w,PPO,Exact one-step DP,32,3782.6000000000004
+large_5w,PPO,Exact one-step DP,33,3202.6000000000004
+large_5w,PPO,Exact one-step DP,34,2087.04
+large_5w,PPO,Exact one-step DP,35,1201.89
+large_5w,PPO,Exact one-step DP,36,1235.4900000000002
+large_5w,PPO,Exact one-step DP,37,3454.4900000000002
+large_5w,PPO,Exact one-step DP,38,2548.99
+large_5w,PPO,Exact one-step DP,39,2523.69
+large_5w,PPO,Exact one-step DP,40,2115.9900000000002
+large_5w,PPO,Exact one-step DP,41,2848.9900000000002
+large_5w,PPO,Exact one-step DP,42,2238.99
+large_5w,PPO,Exact one-step DP,43,3234.4900000000007
+large_5w,PPO,Exact one-step DP,44,1394.54
+large_5w,PPO,Exact one-step DP,45,1360.9900000000002
+large_5w,PPO,Exact one-step DP,46,3405.9900000000007
+large_5w,PPO,Exact one-step DP,47,1725.8400000000001
+large_5w,PPO,Exact one-step DP,48,1692.19
+large_5w,PPO,Exact one-step DP,49,1808.3400000000001
+large_5w,PPO,Exact one-step DP,50,3124.4900000000007
+large_5w,PPO,Exact one-step DP,51,838.3500000000001
+large_5w,PPO,Exact one-step DP,52,1350.9900000000002
+large_5w,PPO,Exact one-step DP,53,1682.8400000000001
+large_5w,PPO,Exact one-step DP,54,2360.69
+large_5w,PPO,Exact one-step DP,55,1487.3400000000001
+large_5w,PPO,Exact one-step DP,56,2941.9900000000007
+large_5w,PPO,Exact one-step DP,57,2568.3399999999997
+large_5w,PPO,Exact one-step DP,58,1995.9900000000002
+large_5w,PPO,Exact one-step DP,59,2495.9900000000002
+large_5w,PPO,Exact one-step DP,60,3332.6000000000004
+large_5w,PPO,Exact one-step DP,61,1153.19
+large_5w,PPO,Exact one-step DP,62,1787.69
+large_5w,PPO,Exact one-step DP,63,3675.9900000000007
+large_5w,PPO,Exact one-step DP,64,1589.8400000000001
+large_5w,PPO,Exact one-step DP,65,1581.3400000000001
+large_5w,PPO,Exact one-step DP,66,2485.34
+large_5w,PPO,Exact one-step DP,67,2355.99
+large_5w,PPO,Exact one-step DP,68,2914.4900000000002
+large_5w,PPO,Exact one-step DP,69,1530.3400000000001
+large_5w,PPO,Exact one-step DP,70,2099.84
+large_5w,PPO,Exact one-step DP,71,2505.9900000000002
+large_5w,PPO,Exact one-step DP,72,3104.4900000000007
+large_5w,PPO,Exact one-step DP,73,2135.9900000000002
+large_5w,PPO,Exact one-step DP,74,2235.99
+large_5w,PPO,Exact one-step DP,75,4284.1
+large_5w,PPO,Exact one-step DP,76,1701.3400000000001
+large_5w,PPO,Exact one-step DP,77,1667.4900000000002
+large_5w,PPO,Exact one-step DP,78,1940.69
+large_5w,PPO,Exact one-step DP,79,3745.9900000000007
+large_5w,PPO,Exact one-step DP,80,2757.49
+large_5w,PPO,Exact one-step DP,81,1717.9900000000002
+large_5w,PPO,Exact one-step DP,82,1719.8400000000001
+large_5w,PPO,Exact one-step DP,83,2374.4900000000002
+large_5w,PPO,Exact one-step DP,84,1256.54
+large_5w,PPO,Exact one-step DP,85,2766.8399999999997
+large_5w,PPO,Exact one-step DP,86,3555.9900000000007
+large_5w,PPO,Exact one-step DP,87,2455.9900000000002
+large_5w,PPO,Exact one-step DP,88,3238.340000000001
+large_5w,PPO,Exact one-step DP,89,2210.4900000000002
+large_5w,PPO,Exact one-step DP,90,1353.6900000000003
+large_5w,PPO,Exact one-step DP,91,2325.9900000000002
+large_5w,PPO,Exact one-step DP,92,3284.4900000000007
+large_5w,PPO,Exact one-step DP,93,1050.3400000000001
+large_5w,PPO,Exact one-step DP,94,2401.34
+large_5w,PPO,Exact one-step DP,95,1845.9900000000002
+large_5w,PPO,Exact one-step DP,96,3124.4900000000007
+large_5w,PPO,Exact one-step DP,97,2625.9900000000002
+large_5w,PPO,Exact one-step DP,98,2876.8399999999997
+large_5w,PPO,Exact one-step DP,99,2649.8399999999997
+large_5w,PPO,Exact one-step DP,100,2895.99
+large_5w,PPO,Exact one-step DP,101,1848.9900000000002
+large_5w,PPO,Exact one-step DP,102,2887.4900000000002
+large_5w,PPO,Exact one-step DP,103,2414.4900000000007
+large_5w,PPO,Exact one-step DP,104,3484.4900000000007
+large_5w,PPO,Exact one-step DP,105,1680.8400000000001
+large_5w,PPO,Exact one-step DP,106,2019.4900000000002
+large_5w,PPO,Exact one-step DP,107,2477.4900000000007
+large_5w,PPO,Exact one-step DP,108,2784.4900000000002
+large_5w,PPO,Exact one-step DP,109,2346.8399999999997
+large_5w,PPO,Exact one-step DP,110,2634.4900000000002
+large_5w,PPO,Exact one-step DP,111,1129.0400000000002
+large_5w,PPO,Exact one-step DP,112,2399.8400000000006
+large_5w,PPO,Exact one-step DP,113,2501.9900000000002
+large_5w,PPO,Exact one-step DP,114,840.5400000000002
+large_5w,PPO,Exact one-step DP,115,2740.69
+large_5w,PPO,Exact one-step DP,116,1915.8400000000001
+large_5w,PPO,Exact one-step DP,117,1909.8400000000001
+large_5w,PPO,Exact one-step DP,118,2385.9900000000002
+large_5w,PPO,Exact one-step DP,119,2476.84
+large_5w,PPO,Exact one-step DP,120,3735.9900000000007
+large_5w,PPO,Exact one-step DP,121,3055.9900000000002
+large_5w,PPO,Exact one-step DP,122,1340.1900000000003
+large_5w,PPO,Exact one-step DP,123,2651.34
+large_5w,PPO,Exact one-step DP,124,1938.9900000000002
+large_5w,PPO,Exact one-step DP,125,2150.4900000000002
+large_5w,PPO,Exact one-step DP,126,1902.8400000000001
+large_5w,PPO,Exact one-step DP,127,1760.4900000000002
+large_5w,PPO,Exact one-step DP,128,1052.6900000000003
+large_5w,PPO,Exact one-step DP,129,2833.45
+large_5w,PPO,Exact one-step DP,130,3305.9900000000007
+large_5w,PPO,Exact one-step DP,131,2238.99
+large_5w,PPO,Exact one-step DP,132,3054.1000000000004
+large_5w,PPO,Exact one-step DP,133,2525.9900000000002
+large_5w,PPO,Exact one-step DP,134,2314.4900000000007
+large_5w,PPO,Exact one-step DP,135,1215.3400000000001
+large_5w,PPO,Exact one-step DP,136,2435.99
+large_5w,PPO,Exact one-step DP,137,1949.8400000000001
+large_5w,PPO,Exact one-step DP,138,1008.0400000000002
+large_5w,PPO,Exact one-step DP,139,1256.1900000000003
+large_5w,PPO,Exact one-step DP,140,2098.34
+large_5w,PPO,Exact one-step DP,141,1445.1900000000003
+large_5w,PPO,Exact one-step DP,142,2755.9900000000007
+large_5w,PPO,Exact one-step DP,143,2649.8399999999997
+large_5w,PPO,Exact one-step DP,144,1408.8400000000001
+large_5w,PPO,Exact one-step DP,145,2417.69
+large_5w,PPO,Exact one-step DP,146,2544.4900000000002
+large_5w,PPO,Exact one-step DP,147,3568.9900000000007
+large_5w,PPO,Exact one-step DP,148,1360.1900000000003
+large_5w,PPO,Exact one-step DP,149,1608.3400000000001
+large_5w,PPO,Exact one-step DP,150,1910.9900000000002
+large_5w,PPO,Exact one-step DP,151,1946.8400000000001
+large_5w,PPO,Exact one-step DP,152,2604.49
+large_5w,PPO,Exact one-step DP,153,2025.3400000000001
+large_5w,PPO,Exact one-step DP,154,1381.19
+large_5w,PPO,Exact one-step DP,155,2835.3399999999997
+large_5w,PPO,Exact one-step DP,156,1847.3400000000001
+large_5w,PPO,Exact one-step DP,157,3707.4900000000007
+large_5w,PPO,Exact one-step DP,158,2387.4900000000002
+large_5w,PPO,Exact one-step DP,159,1699.69
+large_5w,PPO,Exact one-step DP,160,1676.0400000000002
+large_5w,PPO,Exact one-step DP,161,1428.19
+large_5w,PPO,Exact one-step DP,162,1777.4900000000002
+large_5w,PPO,Exact one-step DP,163,1192.0400000000002
+large_5w,PPO,Exact one-step DP,164,1182.89
+large_5w,PPO,Exact one-step DP,165,2527.49
+large_5w,PPO,Exact one-step DP,166,2935.9900000000002
+large_5w,PPO,Exact one-step DP,167,929.8500000000003
+large_5w,PPO,Exact one-step DP,168,3055.9900000000007
+large_5w,PPO,Exact one-step DP,169,1610.3400000000001
+large_5w,PPO,Exact one-step DP,170,3144.4900000000002
+large_5w,PPO,Exact one-step DP,171,2106.84
+large_5w,PPO,Exact one-step DP,172,3815.9900000000007
+large_5w,PPO,Exact one-step DP,173,1903.4900000000002
+large_5w,PPO,Exact one-step DP,174,2756.84
+large_5w,PPO,Exact one-step DP,175,1484.19
+large_5w,PPO,Exact one-step DP,176,1303.4900000000002
+large_5w,PPO,Exact one-step DP,177,2645.9900000000002
+large_5w,PPO,Exact one-step DP,178,3905.9900000000007
+large_5w,PPO,Exact one-step DP,179,3584.1000000000004
+large_5w,PPO,Exact one-step DP,180,2025.9900000000002
+large_5w,PPO,Exact one-step DP,181,2378.99
+large_5w,PPO,Exact one-step DP,182,2062.84
+large_5w,PPO,Exact one-step DP,183,3046.84
+large_5w,PPO,Exact one-step DP,184,2355.3399999999997
+large_5w,PPO,Exact one-step DP,185,1625.9900000000002
+large_5w,PPO,Exact one-step DP,186,1115.69
+large_5w,PPO,Exact one-step DP,187,2447.69
+large_5w,PPO,Exact one-step DP,188,3278.3400000000006
+large_5w,PPO,Exact one-step DP,189,2604.49
+large_5w,PPO,Exact one-step DP,190,2100.4900000000002
+large_5w,PPO,Exact one-step DP,191,2277.4900000000002
+large_5w,PPO,Exact one-step DP,192,2646.8399999999997
+large_5w,PPO,Exact one-step DP,193,2315.99
+large_5w,PPO,Exact one-step DP,194,3574.1000000000004
+large_5w,PPO,Exact one-step DP,195,2794.4900000000007
+large_5w,PPO,Exact one-step DP,196,2067.4900000000002
+large_5w,PPO,Exact one-step DP,197,2465.9900000000002
+large_5w,PPO,Exact one-step DP,198,2964.4900000000002
+large_5w,PPO,Exact one-step DP,199,2230.69
+large_5w,PPO,Exact one-step DP,200,3552.6000000000004
+large_5w,PPO,Exact one-step DP,201,2455.3399999999997
+large_5w,PPO,Exact one-step DP,202,1808.9900000000002
+large_5w,PPO,Exact one-step DP,203,1743.4900000000002
+large_5w,PPO,Exact one-step DP,204,1908.9900000000002
+large_5w,PPO,Exact one-step DP,205,2155.9900000000002
+large_5w,PPO,Exact one-step DP,206,3645.9900000000007
+large_5w,PPO,Exact one-step DP,207,2734.4900000000002
+large_5w,PPO,Exact one-step DP,208,1888.8400000000004
+large_5w,PPO,Exact one-step DP,209,2556.8399999999997
+large_5w,PPO,Exact one-step DP,210,4145.990000000001
+large_5w,PPO,Exact one-step DP,211,3026.84
+large_5w,PPO,Exact one-step DP,212,2276.84
+large_5w,PPO,Exact one-step DP,213,1363.9900000000002
+large_5w,PPO,Exact one-step DP,214,1619.8400000000001
+large_5w,PPO,Exact one-step DP,215,2109.84
+large_5w,PPO,Exact one-step DP,216,1814.9900000000002
+large_5w,PPO,Exact one-step DP,217,2608.9900000000002
+large_5w,PPO,Exact one-step DP,218,2987.4900000000007
+large_5w,PPO,Exact one-step DP,219,4446.840000000001
+large_5w,PPO,Exact one-step DP,220,2400.49
+large_5w,PPO,Exact one-step DP,221,2080.69
+large_5w,PPO,Exact one-step DP,222,1051.69
+large_5w,PPO,Exact one-step DP,223,2148.34
+large_5w,PPO,Exact one-step DP,224,1579.8400000000001
+large_5w,PPO,Exact one-step DP,225,1393.69
+large_5w,PPO,Exact one-step DP,226,1119.3400000000001
+large_5w,PPO,Exact one-step DP,227,2027.4900000000002
+large_5w,PPO,Exact one-step DP,228,2068.34
+large_5w,PPO,Exact one-step DP,229,3124.4900000000002
+large_5w,PPO,Exact one-step DP,230,1682.19
+large_5w,PPO,Exact one-step DP,231,3085.9900000000002
+large_5w,PPO,Exact one-step DP,232,1192.69
+large_5w,PPO,Exact one-step DP,233,1683.4900000000002
+large_5w,PPO,Exact one-step DP,234,2565.9900000000007
+large_5w,PPO,Exact one-step DP,235,1684.8400000000001
+large_5w,PPO,Exact one-step DP,236,972.3500000000001
+large_5w,PPO,Exact one-step DP,237,3855.9900000000007
+large_5w,PPO,Exact one-step DP,238,2437.4900000000002
+large_5w,PPO,Exact one-step DP,239,1341.9900000000002
+large_5w,PPO,Exact one-step DP,240,2170.4900000000002
+large_5w,PPO,Exact one-step DP,241,1824.9900000000002
+large_5w,PPO,Exact one-step DP,242,3064.4900000000007
+large_5w,PPO,Exact one-step DP,243,1455.8400000000001
+large_5w,PPO,Exact one-step DP,244,2291.9900000000002
+large_5w,PPO,Exact one-step DP,245,3255.9900000000007
+large_5w,PPO,Exact one-step DP,246,2955.9900000000002
+large_5w,PPO,Exact one-step DP,247,2787.49
+large_5w,PPO,Exact one-step DP,248,2075.9900000000002
+large_5w,PPO,Exact one-step DP,249,1346.0400000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",0,2953.49
+large_5w,PPO,"CNN-MPC (selected, N=200)",1,3201.9899999999993
+large_5w,PPO,"CNN-MPC (selected, N=200)",2,3422.7900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",3,1406.9399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",4,2783.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",5,1781.9399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",6,2016.7899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",7,3605.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",8,2412.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",9,2880.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",10,2625.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",11,1875.7899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",12,1709.1399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",13,3333.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",14,2446.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",15,2203.99
+large_5w,PPO,"CNN-MPC (selected, N=200)",16,2953.7900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",17,2263.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",18,3026.1400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",19,1414.8899999999999
+large_5w,PPO,"CNN-MPC (selected, N=200)",20,2764.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",21,3519.690000000001
+large_5w,PPO,"CNN-MPC (selected, N=200)",22,3396.0499999999993
+large_5w,PPO,"CNN-MPC (selected, N=200)",23,2753.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",24,2867.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",25,1861.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",26,1892.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",27,2505.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",28,2657.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",29,1657.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",30,3832.9000000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",31,3152.4400000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",32,3892.05
+large_5w,PPO,"CNN-MPC (selected, N=200)",33,3234.0999999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",34,2345.99
+large_5w,PPO,"CNN-MPC (selected, N=200)",35,1561.7899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",36,1526.39
+large_5w,PPO,"CNN-MPC (selected, N=200)",37,3475.34
+large_5w,PPO,"CNN-MPC (selected, N=200)",38,2612.439999999999
+large_5w,PPO,"CNN-MPC (selected, N=200)",39,2711.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",40,2259.2999999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",41,2856.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",42,2427.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",43,3276.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",44,1649.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",45,1631.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",46,3550.1900000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",47,1994.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",48,1881.2899999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",49,2054.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",50,3178.1400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",51,1432.2899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",52,1768.39
+large_5w,PPO,"CNN-MPC (selected, N=200)",53,1862.1399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",54,2469.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",55,1789.7399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",56,3039.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",57,2654.9999999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",58,2330.55
+large_5w,PPO,"CNN-MPC (selected, N=200)",59,2675.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",60,3458.75
+large_5w,PPO,"CNN-MPC (selected, N=200)",61,1583.7899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",62,1985.9499999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",63,3751.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",64,1743.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",65,1952.1
+large_5w,PPO,"CNN-MPC (selected, N=200)",66,2572.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",67,2536.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",68,3114.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",69,1924.7399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",70,2395.84
+large_5w,PPO,"CNN-MPC (selected, N=200)",71,2580.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",72,3158.1400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",73,2440.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",74,2414.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",75,4273.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",76,1868.2899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",77,2074.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",78,2201.34
+large_5w,PPO,"CNN-MPC (selected, N=200)",79,3752.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",80,2900.5900000000006
+large_5w,PPO,"CNN-MPC (selected, N=200)",81,1977.7899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",82,1965.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",83,2531.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",84,1673.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",85,2943.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",86,3596.4400000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",87,2577.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",88,3346.3400000000006
+large_5w,PPO,"CNN-MPC (selected, N=200)",89,2467.7400000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",90,1750.6399999999999
+large_5w,PPO,"CNN-MPC (selected, N=200)",91,2514.2400000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",92,3304.4900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",93,1402.9899999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",94,2649.6399999999994
+large_5w,PPO,"CNN-MPC (selected, N=200)",95,2127.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",96,3153.4400000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",97,2725.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",98,2998.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",99,3010.84
+large_5w,PPO,"CNN-MPC (selected, N=200)",100,2992.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",101,2225.49
+large_5w,PPO,"CNN-MPC (selected, N=200)",102,2962.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",103,2626.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",104,3503.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",105,1952.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",106,2288.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",107,2573.74
+large_5w,PPO,"CNN-MPC (selected, N=200)",108,2917.7900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",109,2454.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",110,2776.7400000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",111,1630.34
+large_5w,PPO,"CNN-MPC (selected, N=200)",112,2602.9900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",113,2670.6400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",114,1143.7900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",115,2805.84
+large_5w,PPO,"CNN-MPC (selected, N=200)",116,2105.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",117,2122.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",118,2587.4399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",119,2519.84
+large_5w,PPO,"CNN-MPC (selected, N=200)",120,3819.8900000000012
+large_5w,PPO,"CNN-MPC (selected, N=200)",121,3109.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",122,1735.4399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",123,2634.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",124,2106.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",125,2512.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",126,2135.39
+large_5w,PPO,"CNN-MPC (selected, N=200)",127,2074.39
+large_5w,PPO,"CNN-MPC (selected, N=200)",128,1516.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",129,2975.7
+large_5w,PPO,"CNN-MPC (selected, N=200)",130,3359.6400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",131,2382.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",132,3120.95
+large_5w,PPO,"CNN-MPC (selected, N=200)",133,2761.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",134,2413.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",135,1517.7399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",136,2534.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",137,2138.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",138,1459.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",139,1618.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",140,2299.79
+large_5w,PPO,"CNN-MPC (selected, N=200)",141,1740.3399999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",142,2852.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",143,2770.7900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",144,1781.9399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",145,2585.49
+large_5w,PPO,"CNN-MPC (selected, N=200)",146,2667.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",147,3588.9900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",148,1470.4899999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",149,2051.2899999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",150,2065.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",151,2148.2899999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",152,2690.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",153,2238.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",154,1719.7899999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",155,3004.84
+large_5w,PPO,"CNN-MPC (selected, N=200)",156,2265.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",157,3713.4400000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",158,2590.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",159,2163.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",160,1985.6899999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",161,1799.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",162,1990.4399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",163,1654.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",164,1495.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",165,2727.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",166,3044.5900000000006
+large_5w,PPO,"CNN-MPC (selected, N=200)",167,1236.54
+large_5w,PPO,"CNN-MPC (selected, N=200)",168,3282.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",169,2028.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",170,3287.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",171,2341.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",172,3903.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",173,2115.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",174,2792.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",175,1732.4899999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",176,1768.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",177,2789.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",178,3945.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",179,3646.7
+large_5w,PPO,"CNN-MPC (selected, N=200)",180,2194.6399999999994
+large_5w,PPO,"CNN-MPC (selected, N=200)",181,2490.9900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",182,2233.1899999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",183,3201.69
+large_5w,PPO,"CNN-MPC (selected, N=200)",184,2535.4900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",185,1852.1399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",186,1535.6399999999999
+large_5w,PPO,"CNN-MPC (selected, N=200)",187,2717.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",188,3376.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",189,2667.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",190,2347.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",191,2661.4900000000007
+large_5w,PPO,"CNN-MPC (selected, N=200)",192,2871.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",193,2516.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",194,3637.55
+large_5w,PPO,"CNN-MPC (selected, N=200)",195,3009.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",196,2374.1399999999994
+large_5w,PPO,"CNN-MPC (selected, N=200)",197,2531.99
+large_5w,PPO,"CNN-MPC (selected, N=200)",198,3073.0900000000006
+large_5w,PPO,"CNN-MPC (selected, N=200)",199,2455.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",200,3630.940000000001
+large_5w,PPO,"CNN-MPC (selected, N=200)",201,2522.19
+large_5w,PPO,"CNN-MPC (selected, N=200)",202,2173.14
+large_5w,PPO,"CNN-MPC (selected, N=200)",203,2002.4399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",204,2157.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",205,2244.9900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",206,3686.4400000000005
+large_5w,PPO,"CNN-MPC (selected, N=200)",207,2831.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",208,2169.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",209,2747.6400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",210,4217.54
+large_5w,PPO,"CNN-MPC (selected, N=200)",211,3090.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",212,2442.94
+large_5w,PPO,"CNN-MPC (selected, N=200)",213,1590.1399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",214,2164.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",215,2382.8399999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",216,2023.09
+large_5w,PPO,"CNN-MPC (selected, N=200)",217,2722.69
+large_5w,PPO,"CNN-MPC (selected, N=200)",218,3097.7900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",219,4600.59
+large_5w,PPO,"CNN-MPC (selected, N=200)",220,2689.69
+large_5w,PPO,"CNN-MPC (selected, N=200)",221,2268.9399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",222,1549.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",223,2417.3
+large_5w,PPO,"CNN-MPC (selected, N=200)",224,1976.7899999999995
+large_5w,PPO,"CNN-MPC (selected, N=200)",225,1729.74
+large_5w,PPO,"CNN-MPC (selected, N=200)",226,1433.2399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",227,2077.74
+large_5w,PPO,"CNN-MPC (selected, N=200)",228,2349.44
+large_5w,PPO,"CNN-MPC (selected, N=200)",229,3143.6400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",230,1939.4399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",231,3150.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",232,1574.7399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",233,1837.24
+large_5w,PPO,"CNN-MPC (selected, N=200)",234,2814.2900000000004
+large_5w,PPO,"CNN-MPC (selected, N=200)",235,1956.1399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",236,1218.74
+large_5w,PPO,"CNN-MPC (selected, N=200)",237,3975.4900000000007
+large_5w,PPO,"CNN-MPC (selected, N=200)",238,2693.89
+large_5w,PPO,"CNN-MPC (selected, N=200)",239,1656.7399999999998
+large_5w,PPO,"CNN-MPC (selected, N=200)",240,2327.64
+large_5w,PPO,"CNN-MPC (selected, N=200)",241,2093.74
+large_5w,PPO,"CNN-MPC (selected, N=200)",242,3102.390000000001
+large_5w,PPO,"CNN-MPC (selected, N=200)",243,2071.29
+large_5w,PPO,"CNN-MPC (selected, N=200)",244,2435.0899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",245,3386.1400000000003
+large_5w,PPO,"CNN-MPC (selected, N=200)",246,3018.5899999999997
+large_5w,PPO,"CNN-MPC (selected, N=200)",247,2899.4900000000002
+large_5w,PPO,"CNN-MPC (selected, N=200)",248,2392.4399999999996
+large_5w,PPO,"CNN-MPC (selected, N=200)",249,1662.4899999999998
+large_5w,Base-stock rule,Greedy fill,0,3289.1400000000012
+large_5w,Base-stock rule,Greedy fill,1,3618.1400000000012
+large_5w,Base-stock rule,Greedy fill,2,3691.1400000000012
+large_5w,Base-stock rule,Greedy fill,3,1400.14
+large_5w,Base-stock rule,Greedy fill,4,3134.1400000000012
+large_5w,Base-stock rule,Greedy fill,5,2235.14
+large_5w,Base-stock rule,Greedy fill,6,2135.6400000000003
+large_5w,Base-stock rule,Greedy fill,7,3955.6400000000012
+large_5w,Base-stock rule,Greedy fill,8,2840.6400000000003
+large_5w,Base-stock rule,Greedy fill,9,3402.1400000000012
+large_5w,Base-stock rule,Greedy fill,10,2985.64
+large_5w,Base-stock rule,Greedy fill,11,2029.14
+large_5w,Base-stock rule,Greedy fill,12,1988.14
+large_5w,Base-stock rule,Greedy fill,13,3775.1400000000012
+large_5w,Base-stock rule,Greedy fill,14,2748.1400000000003
+large_5w,Base-stock rule,Greedy fill,15,2654.64
+large_5w,Base-stock rule,Greedy fill,16,3360.1400000000003
+large_5w,Base-stock rule,Greedy fill,17,2636.14
+large_5w,Base-stock rule,Greedy fill,18,3385.6400000000003
+large_5w,Base-stock rule,Greedy fill,19,1606.14
+large_5w,Base-stock rule,Greedy fill,20,3344.6400000000012
+large_5w,Base-stock rule,Greedy fill,21,3781.6400000000012
+large_5w,Base-stock rule,Greedy fill,22,3681.6400000000003
+large_5w,Base-stock rule,Greedy fill,23,3102.6400000000012
+large_5w,Base-stock rule,Greedy fill,24,3318.6400000000012
+large_5w,Base-stock rule,Greedy fill,25,2096.64
+large_5w,Base-stock rule,Greedy fill,26,2092.6400000000003
+large_5w,Base-stock rule,Greedy fill,27,2799.1400000000003
+large_5w,Base-stock rule,Greedy fill,28,2811.6400000000003
+large_5w,Base-stock rule,Greedy fill,29,1973.14
+large_5w,Base-stock rule,Greedy fill,30,3898.6400000000003
+large_5w,Base-stock rule,Greedy fill,31,3536.6400000000003
+large_5w,Base-stock rule,Greedy fill,32,4292.640000000001
+large_5w,Base-stock rule,Greedy fill,33,3724.1400000000012
+large_5w,Base-stock rule,Greedy fill,34,2842.64
+large_5w,Base-stock rule,Greedy fill,35,1646.14
+large_5w,Base-stock rule,Greedy fill,36,1683.1400000000003
+large_5w,Base-stock rule,Greedy fill,37,4120.640000000001
+large_5w,Base-stock rule,Greedy fill,38,3019.6400000000003
+large_5w,Base-stock rule,Greedy fill,39,2981.1400000000003
+large_5w,Base-stock rule,Greedy fill,40,2828.1399999999994
+large_5w,Base-stock rule,Greedy fill,41,3469.1400000000012
+large_5w,Base-stock rule,Greedy fill,42,2767.14
+large_5w,Base-stock rule,Greedy fill,43,3728.1400000000012
+large_5w,Base-stock rule,Greedy fill,44,2023.64
+large_5w,Base-stock rule,Greedy fill,45,2061.64
+large_5w,Base-stock rule,Greedy fill,46,3980.1400000000012
+large_5w,Base-stock rule,Greedy fill,47,2287.64
+large_5w,Base-stock rule,Greedy fill,48,2448.64
+large_5w,Base-stock rule,Greedy fill,49,2473.64
+large_5w,Base-stock rule,Greedy fill,50,3664.1400000000012
+large_5w,Base-stock rule,Greedy fill,51,1447.64
+large_5w,Base-stock rule,Greedy fill,52,1948.14
+large_5w,Base-stock rule,Greedy fill,53,2233.14
+large_5w,Base-stock rule,Greedy fill,54,2967.6400000000012
+large_5w,Base-stock rule,Greedy fill,55,1991.64
+large_5w,Base-stock rule,Greedy fill,56,3263.1400000000003
+large_5w,Base-stock rule,Greedy fill,57,3038.14
+large_5w,Base-stock rule,Greedy fill,58,2512.64
+large_5w,Base-stock rule,Greedy fill,59,3047.1400000000003
+large_5w,Base-stock rule,Greedy fill,60,3808.1400000000012
+large_5w,Base-stock rule,Greedy fill,61,1909.64
+large_5w,Base-stock rule,Greedy fill,62,2406.14
+large_5w,Base-stock rule,Greedy fill,63,4227.140000000001
+large_5w,Base-stock rule,Greedy fill,64,2197.64
+large_5w,Base-stock rule,Greedy fill,65,2039.64
+large_5w,Base-stock rule,Greedy fill,66,3035.6400000000003
+large_5w,Base-stock rule,Greedy fill,67,2895.64
+large_5w,Base-stock rule,Greedy fill,68,3465.6400000000003
+large_5w,Base-stock rule,Greedy fill,69,2126.64
+large_5w,Base-stock rule,Greedy fill,70,2512.14
+large_5w,Base-stock rule,Greedy fill,71,3183.6400000000003
+large_5w,Base-stock rule,Greedy fill,72,3609.6400000000012
+large_5w,Base-stock rule,Greedy fill,73,2779.1400000000003
+large_5w,Base-stock rule,Greedy fill,74,2718.14
+large_5w,Base-stock rule,Greedy fill,75,4690.640000000001
+large_5w,Base-stock rule,Greedy fill,76,2412.64
+large_5w,Base-stock rule,Greedy fill,77,2276.14
+large_5w,Base-stock rule,Greedy fill,78,2409.64
+large_5w,Base-stock rule,Greedy fill,79,4228.140000000001
+large_5w,Base-stock rule,Greedy fill,80,3182.1400000000012
+large_5w,Base-stock rule,Greedy fill,81,2246.14
+large_5w,Base-stock rule,Greedy fill,82,2224.14
+large_5w,Base-stock rule,Greedy fill,83,2868.1400000000003
+large_5w,Base-stock rule,Greedy fill,84,1793.64
+large_5w,Base-stock rule,Greedy fill,85,3248.1400000000012
+large_5w,Base-stock rule,Greedy fill,86,4061.1400000000012
+large_5w,Base-stock rule,Greedy fill,87,2892.1400000000003
+large_5w,Base-stock rule,Greedy fill,88,3662.1400000000012
+large_5w,Base-stock rule,Greedy fill,89,2669.6400000000003
+large_5w,Base-stock rule,Greedy fill,90,1857.14
+large_5w,Base-stock rule,Greedy fill,91,2946.1400000000003
+large_5w,Base-stock rule,Greedy fill,92,3732.1400000000012
+large_5w,Base-stock rule,Greedy fill,93,1738.64
+large_5w,Base-stock rule,Greedy fill,94,3055.1400000000003
+large_5w,Base-stock rule,Greedy fill,95,2385.64
+large_5w,Base-stock rule,Greedy fill,96,3652.6400000000012
+large_5w,Base-stock rule,Greedy fill,97,3142.6400000000012
+large_5w,Base-stock rule,Greedy fill,98,3415.6400000000012
+large_5w,Base-stock rule,Greedy fill,99,3016.1400000000003
+large_5w,Base-stock rule,Greedy fill,100,3366.6400000000012
+large_5w,Base-stock rule,Greedy fill,101,2331.14
+large_5w,Base-stock rule,Greedy fill,102,3450.1400000000012
+large_5w,Base-stock rule,Greedy fill,103,2977.1400000000003
+large_5w,Base-stock rule,Greedy fill,104,4012.6400000000012
+large_5w,Base-stock rule,Greedy fill,105,2150.64
+large_5w,Base-stock rule,Greedy fill,106,2501.6400000000003
+large_5w,Base-stock rule,Greedy fill,107,3086.1400000000003
+large_5w,Base-stock rule,Greedy fill,108,3278.1400000000012
+large_5w,Base-stock rule,Greedy fill,109,2805.1400000000003
+large_5w,Base-stock rule,Greedy fill,110,3197.1400000000003
+large_5w,Base-stock rule,Greedy fill,111,1804.14
+large_5w,Base-stock rule,Greedy fill,112,2927.14
+large_5w,Base-stock rule,Greedy fill,113,2938.1400000000003
+large_5w,Base-stock rule,Greedy fill,114,1648.0900000000001
+large_5w,Base-stock rule,Greedy fill,115,3129.1400000000003
+large_5w,Base-stock rule,Greedy fill,116,2362.6400000000003
+large_5w,Base-stock rule,Greedy fill,117,2483.1399999999994
+large_5w,Base-stock rule,Greedy fill,118,2868.1400000000003
+large_5w,Base-stock rule,Greedy fill,119,3027.1399999999994
+large_5w,Base-stock rule,Greedy fill,120,4206.640000000001
+large_5w,Base-stock rule,Greedy fill,121,3641.6400000000012
+large_5w,Base-stock rule,Greedy fill,122,2016.14
+large_5w,Base-stock rule,Greedy fill,123,3201.6400000000012
+large_5w,Base-stock rule,Greedy fill,124,2593.64
+large_5w,Base-stock rule,Greedy fill,125,2540.6400000000003
+large_5w,Base-stock rule,Greedy fill,126,2418.64
+large_5w,Base-stock rule,Greedy fill,127,2300.14
+large_5w,Base-stock rule,Greedy fill,128,1820.64
+large_5w,Base-stock rule,Greedy fill,129,3204.6400000000003
+large_5w,Base-stock rule,Greedy fill,130,3765.1400000000012
+large_5w,Base-stock rule,Greedy fill,131,2778.6400000000003
+large_5w,Base-stock rule,Greedy fill,132,3334.1400000000003
+large_5w,Base-stock rule,Greedy fill,133,2962.1400000000003
+large_5w,Base-stock rule,Greedy fill,134,2969.1400000000003
+large_5w,Base-stock rule,Greedy fill,135,1823.14
+large_5w,Base-stock rule,Greedy fill,136,2987.1400000000003
+large_5w,Base-stock rule,Greedy fill,137,2500.1399999999994
+large_5w,Base-stock rule,Greedy fill,138,1660.14
+large_5w,Base-stock rule,Greedy fill,139,1771.14
+large_5w,Base-stock rule,Greedy fill,140,2648.6400000000003
+large_5w,Base-stock rule,Greedy fill,141,2006.14
+large_5w,Base-stock rule,Greedy fill,142,3284.1400000000003
+large_5w,Base-stock rule,Greedy fill,143,3050.640000000001
+large_5w,Base-stock rule,Greedy fill,144,2039.64
+large_5w,Base-stock rule,Greedy fill,145,3117.4900000000007
+large_5w,Base-stock rule,Greedy fill,146,2946.1400000000003
+large_5w,Base-stock rule,Greedy fill,147,3844.1400000000012
+large_5w,Base-stock rule,Greedy fill,148,2001.64
+large_5w,Base-stock rule,Greedy fill,149,2434.6399999999994
+large_5w,Base-stock rule,Greedy fill,150,2370.14
+large_5w,Base-stock rule,Greedy fill,151,2577.64
+large_5w,Base-stock rule,Greedy fill,152,3270.6400000000003
+large_5w,Base-stock rule,Greedy fill,153,2621.64
+large_5w,Base-stock rule,Greedy fill,154,2011.14
+large_5w,Base-stock rule,Greedy fill,155,3339.6400000000012
+large_5w,Base-stock rule,Greedy fill,156,2351.64
+large_5w,Base-stock rule,Greedy fill,157,3959.6400000000012
+large_5w,Base-stock rule,Greedy fill,158,2869.6400000000003
+large_5w,Base-stock rule,Greedy fill,159,2191.64
+large_5w,Base-stock rule,Greedy fill,160,2328.14
+large_5w,Base-stock rule,Greedy fill,161,2046.64
+large_5w,Base-stock rule,Greedy fill,162,2294.14
+large_5w,Base-stock rule,Greedy fill,163,1901.64
+large_5w,Base-stock rule,Greedy fill,164,1961.49
+large_5w,Base-stock rule,Greedy fill,165,3009.640000000001
+large_5w,Base-stock rule,Greedy fill,166,3498.6400000000012
+large_5w,Base-stock rule,Greedy fill,167,1435.64
+large_5w,Base-stock rule,Greedy fill,168,3561.1400000000012
+large_5w,Base-stock rule,Greedy fill,169,2091.64
+large_5w,Base-stock rule,Greedy fill,170,3615.1400000000012
+large_5w,Base-stock rule,Greedy fill,171,2806.6400000000003
+large_5w,Base-stock rule,Greedy fill,172,4229.140000000001
+large_5w,Base-stock rule,Greedy fill,173,2500.6400000000003
+large_5w,Base-stock rule,Greedy fill,174,3180.640000000001
+large_5w,Base-stock rule,Greedy fill,175,2079.64
+large_5w,Base-stock rule,Greedy fill,176,1992.64
+large_5w,Base-stock rule,Greedy fill,177,3277.6400000000003
+large_5w,Base-stock rule,Greedy fill,178,4491.640000000001
+large_5w,Base-stock rule,Greedy fill,179,3933.1400000000012
+large_5w,Base-stock rule,Greedy fill,180,2726.6399999999994
+large_5w,Base-stock rule,Greedy fill,181,2884.14
+large_5w,Base-stock rule,Greedy fill,182,2613.14
+large_5w,Base-stock rule,Greedy fill,183,3562.6400000000003
+large_5w,Base-stock rule,Greedy fill,184,2871.1400000000003
+large_5w,Base-stock rule,Greedy fill,185,2361.14
+large_5w,Base-stock rule,Greedy fill,186,1734.14
+large_5w,Base-stock rule,Greedy fill,187,2962.6400000000003
+large_5w,Base-stock rule,Greedy fill,188,3782.6400000000012
+large_5w,Base-stock rule,Greedy fill,189,3339.6400000000012
+large_5w,Base-stock rule,Greedy fill,190,2778.14
+large_5w,Base-stock rule,Greedy fill,191,2771.1400000000003
+large_5w,Base-stock rule,Greedy fill,192,3093.6400000000003
+large_5w,Base-stock rule,Greedy fill,193,2740.6400000000003
+large_5w,Base-stock rule,Greedy fill,194,4084.1400000000012
+large_5w,Base-stock rule,Greedy fill,195,3345.6400000000012
+large_5w,Base-stock rule,Greedy fill,196,2630.1400000000003
+large_5w,Base-stock rule,Greedy fill,197,3028.6400000000003
+large_5w,Base-stock rule,Greedy fill,198,3446.6400000000012
+large_5w,Base-stock rule,Greedy fill,199,2803.14
+large_5w,Base-stock rule,Greedy fill,200,4049.6400000000012
+large_5w,Base-stock rule,Greedy fill,201,2971.1400000000003
+large_5w,Base-stock rule,Greedy fill,202,2532.64
+large_5w,Base-stock rule,Greedy fill,203,2352.14
+large_5w,Base-stock rule,Greedy fill,204,2598.1400000000003
+large_5w,Base-stock rule,Greedy fill,205,2776.1400000000003
+large_5w,Base-stock rule,Greedy fill,206,4093.6400000000012
+large_5w,Base-stock rule,Greedy fill,207,3297.1400000000012
+large_5w,Base-stock rule,Greedy fill,208,2381.64
+large_5w,Base-stock rule,Greedy fill,209,3072.64
+large_5w,Base-stock rule,Greedy fill,210,4478.640000000001
+large_5w,Base-stock rule,Greedy fill,211,3634.6400000000003
+large_5w,Base-stock rule,Greedy fill,212,2873.1400000000003
+large_5w,Base-stock rule,Greedy fill,213,1972.64
+large_5w,Base-stock rule,Greedy fill,214,2239.14
+large_5w,Base-stock rule,Greedy fill,215,2740.6400000000003
+large_5w,Base-stock rule,Greedy fill,216,2285.64
+large_5w,Base-stock rule,Greedy fill,217,3079.6400000000012
+large_5w,Base-stock rule,Greedy fill,218,3285.6400000000003
+large_5w,Base-stock rule,Greedy fill,219,4836.140000000001
+large_5w,Base-stock rule,Greedy fill,220,3032.1400000000012
+large_5w,Base-stock rule,Greedy fill,221,2687.64
+large_5w,Base-stock rule,Greedy fill,222,1589.64
+large_5w,Base-stock rule,Greedy fill,223,2675.6399999999994
+large_5w,Base-stock rule,Greedy fill,224,2165.49
+large_5w,Base-stock rule,Greedy fill,225,2012.14
+large_5w,Base-stock rule,Greedy fill,226,1773.14
+large_5w,Base-stock rule,Greedy fill,227,2555.6400000000003
+large_5w,Base-stock rule,Greedy fill,228,2503.6400000000003
+large_5w,Base-stock rule,Greedy fill,229,3698.6400000000012
+large_5w,Base-stock rule,Greedy fill,230,2312.14
+large_5w,Base-stock rule,Greedy fill,231,3648.6400000000012
+large_5w,Base-stock rule,Greedy fill,232,1937.64
+large_5w,Base-stock rule,Greedy fill,233,2361.14
+large_5w,Base-stock rule,Greedy fill,234,2990.6400000000003
+large_5w,Base-stock rule,Greedy fill,235,1993.64
+large_5w,Base-stock rule,Greedy fill,236,1662.14
+large_5w,Base-stock rule,Greedy fill,237,4315.140000000001
+large_5w,Base-stock rule,Greedy fill,238,3011.6400000000003
+large_5w,Base-stock rule,Greedy fill,239,1996.64
+large_5w,Base-stock rule,Greedy fill,240,2618.1400000000003
+large_5w,Base-stock rule,Greedy fill,241,2433.64
+large_5w,Base-stock rule,Greedy fill,242,3615.6400000000012
+large_5w,Base-stock rule,Greedy fill,243,2006.14
+large_5w,Base-stock rule,Greedy fill,244,2739.64
+large_5w,Base-stock rule,Greedy fill,245,3749.6400000000012
+large_5w,Base-stock rule,Greedy fill,246,3507.1400000000012
+large_5w,Base-stock rule,Greedy fill,247,3384.6400000000012
+large_5w,Base-stock rule,Greedy fill,248,2661.64
+large_5w,Base-stock rule,Greedy fill,249,1975.14
+large_5w,Base-stock rule,"Base-stock (s,S)",0,2872.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",1,3146.19
+large_5w,Base-stock rule,"Base-stock (s,S)",2,3182.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",3,1102.6799999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",4,2615.34
+large_5w,Base-stock rule,"Base-stock (s,S)",5,1601.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",6,1794.54
+large_5w,Base-stock rule,"Base-stock (s,S)",7,3427.0400000000004
+large_5w,Base-stock rule,"Base-stock (s,S)",8,2229.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",9,2788.7900000000004
+large_5w,Base-stock rule,"Base-stock (s,S)",10,2442.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",11,1428.1399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",12,1406.1399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",13,3335.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",14,2309.84
+large_5w,Base-stock rule,"Base-stock (s,S)",15,2088.99
+large_5w,Base-stock rule,"Base-stock (s,S)",16,2819.19
+large_5w,Base-stock rule,"Base-stock (s,S)",17,2035.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",18,2866.84
+large_5w,Base-stock rule,"Base-stock (s,S)",19,1124.92
+large_5w,Base-stock rule,"Base-stock (s,S)",20,2767.49
+large_5w,Base-stock rule,"Base-stock (s,S)",21,3436.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",22,3359.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",23,2595.34
+large_5w,Base-stock rule,"Base-stock (s,S)",24,2777.69
+large_5w,Base-stock rule,"Base-stock (s,S)",25,1514.0399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",26,1660.9899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",27,2382.99
+large_5w,Base-stock rule,"Base-stock (s,S)",28,2256.64
+large_5w,Base-stock rule,"Base-stock (s,S)",29,1428.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",30,3562.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",31,3086.84
+large_5w,Base-stock rule,"Base-stock (s,S)",32,3796.84
+large_5w,Base-stock rule,"Base-stock (s,S)",33,3230.040000000001
+large_5w,Base-stock rule,"Base-stock (s,S)",34,2139.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",35,1181.6899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",36,1501.53
+large_5w,Base-stock rule,"Base-stock (s,S)",37,3475.3400000000006
+large_5w,Base-stock rule,"Base-stock (s,S)",38,2570.69
+large_5w,Base-stock rule,"Base-stock (s,S)",39,2542.84
+large_5w,Base-stock rule,"Base-stock (s,S)",40,2113.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",41,2846.84
+large_5w,Base-stock rule,"Base-stock (s,S)",42,2280.29
+large_5w,Base-stock rule,"Base-stock (s,S)",43,3243.84
+large_5w,Base-stock rule,"Base-stock (s,S)",44,1410.29
+large_5w,Base-stock rule,"Base-stock (s,S)",45,1415.74
+large_5w,Base-stock rule,"Base-stock (s,S)",46,3417.0400000000004
+large_5w,Base-stock rule,"Base-stock (s,S)",47,1731.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",48,1709.6399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",49,1872.6399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",50,3146.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",51,917.0
+large_5w,Base-stock rule,"Base-stock (s,S)",52,1364.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",53,1700.2899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",54,2390.49
+large_5w,Base-stock rule,"Base-stock (s,S)",55,1513.1399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",56,2915.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",57,2564.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",58,2037.2899999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",59,2516.84
+large_5w,Base-stock rule,"Base-stock (s,S)",60,3368.1400000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",61,1152.49
+large_5w,Base-stock rule,"Base-stock (s,S)",62,1829.8399999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",63,3685.3400000000006
+large_5w,Base-stock rule,"Base-stock (s,S)",64,1621.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",65,1576.6399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",66,2515.99
+large_5w,Base-stock rule,"Base-stock (s,S)",67,2388.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",68,2935.34
+large_5w,Base-stock rule,"Base-stock (s,S)",69,1578.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",70,2072.99
+large_5w,Base-stock rule,"Base-stock (s,S)",71,2502.14
+large_5w,Base-stock rule,"Base-stock (s,S)",72,3113.84
+large_5w,Base-stock rule,"Base-stock (s,S)",73,2189.64
+large_5w,Base-stock rule,"Base-stock (s,S)",74,2268.34
+large_5w,Base-stock rule,"Base-stock (s,S)",75,4276.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",76,1696.6399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",77,1664.4899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",78,1922.7899999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",79,3765.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",80,2767.69
+large_5w,Base-stock rule,"Base-stock (s,S)",81,1714.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",82,1773.4899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",83,2438.79
+large_5w,Base-stock rule,"Base-stock (s,S)",84,1283.1899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",85,2776.19
+large_5w,Base-stock rule,"Base-stock (s,S)",86,3599.8400000000006
+large_5w,Base-stock rule,"Base-stock (s,S)",87,2498.14
+large_5w,Base-stock rule,"Base-stock (s,S)",88,3235.34
+large_5w,Base-stock rule,"Base-stock (s,S)",89,2229.64
+large_5w,Base-stock rule,"Base-stock (s,S)",90,1371.9899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",91,2345.14
+large_5w,Base-stock rule,"Base-stock (s,S)",92,3292.1400000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",93,1107.9899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",94,2408.99
+large_5w,Base-stock rule,"Base-stock (s,S)",95,1852.79
+large_5w,Base-stock rule,"Base-stock (s,S)",96,3145.3400000000006
+large_5w,Base-stock rule,"Base-stock (s,S)",97,2622.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",98,2872.14
+large_5w,Base-stock rule,"Base-stock (s,S)",99,2660.8900000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",100,2893.8400000000006
+large_5w,Base-stock rule,"Base-stock (s,S)",101,1879.6399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",102,2908.34
+large_5w,Base-stock rule,"Base-stock (s,S)",103,2457.49
+large_5w,Base-stock rule,"Base-stock (s,S)",104,3493.84
+large_5w,Base-stock rule,"Base-stock (s,S)",105,1927.0399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",106,2015.0399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",107,2508.1400000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",108,2793.84
+large_5w,Base-stock rule,"Base-stock (s,S)",109,2356.19
+large_5w,Base-stock rule,"Base-stock (s,S)",110,2666.84
+large_5w,Base-stock rule,"Base-stock (s,S)",111,1164.04
+large_5w,Base-stock rule,"Base-stock (s,S)",112,2395.99
+large_5w,Base-stock rule,"Base-stock (s,S)",113,2488.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",114,1002.4299999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",115,2736.84
+large_5w,Base-stock rule,"Base-stock (s,S)",116,1946.4899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",117,1938.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",118,2419.19
+large_5w,Base-stock rule,"Base-stock (s,S)",119,2485.34
+large_5w,Base-stock rule,"Base-stock (s,S)",120,3734.6900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",121,3089.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",122,1345.2899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",123,2636.84
+large_5w,Base-stock rule,"Base-stock (s,S)",124,1968.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",125,2146.64
+large_5w,Base-stock rule,"Base-stock (s,S)",126,1875.9899999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",127,1746.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",128,1034.79
+large_5w,Base-stock rule,"Base-stock (s,S)",129,2834.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",130,3338.34
+large_5w,Base-stock rule,"Base-stock (s,S)",131,2224.49
+large_5w,Base-stock rule,"Base-stock (s,S)",132,3069.19
+large_5w,Base-stock rule,"Base-stock (s,S)",133,2533.64
+large_5w,Base-stock rule,"Base-stock (s,S)",134,2358.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",135,1291.06
+large_5w,Base-stock rule,"Base-stock (s,S)",136,2455.1400000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",137,1945.9899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",138,988.4399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",139,1287.2999999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",140,2081.29
+large_5w,Base-stock rule,"Base-stock (s,S)",141,1485.89
+large_5w,Base-stock rule,"Base-stock (s,S)",142,2775.14
+large_5w,Base-stock rule,"Base-stock (s,S)",143,2648.5400000000004
+large_5w,Base-stock rule,"Base-stock (s,S)",144,1456.1899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",145,2458.14
+large_5w,Base-stock rule,"Base-stock (s,S)",146,2566.19
+large_5w,Base-stock rule,"Base-stock (s,S)",147,3565.9900000000007
+large_5w,Base-stock rule,"Base-stock (s,S)",148,1355.4899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",149,1661.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",150,1861.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",151,1965.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",152,2635.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",153,2032.9899999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",154,1415.59
+large_5w,Base-stock rule,"Base-stock (s,S)",155,2856.19
+large_5w,Base-stock rule,"Base-stock (s,S)",156,1821.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",157,3704.4900000000007
+large_5w,Base-stock rule,"Base-stock (s,S)",158,2406.64
+large_5w,Base-stock rule,"Base-stock (s,S)",159,1701.8899999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",160,1658.99
+large_5w,Base-stock rule,"Base-stock (s,S)",161,1473.2399999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",162,1775.3399999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",163,1184.19
+large_5w,Base-stock rule,"Base-stock (s,S)",164,1225.6399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",165,2537.69
+large_5w,Base-stock rule,"Base-stock (s,S)",166,2932.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",167,990.1000000000001
+large_5w,Base-stock rule,"Base-stock (s,S)",168,3065.34
+large_5w,Base-stock rule,"Base-stock (s,S)",169,1637.24
+large_5w,Base-stock rule,"Base-stock (s,S)",170,3165.34
+large_5w,Base-stock rule,"Base-stock (s,S)",171,2137.49
+large_5w,Base-stock rule,"Base-stock (s,S)",172,3836.84
+large_5w,Base-stock rule,"Base-stock (s,S)",173,1875.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",174,2754.69
+large_5w,Base-stock rule,"Base-stock (s,S)",175,1555.05
+large_5w,Base-stock rule,"Base-stock (s,S)",176,1387.8899999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",177,2666.84
+large_5w,Base-stock rule,"Base-stock (s,S)",178,3925.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",179,3585.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",180,2044.2899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",181,2364.49
+large_5w,Base-stock rule,"Base-stock (s,S)",182,2058.14
+large_5w,Base-stock rule,"Base-stock (s,S)",183,3055.34
+large_5w,Base-stock rule,"Base-stock (s,S)",184,2387.69
+large_5w,Base-stock rule,"Base-stock (s,S)",185,1669.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",186,1173.09
+large_5w,Base-stock rule,"Base-stock (s,S)",187,2442.14
+large_5w,Base-stock rule,"Base-stock (s,S)",188,3275.34
+large_5w,Base-stock rule,"Base-stock (s,S)",189,2646.64
+large_5w,Base-stock rule,"Base-stock (s,S)",190,2187.79
+large_5w,Base-stock rule,"Base-stock (s,S)",191,2296.64
+large_5w,Base-stock rule,"Base-stock (s,S)",192,2642.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",193,2312.14
+large_5w,Base-stock rule,"Base-stock (s,S)",194,3564.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",195,2825.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",196,2086.6399999999994
+large_5w,Base-stock rule,"Base-stock (s,S)",197,2484.29
+large_5w,Base-stock rule,"Base-stock (s,S)",198,2984.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",199,2293.29
+large_5w,Base-stock rule,"Base-stock (s,S)",200,3564.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",201,2464.69
+large_5w,Base-stock rule,"Base-stock (s,S)",202,1826.4399999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",203,1738.7899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",204,1939.64
+large_5w,Base-stock rule,"Base-stock (s,S)",205,2209.64
+large_5w,Base-stock rule,"Base-stock (s,S)",206,3667.6900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",207,2754.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",208,1849.6399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",209,2589.19
+large_5w,Base-stock rule,"Base-stock (s,S)",210,4144.6900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",211,3047.69
+large_5w,Base-stock rule,"Base-stock (s,S)",212,2283.64
+large_5w,Base-stock rule,"Base-stock (s,S)",213,1421.04
+large_5w,Base-stock rule,"Base-stock (s,S)",214,1648.7899999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",215,2114.94
+large_5w,Base-stock rule,"Base-stock (s,S)",216,1864.8899999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",217,2582.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",218,2995.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",219,4443.840000000001
+large_5w,Base-stock rule,"Base-stock (s,S)",220,2431.14
+large_5w,Base-stock rule,"Base-stock (s,S)",221,2075.99
+large_5w,Base-stock rule,"Base-stock (s,S)",222,1083.79
+large_5w,Base-stock rule,"Base-stock (s,S)",223,2155.99
+large_5w,Base-stock rule,"Base-stock (s,S)",224,1597.2899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",225,1411.1399999999999
+large_5w,Base-stock rule,"Base-stock (s,S)",226,1174.6899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",227,2035.1399999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",228,2132.64
+large_5w,Base-stock rule,"Base-stock (s,S)",229,3132.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",230,1711.9899999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",231,3096.1900000000005
+large_5w,Base-stock rule,"Base-stock (s,S)",232,1242.9399999999998
+large_5w,Base-stock rule,"Base-stock (s,S)",233,1690.2899999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",234,2575.3399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",235,1656.29
+large_5w,Base-stock rule,"Base-stock (s,S)",236,1027.49
+large_5w,Base-stock rule,"Base-stock (s,S)",237,3887.4900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",238,2446.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",239,1385.84
+large_5w,Base-stock rule,"Base-stock (s,S)",240,2156.8399999999997
+large_5w,Base-stock rule,"Base-stock (s,S)",241,1774.29
+large_5w,Base-stock rule,"Base-stock (s,S)",242,3072.1400000000003
+large_5w,Base-stock rule,"Base-stock (s,S)",243,1450.29
+large_5w,Base-stock rule,"Base-stock (s,S)",244,2288.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",245,3252.9900000000002
+large_5w,Base-stock rule,"Base-stock (s,S)",246,2966.19
+large_5w,Base-stock rule,"Base-stock (s,S)",247,2840.2899999999995
+large_5w,Base-stock rule,"Base-stock (s,S)",248,2178.1899999999996
+large_5w,Base-stock rule,"Base-stock (s,S)",249,1374.1399999999999
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),0,2910.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),1,3136.8400000000006
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),2,3175.340000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),3,1000.1900000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),4,2595.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),5,1594.54
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),6,1724.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),7,3404.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),8,2174.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),9,2724.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),10,2470.6899999999996
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),11,1444.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),12,1380.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),13,3327.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),14,2290.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),15,2070.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),16,2786.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),17,2040.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),18,2845.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),19,1036.93
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),20,2736.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),21,3414.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),22,3337.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),23,2598.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),24,2744.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),25,1485.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),26,1622.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),27,2386.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),28,2215.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),29,1412.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),30,3565.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),31,3065.990000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),32,3775.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),33,3184.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),34,2097.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),35,1196.3600000000004
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),36,1246.39
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),37,3454.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),38,2548.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),39,2511.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),40,2115.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),41,2825.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),42,2240.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),43,3245.1400000000012
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),44,1383.0400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),45,1394.0400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),46,3395.340000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),47,1702.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),48,1681.54
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),49,1818.14
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),50,3136.8400000000006
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),51,850.9500000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),52,1341.1900000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),53,1647.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),54,2373.04
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),55,1476.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),56,2933.0400000000004
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),57,2591.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),58,1996.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),59,2496.8400000000006
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),60,3325.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),61,1140.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),62,1799.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),63,3675.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),64,1612.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),65,1593.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),66,2495.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),67,2366.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),68,2913.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),69,1542.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),70,2099.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),71,2505.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),72,3104.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),73,2147.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),74,2247.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),75,4265.990000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),76,1724.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),77,1668.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),78,1962.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),79,3745.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),80,2758.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),81,1705.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),82,1731.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),83,2385.14
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),84,1271.88
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),85,2765.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),86,3555.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),87,2444.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),88,3238.340000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),89,2199.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),90,1343.0400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),91,2328.5399999999995
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),92,3284.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),93,1095.74
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),94,2412.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),95,1857.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),96,3124.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),97,2625.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),98,2875.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),99,2626.8400000000006
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),100,2931.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),101,1826.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),102,2886.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),103,2425.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),104,3484.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),105,1680.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),106,2019.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),107,2523.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),108,2796.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),109,2357.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),110,2634.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),111,1130.74
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),112,2399.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),113,2478.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),114,823.59
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),115,2751.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),116,1892.8400000000004
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),117,1898.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),118,2387.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),119,2465.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),120,3747.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),121,3067.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),122,1328.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),123,2661.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),124,1952.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),125,2151.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),126,1880.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),127,1750.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),128,1029.6900000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),129,2848.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),130,3317.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),131,2217.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),132,3035.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),133,2525.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),134,2337.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),135,1248.6399999999999
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),136,2435.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),137,1975.3899999999999
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),138,1007.1900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),139,1254.7400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),140,2109.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),141,1446.0400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),142,2766.6400000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),143,2637.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),144,1410.5400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),145,2427.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),146,2555.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),147,3557.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),148,1368.5000000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),149,1598.54
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),150,1921.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),151,1946.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),152,2615.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),153,2025.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),154,1358.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),155,2845.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),156,1834.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),157,3707.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),158,2387.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),159,1723.54
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),160,1651.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),161,1452.89
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),162,1779.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),163,1168.1900000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),164,1193.5400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),165,2515.99
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),166,2935.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),167,941.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),168,3044.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),169,1611.1900000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),170,3144.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),171,2118.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),172,3815.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),173,1881.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),174,2767.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),175,1470.3899999999999
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),176,1315.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),177,2657.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),178,3917.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),179,3577.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),180,2025.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),181,2366.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),182,2051.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),183,3046.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),184,2366.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),185,1640.04
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),186,1105.89
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),187,2447.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),188,3289.8400000000006
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),189,2604.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),190,2089.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),191,2288.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),192,2634.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),193,2303.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),194,3567.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),195,2816.6400000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),196,2078.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),197,2465.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),198,2986.64
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),199,2253.6899999999996
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),200,3544.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),201,2466.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),202,1808.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),203,1720.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),204,1897.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),205,2155.14
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),206,3645.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),207,2747.69
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),208,1876.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),209,2556.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),210,4158.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),211,3013.6400000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),212,2265.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),213,1366.5400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),214,1655.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),215,2099.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),216,1804.3400000000004
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),217,2598.3399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),218,3010.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),219,4434.490000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),220,2400.49
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),221,2091.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),222,1060.89
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),223,2159.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),224,1579.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),225,1451.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),226,1144.0400000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),227,2016.8400000000004
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),228,2091.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),229,3135.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),230,1681.3400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),231,3073.640000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),232,1228.89
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),233,1672.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),234,2566.84
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),235,1651.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),236,960.8900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),237,3855.1400000000003
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),238,2449.8399999999997
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),239,1376.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),240,2181.9900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),241,1836.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),242,3064.4900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),243,1455.8400000000001
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),244,2282.19
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),245,3255.9900000000007
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),246,2944.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),247,2765.34
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),248,2087.4900000000002
+large_5w,Base-stock rule,Two-stage MILP (DRLBD module),249,1379.69
+large_5w,Base-stock rule,Exact one-step DP,0,2911.3400000000006
+large_5w,Base-stock rule,Exact one-step DP,1,3148.3400000000006
+large_5w,Base-stock rule,Exact one-step DP,2,3175.340000000001
+large_5w,Base-stock rule,Exact one-step DP,3,943.3400000000003
+large_5w,Base-stock rule,Exact one-step DP,4,2605.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,5,1569.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,6,1711.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,7,3404.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,8,2209.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,9,2724.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,10,2468.99
+large_5w,Base-stock rule,Exact one-step DP,11,1467.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,12,1347.5400000000002
+large_5w,Base-stock rule,Exact one-step DP,13,3315.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,14,2289.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,15,2069.84
+large_5w,Base-stock rule,Exact one-step DP,16,2786.84
+large_5w,Base-stock rule,Exact one-step DP,17,2005.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,18,2845.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,19,998.3400000000003
+large_5w,Base-stock rule,Exact one-step DP,20,2736.84
+large_5w,Base-stock rule,Exact one-step DP,21,3437.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,22,3325.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,23,2586.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,24,2745.34
+large_5w,Base-stock rule,Exact one-step DP,25,1511.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,26,1633.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,27,2409.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,28,2226.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,29,1435.19
+large_5w,Base-stock rule,Exact one-step DP,30,3565.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,31,3088.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,32,3764.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,33,3184.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,34,2087.04
+large_5w,Base-stock rule,Exact one-step DP,35,1201.89
+large_5w,Base-stock rule,Exact one-step DP,36,1235.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,37,3454.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,38,2548.99
+large_5w,Base-stock rule,Exact one-step DP,39,2523.69
+large_5w,Base-stock rule,Exact one-step DP,40,2115.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,41,2848.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,42,2238.99
+large_5w,Base-stock rule,Exact one-step DP,43,3234.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,44,1394.54
+large_5w,Base-stock rule,Exact one-step DP,45,1360.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,46,3405.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,47,1725.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,48,1692.19
+large_5w,Base-stock rule,Exact one-step DP,49,1808.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,50,3124.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,51,838.3500000000001
+large_5w,Base-stock rule,Exact one-step DP,52,1350.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,53,1682.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,54,2360.69
+large_5w,Base-stock rule,Exact one-step DP,55,1487.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,56,2941.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,57,2568.3399999999997
+large_5w,Base-stock rule,Exact one-step DP,58,1995.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,59,2495.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,60,3314.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,61,1153.19
+large_5w,Base-stock rule,Exact one-step DP,62,1787.69
+large_5w,Base-stock rule,Exact one-step DP,63,3675.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,64,1589.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,65,1581.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,66,2485.34
+large_5w,Base-stock rule,Exact one-step DP,67,2355.99
+large_5w,Base-stock rule,Exact one-step DP,68,2914.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,69,1530.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,70,2099.84
+large_5w,Base-stock rule,Exact one-step DP,71,2505.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,72,3104.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,73,2135.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,74,2235.99
+large_5w,Base-stock rule,Exact one-step DP,75,4265.990000000001
+large_5w,Base-stock rule,Exact one-step DP,76,1701.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,77,1667.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,78,1940.69
+large_5w,Base-stock rule,Exact one-step DP,79,3745.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,80,2757.49
+large_5w,Base-stock rule,Exact one-step DP,81,1717.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,82,1719.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,83,2374.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,84,1256.54
+large_5w,Base-stock rule,Exact one-step DP,85,2766.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,86,3555.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,87,2455.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,88,3238.340000000001
+large_5w,Base-stock rule,Exact one-step DP,89,2210.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,90,1353.6900000000003
+large_5w,Base-stock rule,Exact one-step DP,91,2325.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,92,3284.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,93,1050.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,94,2401.34
+large_5w,Base-stock rule,Exact one-step DP,95,1845.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,96,3124.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,97,2625.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,98,2876.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,99,2649.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,100,2895.99
+large_5w,Base-stock rule,Exact one-step DP,101,1848.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,102,2887.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,103,2414.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,104,3484.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,105,1680.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,106,2019.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,107,2477.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,108,2784.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,109,2346.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,110,2634.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,111,1129.0400000000002
+large_5w,Base-stock rule,Exact one-step DP,112,2399.8400000000006
+large_5w,Base-stock rule,Exact one-step DP,113,2501.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,114,840.5400000000002
+large_5w,Base-stock rule,Exact one-step DP,115,2740.69
+large_5w,Base-stock rule,Exact one-step DP,116,1915.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,117,1909.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,118,2385.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,119,2476.84
+large_5w,Base-stock rule,Exact one-step DP,120,3735.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,121,3055.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,122,1340.1900000000003
+large_5w,Base-stock rule,Exact one-step DP,123,2651.34
+large_5w,Base-stock rule,Exact one-step DP,124,1938.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,125,2150.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,126,1902.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,127,1760.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,128,1052.6900000000003
+large_5w,Base-stock rule,Exact one-step DP,129,2815.34
+large_5w,Base-stock rule,Exact one-step DP,130,3305.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,131,2238.99
+large_5w,Base-stock rule,Exact one-step DP,132,3035.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,133,2525.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,134,2314.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,135,1215.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,136,2435.99
+large_5w,Base-stock rule,Exact one-step DP,137,1949.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,138,1008.0400000000002
+large_5w,Base-stock rule,Exact one-step DP,139,1256.1900000000003
+large_5w,Base-stock rule,Exact one-step DP,140,2098.34
+large_5w,Base-stock rule,Exact one-step DP,141,1445.1900000000003
+large_5w,Base-stock rule,Exact one-step DP,142,2755.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,143,2649.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,144,1408.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,145,2417.69
+large_5w,Base-stock rule,Exact one-step DP,146,2544.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,147,3568.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,148,1360.1900000000003
+large_5w,Base-stock rule,Exact one-step DP,149,1608.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,150,1910.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,151,1946.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,152,2604.49
+large_5w,Base-stock rule,Exact one-step DP,153,2025.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,154,1381.19
+large_5w,Base-stock rule,Exact one-step DP,155,2835.3399999999997
+large_5w,Base-stock rule,Exact one-step DP,156,1847.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,157,3707.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,158,2387.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,159,1699.69
+large_5w,Base-stock rule,Exact one-step DP,160,1676.0400000000002
+large_5w,Base-stock rule,Exact one-step DP,161,1428.19
+large_5w,Base-stock rule,Exact one-step DP,162,1777.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,163,1192.0400000000002
+large_5w,Base-stock rule,Exact one-step DP,164,1182.89
+large_5w,Base-stock rule,Exact one-step DP,165,2527.49
+large_5w,Base-stock rule,Exact one-step DP,166,2935.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,167,929.8500000000003
+large_5w,Base-stock rule,Exact one-step DP,168,3055.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,169,1610.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,170,3144.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,171,2106.84
+large_5w,Base-stock rule,Exact one-step DP,172,3815.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,173,1903.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,174,2756.84
+large_5w,Base-stock rule,Exact one-step DP,175,1484.19
+large_5w,Base-stock rule,Exact one-step DP,176,1303.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,177,2645.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,178,3905.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,179,3565.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,180,2025.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,181,2378.99
+large_5w,Base-stock rule,Exact one-step DP,182,2062.84
+large_5w,Base-stock rule,Exact one-step DP,183,3046.84
+large_5w,Base-stock rule,Exact one-step DP,184,2355.3399999999997
+large_5w,Base-stock rule,Exact one-step DP,185,1625.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,186,1115.69
+large_5w,Base-stock rule,Exact one-step DP,187,2447.69
+large_5w,Base-stock rule,Exact one-step DP,188,3278.3400000000006
+large_5w,Base-stock rule,Exact one-step DP,189,2604.49
+large_5w,Base-stock rule,Exact one-step DP,190,2100.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,191,2277.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,192,2646.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,193,2315.99
+large_5w,Base-stock rule,Exact one-step DP,194,3555.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,195,2794.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,196,2067.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,197,2465.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,198,2964.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,199,2230.69
+large_5w,Base-stock rule,Exact one-step DP,200,3544.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,201,2455.3399999999997
+large_5w,Base-stock rule,Exact one-step DP,202,1808.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,203,1743.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,204,1908.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,205,2155.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,206,3645.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,207,2734.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,208,1888.8400000000004
+large_5w,Base-stock rule,Exact one-step DP,209,2556.8399999999997
+large_5w,Base-stock rule,Exact one-step DP,210,4145.990000000001
+large_5w,Base-stock rule,Exact one-step DP,211,3026.84
+large_5w,Base-stock rule,Exact one-step DP,212,2276.84
+large_5w,Base-stock rule,Exact one-step DP,213,1363.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,214,1619.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,215,2109.84
+large_5w,Base-stock rule,Exact one-step DP,216,1814.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,217,2608.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,218,2987.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,219,4446.840000000001
+large_5w,Base-stock rule,Exact one-step DP,220,2400.49
+large_5w,Base-stock rule,Exact one-step DP,221,2080.69
+large_5w,Base-stock rule,Exact one-step DP,222,1051.69
+large_5w,Base-stock rule,Exact one-step DP,223,2148.34
+large_5w,Base-stock rule,Exact one-step DP,224,1579.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,225,1393.69
+large_5w,Base-stock rule,Exact one-step DP,226,1119.3400000000001
+large_5w,Base-stock rule,Exact one-step DP,227,2027.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,228,2068.34
+large_5w,Base-stock rule,Exact one-step DP,229,3124.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,230,1682.19
+large_5w,Base-stock rule,Exact one-step DP,231,3085.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,232,1192.69
+large_5w,Base-stock rule,Exact one-step DP,233,1683.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,234,2565.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,235,1684.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,236,972.3500000000001
+large_5w,Base-stock rule,Exact one-step DP,237,3855.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,238,2437.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,239,1341.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,240,2170.4900000000002
+large_5w,Base-stock rule,Exact one-step DP,241,1824.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,242,3064.4900000000007
+large_5w,Base-stock rule,Exact one-step DP,243,1455.8400000000001
+large_5w,Base-stock rule,Exact one-step DP,244,2291.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,245,3255.9900000000007
+large_5w,Base-stock rule,Exact one-step DP,246,2955.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,247,2787.49
+large_5w,Base-stock rule,Exact one-step DP,248,2075.9900000000002
+large_5w,Base-stock rule,Exact one-step DP,249,1346.0400000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",0,2953.49
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",1,3201.9899999999993
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",2,3422.7900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",3,1406.9399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",4,2783.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",5,1781.9399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",6,2016.7899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",7,3605.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",8,2412.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",9,2880.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",10,2625.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",11,1875.7899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",12,1709.1399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",13,3333.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",14,2446.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",15,2203.99
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",16,2953.7900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",17,2263.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",18,3026.1400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",19,1414.8899999999999
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",20,2764.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",21,3519.690000000001
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",22,3377.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",23,2753.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",24,2867.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",25,1861.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",26,1892.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",27,2505.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",28,2657.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",29,1657.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",30,3629.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",31,3152.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",32,3860.7400000000007
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",33,3215.1400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",34,2345.99
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",35,1561.7899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",36,1526.39
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",37,3475.34
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",38,2612.439999999999
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",39,2711.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",40,2259.2999999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",41,2856.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",42,2427.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",43,3276.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",44,1649.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",45,1631.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",46,3550.1900000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",47,1994.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",48,1881.2899999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",49,2054.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",50,3178.1400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",51,1432.2899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",52,1768.39
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",53,1862.1399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",54,2469.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",55,1789.7399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",56,3039.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",57,2654.9999999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",58,2330.55
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",59,2675.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",60,3443.54
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",61,1583.7899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",62,1985.9499999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",63,3751.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",64,1743.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",65,1952.1
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",66,2572.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",67,2536.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",68,3114.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",69,1924.7399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",70,2395.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",71,2580.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",72,3158.1400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",73,2440.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",74,2414.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",75,4273.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",76,1868.2899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",77,2074.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",78,2201.34
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",79,3752.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",80,2900.5900000000006
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",81,1977.7899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",82,1965.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",83,2531.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",84,1673.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",85,2943.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",86,3596.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",87,2577.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",88,3346.3400000000006
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",89,2467.7400000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",90,1750.6399999999999
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",91,2514.2400000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",92,3304.4900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",93,1402.9899999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",94,2649.6399999999994
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",95,2127.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",96,3153.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",97,2725.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",98,2998.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",99,3010.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",100,2992.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",101,2225.49
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",102,2962.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",103,2626.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",104,3503.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",105,1952.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",106,2288.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",107,2573.74
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",108,2917.7900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",109,2454.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",110,2776.7400000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",111,1630.34
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",112,2602.9900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",113,2670.6400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",114,1157.4
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",115,2805.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",116,2105.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",117,2122.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",118,2587.4399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",119,2519.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",120,3819.8900000000012
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",121,3109.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",122,1735.4399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",123,2634.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",124,2106.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",125,2512.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",126,2135.39
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",127,2074.39
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",128,1516.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",129,2957.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",130,3359.6400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",131,2382.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",132,3079.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",133,2761.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",134,2413.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",135,1517.7399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",136,2534.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",137,2138.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",138,1459.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",139,1618.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",140,2299.79
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",141,1740.3399999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",142,2852.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",143,2770.7900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",144,1781.9399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",145,2585.49
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",146,2667.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",147,3588.9900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",148,1470.4899999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",149,2051.2899999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",150,2065.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",151,2148.2899999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",152,2690.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",153,2238.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",154,1719.7899999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",155,3004.84
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",156,2265.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",157,3713.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",158,2590.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",159,2163.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",160,1985.6899999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",161,1799.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",162,1990.4399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",163,1654.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",164,1495.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",165,2727.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",166,3044.5900000000006
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",167,1236.54
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",168,3282.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",169,2028.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",170,3287.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",171,2341.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",172,3903.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",173,2115.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",174,2792.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",175,1732.4899999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",176,1768.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",177,2789.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",178,3945.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",179,3629.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",180,2194.6399999999994
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",181,2490.9900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",182,2233.1899999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",183,3201.69
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",184,2535.4900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",185,1852.1399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",186,1535.6399999999999
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",187,2717.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",188,3376.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",189,2667.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",190,2347.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",191,2661.4900000000007
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",192,2871.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",193,2516.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",194,3630.0900000000006
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",195,3009.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",196,2374.1399999999994
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",197,2531.99
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",198,3073.0900000000006
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",199,2455.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",200,3630.940000000001
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",201,2522.19
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",202,2173.14
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",203,2002.4399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",204,2157.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",205,2244.9900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",206,3686.4400000000005
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",207,2831.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",208,2169.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",209,2747.6400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",210,4217.54
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",211,3090.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",212,2442.94
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",213,1590.1399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",214,2164.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",215,2382.8399999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",216,2023.09
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",217,2722.69
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",218,3097.7900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",219,4600.59
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",220,2689.69
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",221,2268.9399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",222,1549.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",223,2417.3
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",224,1976.7899999999995
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",225,1729.74
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",226,1433.2399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",227,2077.74
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",228,2349.44
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",229,3143.6400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",230,1939.4399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",231,3150.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",232,1574.7399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",233,1837.24
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",234,2814.2900000000004
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",235,1956.1399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",236,1218.74
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",237,3975.4900000000007
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",238,2693.89
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",239,1656.7399999999998
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",240,2327.64
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",241,2093.74
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",242,3102.390000000001
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",243,2071.29
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",244,2435.0899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",245,3386.1400000000003
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",246,3018.5899999999997
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",247,2899.4900000000002
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",248,2392.4399999999996
+large_5w,Base-stock rule,"CNN-MPC (selected, N=200)",249,1662.4899999999998

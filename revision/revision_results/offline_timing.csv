@@ -1,0 +1,2 @@
+setting,datagen_s,train_onestep_s,train_ctg_s,round_s,rows
+small_bernoulli,15.197504086999288,24.56002739700034,14.267985925000175,59.05343410640143,175000

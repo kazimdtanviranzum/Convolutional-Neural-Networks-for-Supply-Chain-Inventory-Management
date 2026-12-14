@@ -1,0 +1,6 @@
+setting,N,val_cost
+small_bernoulli,25,264.4918333333333
+small_bernoulli,50,217.7848333333333
+small_bernoulli,100,196.34516666666667
+small_bernoulli,200,168.37133333333335
+small_bernoulli,500,165.3601666666667

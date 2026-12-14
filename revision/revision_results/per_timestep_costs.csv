@@ -1,0 +1,889 @@
+setting,policy,t,mean_cost
+small_bernoulli,Random,0,76.26716
+small_bernoulli,Random,1,200.55164000000002
+small_bernoulli,Random,2,280.55596
+small_bernoulli,Random,3,263.02576
+small_bernoulli,Random,4,208.3022
+small_bernoulli,Random,5,226.73239999999998
+small_bernoulli,Random,6,340.19144
+small_bernoulli,Static sQ (fixed),0,22.772
+small_bernoulli,Static sQ (fixed),1,39.699999999999996
+small_bernoulli,Static sQ (fixed),2,49.92
+small_bernoulli,Static sQ (fixed),3,26.003999999999998
+small_bernoulli,Static sQ (fixed),4,36.1592
+small_bernoulli,Static sQ (fixed),5,10.186
+small_bernoulli,Static sQ (fixed),6,57.42024
+small_bernoulli,Tuned sQ (DE),0,23.702
+small_bernoulli,Tuned sQ (DE),1,25.074
+small_bernoulli,Tuned sQ (DE),2,26.646
+small_bernoulli,Tuned sQ (DE),3,29.634
+small_bernoulli,Tuned sQ (DE),4,17.56252
+small_bernoulli,Tuned sQ (DE),5,8.203719999999999
+small_bernoulli,Tuned sQ (DE),6,36.460440000000006
+small_bernoulli,"Base-stock (s,S)",0,23.702
+small_bernoulli,"Base-stock (s,S)",1,25.074
+small_bernoulli,"Base-stock (s,S)",2,26.646
+small_bernoulli,"Base-stock (s,S)",3,29.634
+small_bernoulli,"Base-stock (s,S)",4,31.73956
+small_bernoulli,"Base-stock (s,S)",5,10.02464
+small_bernoulli,"Base-stock (s,S)",6,14.24976
+small_bernoulli,DataDrivenSQ,0,23.702
+small_bernoulli,DataDrivenSQ,1,25.074
+small_bernoulli,DataDrivenSQ,2,26.646
+small_bernoulli,DataDrivenSQ,3,29.634
+small_bernoulli,DataDrivenSQ,4,8.968
+small_bernoulli,DataDrivenSQ,5,19.5066
+small_bernoulli,DataDrivenSQ,6,20.86292
+small_bernoulli,Seasonal heuristic,0,22.772
+small_bernoulli,Seasonal heuristic,1,73.08
+small_bernoulli,Seasonal heuristic,2,192.46
+small_bernoulli,Seasonal heuristic,3,206.78
+small_bernoulli,Seasonal heuristic,4,70.0
+small_bernoulli,Seasonal heuristic,5,29.968
+small_bernoulli,Seasonal heuristic,6,104.44
+small_bernoulli,PPO production,0,29.246
+small_bernoulli,PPO production,1,25.118
+small_bernoulli,PPO production,2,43.7088
+small_bernoulli,PPO production,3,29.634
+small_bernoulli,PPO production,4,37.55488
+small_bernoulli,PPO production,5,18.67848
+small_bernoulli,PPO production,6,10.7306
+small_bernoulli,DRLBD,0,19.512
+small_bernoulli,DRLBD,1,98.25
+small_bernoulli,DRLBD,2,108.95
+small_bernoulli,DRLBD,3,23.80812
+small_bernoulli,DRLBD,4,13.953959999999999
+small_bernoulli,DRLBD,5,10.70608
+small_bernoulli,DRLBD,6,60.1682
+small_bernoulli,CNN-SSC one-step (N=200),0,23.0646
+small_bernoulli,CNN-SSC one-step (N=200),1,27.5272
+small_bernoulli,CNN-SSC one-step (N=200),2,38.1976
+small_bernoulli,CNN-SSC one-step (N=200),3,25.8918
+small_bernoulli,CNN-SSC one-step (N=200),4,14.7712
+small_bernoulli,CNN-SSC one-step (N=200),5,20.258920000000003
+small_bernoulli,CNN-SSC one-step (N=200),6,21.73156
+small_bernoulli,CNN-SSC one-step (N=500),0,23.0076
+small_bernoulli,CNN-SSC one-step (N=500),1,26.140399999999996
+small_bernoulli,CNN-SSC one-step (N=500),2,38.040800000000004
+small_bernoulli,CNN-SSC one-step (N=500),3,25.507759999999998
+small_bernoulli,CNN-SSC one-step (N=500),4,14.56568
+small_bernoulli,CNN-SSC one-step (N=500),5,20.175159999999998
+small_bernoulli,CNN-SSC one-step (N=500),6,22.197400000000002
+small_bernoulli,CNN-MPC H=1 (N=200),0,23.0646
+small_bernoulli,CNN-MPC H=1 (N=200),1,27.5272
+small_bernoulli,CNN-MPC H=1 (N=200),2,38.1976
+small_bernoulli,CNN-MPC H=1 (N=200),3,25.8918
+small_bernoulli,CNN-MPC H=1 (N=200),4,14.7712
+small_bernoulli,CNN-MPC H=1 (N=200),5,20.258920000000003
+small_bernoulli,CNN-MPC H=1 (N=200),6,21.73156
+small_bernoulli,CNN-MPC H=1 (N=500),0,23.0076
+small_bernoulli,CNN-MPC H=1 (N=500),1,26.140399999999996
+small_bernoulli,CNN-MPC H=1 (N=500),2,38.040800000000004
+small_bernoulli,CNN-MPC H=1 (N=500),3,25.507759999999998
+small_bernoulli,CNN-MPC H=1 (N=500),4,14.56568
+small_bernoulli,CNN-MPC H=1 (N=500),5,20.175159999999998
+small_bernoulli,CNN-MPC H=1 (N=500),6,22.197400000000002
+small_custom,Random,0,111.59116
+small_custom,Random,1,279.67724
+small_custom,Random,2,400.18944
+small_custom,Random,3,422.94764000000004
+small_custom,Random,4,405.92484
+small_custom,Random,5,465.72032
+small_custom,Random,6,623.48376
+small_custom,Static sQ (fixed),0,50.264
+small_custom,Static sQ (fixed),1,119.22
+small_custom,Static sQ (fixed),2,169.92
+small_custom,Static sQ (fixed),3,128.07999999999998
+small_custom,Static sQ (fixed),4,73.61108
+small_custom,Static sQ (fixed),5,70.23416
+small_custom,Static sQ (fixed),6,162.74604000000002
+small_custom,Tuned sQ (DE),0,46.31
+small_custom,Tuned sQ (DE),1,102.08840000000001
+small_custom,Tuned sQ (DE),2,142.158
+small_custom,Tuned sQ (DE),3,98.138
+small_custom,Tuned sQ (DE),4,51.91804
+small_custom,Tuned sQ (DE),5,41.595800000000004
+small_custom,Tuned sQ (DE),6,90.8404
+small_custom,"Base-stock (s,S)",0,46.31
+small_custom,"Base-stock (s,S)",1,102.08840000000001
+small_custom,"Base-stock (s,S)",2,142.158
+small_custom,"Base-stock (s,S)",3,98.138
+small_custom,"Base-stock (s,S)",4,51.78604
+small_custom,"Base-stock (s,S)",5,40.29164
+small_custom,"Base-stock (s,S)",6,90.45364
+small_custom,DataDrivenSQ,0,46.31
+small_custom,DataDrivenSQ,1,102.08840000000001
+small_custom,DataDrivenSQ,2,142.158
+small_custom,DataDrivenSQ,3,98.138
+small_custom,DataDrivenSQ,4,49.9438
+small_custom,DataDrivenSQ,5,44.40088
+small_custom,DataDrivenSQ,6,93.17536
+small_custom,Seasonal heuristic,0,50.264
+small_custom,Seasonal heuristic,1,152.6
+small_custom,Seasonal heuristic,2,312.46
+small_custom,Seasonal heuristic,3,367.42
+small_custom,Seasonal heuristic,4,271.28
+small_custom,Seasonal heuristic,5,265.244
+small_custom,Seasonal heuristic,6,389.4
+small_custom,PPO production,0,47.63
+small_custom,PPO production,1,105.87
+small_custom,PPO production,2,140.5208
+small_custom,PPO production,3,114.77
+small_custom,PPO production,4,64.69204
+small_custom,PPO production,5,47.43128
+small_custom,PPO production,6,94.09644
+small_custom,DRLBD,0,44.751599999999996
+small_custom,DRLBD,1,102.76776
+small_custom,DRLBD,2,139.814
+small_custom,DRLBD,3,92.17752
+small_custom,DRLBD,4,42.73008
+small_custom,DRLBD,5,39.4332
+small_custom,DRLBD,6,91.14952000000001
+small_custom,CNN-SSC one-step (N=200),0,44.2732
+small_custom,CNN-SSC one-step (N=200),1,105.1532
+small_custom,CNN-SSC one-step (N=200),2,145.8604
+small_custom,CNN-SSC one-step (N=200),3,108.792
+small_custom,CNN-SSC one-step (N=200),4,54.776559999999996
+small_custom,CNN-SSC one-step (N=200),5,43.59044
+small_custom,CNN-SSC one-step (N=200),6,92.63292
+small_custom,CNN-SSC one-step (N=500),0,44.3712
+small_custom,CNN-SSC one-step (N=500),1,105.9112
+small_custom,CNN-SSC one-step (N=500),2,146.60760000000002
+small_custom,CNN-SSC one-step (N=500),3,110.11280000000001
+small_custom,CNN-SSC one-step (N=500),4,55.68196
+small_custom,CNN-SSC one-step (N=500),5,44.06064
+small_custom,CNN-SSC one-step (N=500),6,92.76164
+small_custom,CNN-MPC H=2 (N=200),0,45.85508
+small_custom,CNN-MPC H=2 (N=200),1,103.96016
+small_custom,CNN-MPC H=2 (N=200),2,143.77944
+small_custom,CNN-MPC H=2 (N=200),3,102.1138
+small_custom,CNN-MPC H=2 (N=200),4,51.22768
+small_custom,CNN-MPC H=2 (N=200),5,42.825160000000004
+small_custom,CNN-MPC H=2 (N=200),6,93.06632
+small_custom,CNN-MPC H=2 (N=500),0,45.192840000000004
+small_custom,CNN-MPC H=2 (N=500),1,103.30560000000001
+small_custom,CNN-MPC H=2 (N=500),2,142.6954
+small_custom,CNN-MPC H=2 (N=500),3,100.38836
+small_custom,CNN-MPC H=2 (N=500),4,51.49536
+small_custom,CNN-MPC H=2 (N=500),5,42.5736
+small_custom,CNN-MPC H=2 (N=500),6,93.12944
+large_5w,Random,0,130.6112
+large_5w,Random,1,274.5274
+large_5w,Random,2,421.44356
+large_5w,Random,3,520.68976
+large_5w,Random,4,518.61432
+large_5w,Random,5,514.47532
+large_5w,Random,6,568.6252
+large_5w,Random,7,717.0664
+large_5w,Random,8,865.8812399999999
+large_5w,Random,9,965.97096
+large_5w,Random,10,965.7254
+large_5w,Random,11,965.20428
+large_5w,Static sQ (fixed),0,67.45
+large_5w,Static sQ (fixed),1,136.778
+large_5w,Static sQ (fixed),2,218.12
+large_5w,Static sQ (fixed),3,252.936
+large_5w,Static sQ (fixed),4,200.29
+large_5w,Static sQ (fixed),5,154.92844
+large_5w,Static sQ (fixed),6,135.54568
+large_5w,Static sQ (fixed),7,192.6
+large_5w,Static sQ (fixed),8,273.87288
+large_5w,Static sQ (fixed),9,311.386
+large_5w,Static sQ (fixed),10,254.834
+large_5w,Static sQ (fixed),11,206.38663999999997
+large_5w,Tuned sQ (DE),0,67.45
+large_5w,Tuned sQ (DE),1,140.7926
+large_5w,Tuned sQ (DE),2,218.1438
+large_5w,Tuned sQ (DE),3,252.476
+large_5w,Tuned sQ (DE),4,197.116
+large_5w,Tuned sQ (DE),5,145.59224
+large_5w,Tuned sQ (DE),6,130.39252
+large_5w,Tuned sQ (DE),7,193.53251999999998
+large_5w,Tuned sQ (DE),8,275.89347999999995
+large_5w,Tuned sQ (DE),9,312.45128
+large_5w,Tuned sQ (DE),10,251.9786
+large_5w,Tuned sQ (DE),11,200.12816
+large_5w,"Base-stock (s,S)",0,67.45
+large_5w,"Base-stock (s,S)",1,136.2762
+large_5w,"Base-stock (s,S)",2,217.99079999999998
+large_5w,"Base-stock (s,S)",3,252.1898
+large_5w,"Base-stock (s,S)",4,188.3266
+large_5w,"Base-stock (s,S)",5,132.09619999999998
+large_5w,"Base-stock (s,S)",6,120.69876
+large_5w,"Base-stock (s,S)",7,191.85852
+large_5w,"Base-stock (s,S)",8,274.84576
+large_5w,"Base-stock (s,S)",9,311.0
+large_5w,"Base-stock (s,S)",10,243.8578
+large_5w,"Base-stock (s,S)",11,185.746
+large_5w,DataDrivenSQ,0,67.45
+large_5w,DataDrivenSQ,1,136.778
+large_5w,DataDrivenSQ,2,218.12
+large_5w,DataDrivenSQ,3,252.936
+large_5w,DataDrivenSQ,4,200.29
+large_5w,DataDrivenSQ,5,154.92844
+large_5w,DataDrivenSQ,6,140.36860000000001
+large_5w,DataDrivenSQ,7,194.54575999999997
+large_5w,DataDrivenSQ,8,274.14
+large_5w,DataDrivenSQ,9,311.8
+large_5w,DataDrivenSQ,10,257.318
+large_5w,DataDrivenSQ,11,208.34168
+large_5w,Seasonal heuristic,0,83.2
+large_5w,Seasonal heuristic,1,147.42
+large_5w,Seasonal heuristic,2,298.3
+large_5w,Seasonal heuristic,3,451.93
+large_5w,Seasonal heuristic,4,519.47
+large_5w,Seasonal heuristic,5,492.67
+large_5w,Seasonal heuristic,6,466.78
+large_5w,Seasonal heuristic,7,574.48
+large_5w,Seasonal heuristic,8,730.86
+large_5w,Seasonal heuristic,9,889.69
+large_5w,Seasonal heuristic,10,953.83
+large_5w,Seasonal heuristic,11,928.35
+large_5w,PPO production,0,117.89
+large_5w,PPO production,1,146.324
+large_5w,PPO production,2,236.866
+large_5w,PPO production,3,273.844
+large_5w,PPO production,4,257.584
+large_5w,PPO production,5,212.736
+large_5w,PPO production,6,181.87808
+large_5w,PPO production,7,211.44264
+large_5w,PPO production,8,289.12128
+large_5w,PPO production,9,334.87
+large_5w,PPO production,10,313.508
+large_5w,PPO production,11,268.968
+large_5w,DRLBD,0,68.643
+large_5w,DRLBD,1,135.85979999999998
+large_5w,DRLBD,2,217.408
+large_5w,DRLBD,3,251.35
+large_5w,DRLBD,4,187.0472
+large_5w,DRLBD,5,125.16008000000001
+large_5w,DRLBD,6,117.17132000000001
+large_5w,DRLBD,7,187.9318
+large_5w,DRLBD,8,272.9748000000001
+large_5w,DRLBD,9,309.248
+large_5w,DRLBD,10,242.4008
+large_5w,DRLBD,11,180.58756
+large_5w,CNN-SSC one-step (N=200),0,87.5322
+large_5w,CNN-SSC one-step (N=200),1,155.1224
+large_5w,CNN-SSC one-step (N=200),2,228.4688
+large_5w,CNN-SSC one-step (N=200),3,263.7294
+large_5w,CNN-SSC one-step (N=200),4,219.60784
+large_5w,CNN-SSC one-step (N=200),5,179.68295999999998
+large_5w,CNN-SSC one-step (N=200),6,165.54604
+large_5w,CNN-SSC one-step (N=200),7,211.57835999999998
+large_5w,CNN-SSC one-step (N=200),8,287.96524
+large_5w,CNN-SSC one-step (N=200),9,325.78728
+large_5w,CNN-SSC one-step (N=200),10,279.87972
+large_5w,CNN-SSC one-step (N=200),11,238.41556
+large_5w,CNN-SSC one-step (N=500),0,87.616
+large_5w,CNN-SSC one-step (N=500),1,154.6438
+large_5w,CNN-SSC one-step (N=500),2,227.472
+large_5w,CNN-SSC one-step (N=500),3,264.4332
+large_5w,CNN-SSC one-step (N=500),4,221.4096
+large_5w,CNN-SSC one-step (N=500),5,183.535
+large_5w,CNN-SSC one-step (N=500),6,172.51160000000002
+large_5w,CNN-SSC one-step (N=500),7,216.7814
+large_5w,CNN-SSC one-step (N=500),8,291.62059999999997
+large_5w,CNN-SSC one-step (N=500),9,330.06003999999996
+large_5w,CNN-SSC one-step (N=500),10,283.79912
+large_5w,CNN-SSC one-step (N=500),11,243.31296
+large_5w,CNN-MPC H=4 (N=200),0,86.91380000000001
+large_5w,CNN-MPC H=4 (N=200),1,151.3436
+large_5w,CNN-MPC H=4 (N=200),2,224.46868
+large_5w,CNN-MPC H=4 (N=200),3,258.42196
+large_5w,CNN-MPC H=4 (N=200),4,208.48884
+large_5w,CNN-MPC H=4 (N=200),5,159.47052
+large_5w,CNN-MPC H=4 (N=200),6,148.963
+large_5w,CNN-MPC H=4 (N=200),7,205.82912
+large_5w,CNN-MPC H=4 (N=200),8,278.79452000000003
+large_5w,CNN-MPC H=4 (N=200),9,312.6516
+large_5w,CNN-MPC H=4 (N=200),10,254.68772
+large_5w,CNN-MPC H=4 (N=200),11,216.82184
+large_5w,CNN-MPC H=4 (N=500),0,90.15259999999999
+large_5w,CNN-MPC H=4 (N=500),1,152.5872
+large_5w,CNN-MPC H=4 (N=500),2,225.111
+large_5w,CNN-MPC H=4 (N=500),3,259.627
+large_5w,CNN-MPC H=4 (N=500),4,208.35420000000002
+large_5w,CNN-MPC H=4 (N=500),5,163.9288
+large_5w,CNN-MPC H=4 (N=500),6,154.575
+large_5w,CNN-MPC H=4 (N=500),7,207.17579999999998
+large_5w,CNN-MPC H=4 (N=500),8,279.7234
+large_5w,CNN-MPC H=4 (N=500),9,313.879
+large_5w,CNN-MPC H=4 (N=500),10,256.58556
+large_5w,CNN-MPC H=4 (N=500),11,221.5204
+large_10w,Random,0,254.53172
+large_10w,Random,1,539.9698000000001
+large_10w,Random,2,843.46968
+large_10w,Random,3,1044.42488
+large_10w,Random,4,1054.5036
+large_10w,Random,5,1062.56748
+large_10w,Random,6,1173.01204
+large_10w,Random,7,1469.59496
+large_10w,Random,8,1775.8944
+large_10w,Random,9,1977.06368
+large_10w,Random,10,1980.5892
+large_10w,Random,11,1992.73036
+large_10w,Static sQ (fixed),0,134.896
+large_10w,Static sQ (fixed),1,290.63
+large_10w,Static sQ (fixed),2,467.67
+large_10w,Static sQ (fixed),3,546.902
+large_10w,Static sQ (fixed),4,448.308
+large_10w,Static sQ (fixed),5,352.7362
+large_10w,Static sQ (fixed),6,329.593
+large_10w,Static sQ (fixed),7,465.6338
+large_10w,Static sQ (fixed),8,642.8734000000001
+large_10w,Static sQ (fixed),9,721.506
+large_10w,Static sQ (fixed),10,620.414
+large_10w,Static sQ (fixed),11,525.987
+large_10w,Tuned sQ (DE),0,134.896
+large_10w,Tuned sQ (DE),1,293.3588
+large_10w,Tuned sQ (DE),2,467.80940000000004
+large_10w,Tuned sQ (DE),3,546.212
+large_10w,Tuned sQ (DE),4,440.4538
+large_10w,Tuned sQ (DE),5,339.6772
+large_10w,Tuned sQ (DE),6,316.106
+large_10w,Tuned sQ (DE),7,466.36760000000004
+large_10w,Tuned sQ (DE),8,643.222
+large_10w,Tuned sQ (DE),9,721.062
+large_10w,Tuned sQ (DE),10,614.1688
+large_10w,Tuned sQ (DE),11,513.3222000000001
+large_10w,"Base-stock (s,S)",0,134.896
+large_10w,"Base-stock (s,S)",1,290.59103999999996
+large_10w,"Base-stock (s,S)",2,467.79756
+large_10w,"Base-stock (s,S)",3,545.43
+large_10w,"Base-stock (s,S)",4,428.712
+large_10w,"Base-stock (s,S)",5,314.81860000000006
+large_10w,"Base-stock (s,S)",6,296.45844
+large_10w,"Base-stock (s,S)",7,465.18372000000005
+large_10w,"Base-stock (s,S)",8,643.98412
+large_10w,"Base-stock (s,S)",9,721.39
+large_10w,"Base-stock (s,S)",10,602.082
+large_10w,"Base-stock (s,S)",11,489.5396
+large_10w,DataDrivenSQ,0,134.896
+large_10w,DataDrivenSQ,1,290.63
+large_10w,DataDrivenSQ,2,467.67
+large_10w,DataDrivenSQ,3,546.902
+large_10w,DataDrivenSQ,4,448.308
+large_10w,DataDrivenSQ,5,352.7362
+large_10w,DataDrivenSQ,6,338.7046
+large_10w,DataDrivenSQ,7,470.137
+large_10w,DataDrivenSQ,8,642.916
+large_10w,DataDrivenSQ,9,722.518
+large_10w,DataDrivenSQ,10,625.658
+large_10w,DataDrivenSQ,11,532.047
+large_10w,Seasonal heuristic,0,160.87
+large_10w,Seasonal heuristic,1,295.08
+large_10w,Seasonal heuristic,2,599.92
+large_10w,Seasonal heuristic,3,906.78
+large_10w,Seasonal heuristic,4,1043.94
+large_10w,Seasonal heuristic,5,992.1
+large_10w,Seasonal heuristic,6,1033.79
+large_10w,Seasonal heuristic,7,1163.8
+large_10w,Seasonal heuristic,8,1475.12
+large_10w,Seasonal heuristic,9,1781.66
+large_10w,Seasonal heuristic,10,1916.46
+large_10w,Seasonal heuristic,11,1871.14
+large_10w,PPO production,0,244.934
+large_10w,PPO production,1,340.766
+large_10w,PPO production,2,539.228
+large_10w,PPO production,3,631.8
+large_10w,PPO production,4,606.484
+large_10w,PPO production,5,514.978
+large_10w,PPO production,6,453.326
+large_10w,PPO production,7,543.9036799999999
+large_10w,PPO production,8,710.69
+large_10w,PPO production,9,816.006
+large_10w,PPO production,10,780.74
+large_10w,PPO production,11,690.648
+large_10w,DRLBD,0,143.58579999999998
+large_10w,DRLBD,1,326.092
+large_10w,DRLBD,2,508.22324
+large_10w,DRLBD,3,586.37
+large_10w,DRLBD,4,469.33
+large_10w,DRLBD,5,345.082
+large_10w,DRLBD,6,330.80668
+large_10w,DRLBD,7,510.68372
+large_10w,DRLBD,8,692.763
+large_10w,DRLBD,9,770.45
+large_10w,DRLBD,10,651.05
+large_10w,DRLBD,11,532.6782
+large_10w,CNN-SSC one-step (N=200),0,198.20528
+large_10w,CNN-SSC one-step (N=200),1,359.96812
+large_10w,CNN-SSC one-step (N=200),2,527.9121600000001
+large_10w,CNN-SSC one-step (N=200),3,612.27812
+large_10w,CNN-SSC one-step (N=200),4,533.62532
+large_10w,CNN-SSC one-step (N=200),5,470.50468
+large_10w,CNN-SSC one-step (N=200),6,478.59632
+large_10w,CNN-SSC one-step (N=200),7,618.6598399999999
+large_10w,CNN-SSC one-step (N=200),8,799.30788
+large_10w,CNN-SSC one-step (N=200),9,904.1986800000001
+large_10w,CNN-SSC one-step (N=200),10,842.28688
+large_10w,CNN-SSC one-step (N=200),11,783.7336
+large_10w,CNN-SSC one-step (N=500),0,198.88188
+large_10w,CNN-SSC one-step (N=500),1,359.39328
+large_10w,CNN-SSC one-step (N=500),2,528.96736
+large_10w,CNN-SSC one-step (N=500),3,614.82484
+large_10w,CNN-SSC one-step (N=500),4,538.63004
+large_10w,CNN-SSC one-step (N=500),5,469.83724
+large_10w,CNN-SSC one-step (N=500),6,477.40792
+large_10w,CNN-SSC one-step (N=500),7,612.66332
+large_10w,CNN-SSC one-step (N=500),8,788.74112
+large_10w,CNN-SSC one-step (N=500),9,889.01348
+large_10w,CNN-SSC one-step (N=500),10,824.71188
+large_10w,CNN-SSC one-step (N=500),11,767.17376
+large_10w,CNN-MPC H=3 (N=200),0,191.99028
+large_10w,CNN-MPC H=3 (N=200),1,350.14792
+large_10w,CNN-MPC H=3 (N=200),2,520.72536
+large_10w,CNN-MPC H=3 (N=200),3,608.44024
+large_10w,CNN-MPC H=3 (N=200),4,524.9865599999999
+large_10w,CNN-MPC H=3 (N=200),5,456.47571999999997
+large_10w,CNN-MPC H=3 (N=200),6,467.01759999999996
+large_10w,CNN-MPC H=3 (N=200),7,616.74104
+large_10w,CNN-MPC H=3 (N=200),8,795.48716
+large_10w,CNN-MPC H=3 (N=200),9,887.09812
+large_10w,CNN-MPC H=3 (N=200),10,800.65248
+large_10w,CNN-MPC H=3 (N=200),11,742.9805200000001
+large_10w,CNN-MPC H=3 (N=500),0,196.10392000000002
+large_10w,CNN-MPC H=3 (N=500),1,351.95464000000004
+large_10w,CNN-MPC H=3 (N=500),2,516.5660399999999
+large_10w,CNN-MPC H=3 (N=500),3,599.6278000000001
+large_10w,CNN-MPC H=3 (N=500),4,511.83144
+large_10w,CNN-MPC H=3 (N=500),5,436.30316
+large_10w,CNN-MPC H=3 (N=500),6,446.23732
+large_10w,CNN-MPC H=3 (N=500),7,587.43116
+large_10w,CNN-MPC H=3 (N=500),8,760.20596
+large_10w,CNN-MPC H=3 (N=500),9,847.4292399999999
+large_10w,CNN-MPC H=3 (N=500),10,759.34224
+large_10w,CNN-MPC H=3 (N=500),11,698.89244
+long_horizon_24,Random,0,118.19424000000001
+long_horizon_24,Random,1,264.08546
+long_horizon_24,Random,2,465.54018
+long_horizon_24,Random,3,605.6531
+long_horizon_24,Random,4,675.7081
+long_horizon_24,Random,5,663.9246400000001
+long_horizon_24,Random,6,618.92478
+long_horizon_24,Random,7,606.31134
+long_horizon_24,Random,8,660.32552
+long_horizon_24,Random,9,798.70938
+long_horizon_24,Random,10,997.98856
+long_horizon_24,Random,11,1133.44208
+long_horizon_24,Random,12,1217.27342
+long_horizon_24,Random,13,1206.76734
+long_horizon_24,Random,14,1169.6502
+long_horizon_24,Random,15,1160.54806
+long_horizon_24,Random,16,1210.3631799999998
+long_horizon_24,Random,17,1349.4892399999999
+long_horizon_24,Random,18,1548.06156
+long_horizon_24,Random,19,1683.17782
+long_horizon_24,Random,20,1760.3356999999999
+long_horizon_24,Random,21,1746.92022
+long_horizon_24,Random,22,1705.58662
+long_horizon_24,Random,23,1689.82218
+long_horizon_24,Static sQ (fixed),0,34.058
+long_horizon_24,Static sQ (fixed),1,59.279399999999995
+long_horizon_24,Static sQ (fixed),2,158.166
+long_horizon_24,Static sQ (fixed),3,201.85
+long_horizon_24,Static sQ (fixed),4,185.8148
+long_horizon_24,Static sQ (fixed),5,91.75559999999999
+long_horizon_24,Static sQ (fixed),6,42.63686
+long_horizon_24,Static sQ (fixed),7,33.74632
+long_horizon_24,Static sQ (fixed),8,26.677400000000002
+long_horizon_24,Static sQ (fixed),9,52.90597999999999
+long_horizon_24,Static sQ (fixed),10,106.42304
+long_horizon_24,Static sQ (fixed),11,141.36502
+long_horizon_24,Static sQ (fixed),12,128.4162
+long_horizon_24,Static sQ (fixed),13,61.399
+long_horizon_24,Static sQ (fixed),14,41.26732
+long_horizon_24,Static sQ (fixed),15,28.8582
+long_horizon_24,Static sQ (fixed),16,26.121380000000002
+long_horizon_24,Static sQ (fixed),17,53.9741
+long_horizon_24,Static sQ (fixed),18,110.30942
+long_horizon_24,Static sQ (fixed),19,143.51373999999998
+long_horizon_24,Static sQ (fixed),20,130.485
+long_horizon_24,Static sQ (fixed),21,60.735
+long_horizon_24,Static sQ (fixed),22,40.68384
+long_horizon_24,Static sQ (fixed),23,29.381880000000002
+long_horizon_24,Tuned sQ (DE),0,34.058
+long_horizon_24,Tuned sQ (DE),1,59.279399999999995
+long_horizon_24,Tuned sQ (DE),2,158.166
+long_horizon_24,Tuned sQ (DE),3,201.85
+long_horizon_24,Tuned sQ (DE),4,185.8148
+long_horizon_24,Tuned sQ (DE),5,91.75559999999999
+long_horizon_24,Tuned sQ (DE),6,42.99618
+long_horizon_24,Tuned sQ (DE),7,41.42282
+long_horizon_24,Tuned sQ (DE),8,34.353660000000005
+long_horizon_24,Tuned sQ (DE),9,27.86628
+long_horizon_24,Tuned sQ (DE),10,73.37606
+long_horizon_24,Tuned sQ (DE),11,100.59524
+long_horizon_24,Tuned sQ (DE),12,89.38659999999999
+long_horizon_24,Tuned sQ (DE),13,44.1872
+long_horizon_24,Tuned sQ (DE),14,44.14284
+long_horizon_24,Tuned sQ (DE),15,39.4816
+long_horizon_24,Tuned sQ (DE),16,30.19382
+long_horizon_24,Tuned sQ (DE),17,24.66438
+long_horizon_24,Tuned sQ (DE),18,75.4708
+long_horizon_24,Tuned sQ (DE),19,101.71618
+long_horizon_24,Tuned sQ (DE),20,90.38239999999999
+long_horizon_24,Tuned sQ (DE),21,42.656400000000005
+long_horizon_24,Tuned sQ (DE),22,44.34392
+long_horizon_24,Tuned sQ (DE),23,39.965360000000004
+long_horizon_24,"Base-stock (s,S)",0,34.058
+long_horizon_24,"Base-stock (s,S)",1,59.279399999999995
+long_horizon_24,"Base-stock (s,S)",2,158.166
+long_horizon_24,"Base-stock (s,S)",3,201.85
+long_horizon_24,"Base-stock (s,S)",4,185.8148
+long_horizon_24,"Base-stock (s,S)",5,91.75559999999999
+long_horizon_24,"Base-stock (s,S)",6,42.99618
+long_horizon_24,"Base-stock (s,S)",7,40.51802
+long_horizon_24,"Base-stock (s,S)",8,27.02698
+long_horizon_24,"Base-stock (s,S)",9,30.152739999999998
+long_horizon_24,"Base-stock (s,S)",10,77.50528
+long_horizon_24,"Base-stock (s,S)",11,100.88923999999999
+long_horizon_24,"Base-stock (s,S)",12,89.56259999999999
+long_horizon_24,"Base-stock (s,S)",13,44.184
+long_horizon_24,"Base-stock (s,S)",14,44.05092
+long_horizon_24,"Base-stock (s,S)",15,32.63062
+long_horizon_24,"Base-stock (s,S)",16,23.38032
+long_horizon_24,"Base-stock (s,S)",17,30.54546
+long_horizon_24,"Base-stock (s,S)",18,79.87798
+long_horizon_24,"Base-stock (s,S)",19,101.86676
+long_horizon_24,"Base-stock (s,S)",20,90.5424
+long_horizon_24,"Base-stock (s,S)",21,42.682
+long_horizon_24,"Base-stock (s,S)",22,44.22608
+long_horizon_24,"Base-stock (s,S)",23,33.0665
+long_horizon_24,DataDrivenSQ,0,34.058
+long_horizon_24,DataDrivenSQ,1,59.279399999999995
+long_horizon_24,DataDrivenSQ,2,158.166
+long_horizon_24,DataDrivenSQ,3,201.85
+long_horizon_24,DataDrivenSQ,4,185.8148
+long_horizon_24,DataDrivenSQ,5,91.75559999999999
+long_horizon_24,DataDrivenSQ,6,40.54638
+long_horizon_24,DataDrivenSQ,7,30.541619999999998
+long_horizon_24,DataDrivenSQ,8,31.1618
+long_horizon_24,DataDrivenSQ,9,35.524680000000004
+long_horizon_24,DataDrivenSQ,10,81.45514
+long_horizon_24,DataDrivenSQ,11,108.75316000000001
+long_horizon_24,DataDrivenSQ,12,97.2284
+long_horizon_24,DataDrivenSQ,13,46.6992
+long_horizon_24,DataDrivenSQ,14,30.69762
+long_horizon_24,DataDrivenSQ,15,26.70262
+long_horizon_24,DataDrivenSQ,16,30.3581
+long_horizon_24,DataDrivenSQ,17,36.3533
+long_horizon_24,DataDrivenSQ,18,84.43730000000001
+long_horizon_24,DataDrivenSQ,19,111.42268
+long_horizon_24,DataDrivenSQ,20,99.424
+long_horizon_24,DataDrivenSQ,21,45.264379999999996
+long_horizon_24,DataDrivenSQ,22,30.677359999999997
+long_horizon_24,DataDrivenSQ,23,27.67398
+long_horizon_24,Seasonal heuristic,0,34.058
+long_horizon_24,Seasonal heuristic,1,60.5892
+long_horizon_24,Seasonal heuristic,2,158.13
+long_horizon_24,Seasonal heuristic,3,280.285
+long_horizon_24,Seasonal heuristic,4,434.8
+long_horizon_24,Seasonal heuristic,5,506.6
+long_horizon_24,Seasonal heuristic,6,497.18
+long_horizon_24,Seasonal heuristic,7,434.705
+long_horizon_24,Seasonal heuristic,8,394.69
+long_horizon_24,Seasonal heuristic,9,438.21
+long_horizon_24,Seasonal heuristic,10,541.33
+long_horizon_24,Seasonal heuristic,11,665.685
+long_horizon_24,Seasonal heuristic,12,821.96
+long_horizon_24,Seasonal heuristic,13,896.12
+long_horizon_24,Seasonal heuristic,14,889.06
+long_horizon_24,Seasonal heuristic,15,827.505
+long_horizon_24,Seasonal heuristic,16,787.17
+long_horizon_24,Seasonal heuristic,17,832.45
+long_horizon_24,Seasonal heuristic,18,937.65
+long_horizon_24,Seasonal heuristic,19,1060.725
+long_horizon_24,Seasonal heuristic,20,1216.56
+long_horizon_24,Seasonal heuristic,21,1288.48
+long_horizon_24,Seasonal heuristic,22,1280.78
+long_horizon_24,Seasonal heuristic,23,1215.665
+long_horizon_24,PPO production,0,66.2128
+long_horizon_24,PPO production,1,69.9324
+long_horizon_24,PPO production,2,158.9334
+long_horizon_24,PPO production,3,205.1088
+long_horizon_24,PPO production,4,198.75039999999998
+long_horizon_24,PPO production,5,149.13279999999997
+long_horizon_24,PPO production,6,92.43452
+long_horizon_24,PPO production,7,55.58044
+long_horizon_24,PPO production,8,41.119519999999994
+long_horizon_24,PPO production,9,39.84506
+long_horizon_24,PPO production,10,83.21668
+long_horizon_24,PPO production,11,110.79152
+long_horizon_24,PPO production,12,115.33239999999999
+long_horizon_24,PPO production,13,76.03396
+long_horizon_24,PPO production,14,53.56192
+long_horizon_24,PPO production,15,42.86666
+long_horizon_24,PPO production,16,35.344199999999994
+long_horizon_24,PPO production,17,35.09142
+long_horizon_24,PPO production,18,80.36112
+long_horizon_24,PPO production,19,105.60736
+long_horizon_24,PPO production,20,109.19359999999999
+long_horizon_24,PPO production,21,68.01494
+long_horizon_24,PPO production,22,47.42732
+long_horizon_24,PPO production,23,42.11994
+long_horizon_24,DRLBD,0,35.16308
+long_horizon_24,DRLBD,1,59.17403999999999
+long_horizon_24,DRLBD,2,158.13
+long_horizon_24,DRLBD,3,201.85
+long_horizon_24,DRLBD,4,185.788
+long_horizon_24,DRLBD,5,85.08256
+long_horizon_24,DRLBD,6,33.05818
+long_horizon_24,DRLBD,7,32.4122
+long_horizon_24,DRLBD,8,33.59532
+long_horizon_24,DRLBD,9,38.24097999999999
+long_horizon_24,DRLBD,10,88.21224000000001
+long_horizon_24,DRLBD,11,122.94842
+long_horizon_24,DRLBD,12,109.1776
+long_horizon_24,DRLBD,13,45.692879999999995
+long_horizon_24,DRLBD,14,31.92614
+long_horizon_24,DRLBD,15,32.55304
+long_horizon_24,DRLBD,16,33.666
+long_horizon_24,DRLBD,17,38.71096
+long_horizon_24,DRLBD,18,92.19842
+long_horizon_24,DRLBD,19,126.53328
+long_horizon_24,DRLBD,20,112.83
+long_horizon_24,DRLBD,21,44.110099999999996
+long_horizon_24,DRLBD,22,31.05826
+long_horizon_24,DRLBD,23,31.51082
+long_horizon_24,CNN-SSC one-step (N=200),0,52.9522
+long_horizon_24,CNN-SSC one-step (N=200),1,66.19876
+long_horizon_24,CNN-SSC one-step (N=200),2,158.86808
+long_horizon_24,CNN-SSC one-step (N=200),3,202.38879999999997
+long_horizon_24,CNN-SSC one-step (N=200),4,188.423
+long_horizon_24,CNN-SSC one-step (N=200),5,105.91237999999998
+long_horizon_24,CNN-SSC one-step (N=200),6,51.77442
+long_horizon_24,CNN-SSC one-step (N=200),7,42.1462
+long_horizon_24,CNN-SSC one-step (N=200),8,35.13942
+long_horizon_24,CNN-SSC one-step (N=200),9,34.22243999999999
+long_horizon_24,CNN-SSC one-step (N=200),10,77.58166
+long_horizon_24,CNN-SSC one-step (N=200),11,102.06942
+long_horizon_24,CNN-SSC one-step (N=200),12,102.51198
+long_horizon_24,CNN-SSC one-step (N=200),13,73.7607
+long_horizon_24,CNN-SSC one-step (N=200),14,47.80488
+long_horizon_24,CNN-SSC one-step (N=200),15,41.828120000000006
+long_horizon_24,CNN-SSC one-step (N=200),16,34.90356
+long_horizon_24,CNN-SSC one-step (N=200),17,34.73532
+long_horizon_24,CNN-SSC one-step (N=200),18,79.9588
+long_horizon_24,CNN-SSC one-step (N=200),19,104.42497999999999
+long_horizon_24,CNN-SSC one-step (N=200),20,105.71838
+long_horizon_24,CNN-SSC one-step (N=200),21,61.051019999999994
+long_horizon_24,CNN-SSC one-step (N=200),22,44.820879999999995
+long_horizon_24,CNN-SSC one-step (N=200),23,41.75444
+long_horizon_24,CNN-SSC one-step (N=500),0,54.1646
+long_horizon_24,CNN-SSC one-step (N=500),1,66.77486
+long_horizon_24,CNN-SSC one-step (N=500),2,159.03838000000002
+long_horizon_24,CNN-SSC one-step (N=500),3,202.4516
+long_horizon_24,CNN-SSC one-step (N=500),4,188.91
+long_horizon_24,CNN-SSC one-step (N=500),5,106.72798
+long_horizon_24,CNN-SSC one-step (N=500),6,53.728939999999994
+long_horizon_24,CNN-SSC one-step (N=500),7,42.07146
+long_horizon_24,CNN-SSC one-step (N=500),8,35.095980000000004
+long_horizon_24,CNN-SSC one-step (N=500),9,34.24122
+long_horizon_24,CNN-SSC one-step (N=500),10,77.61523999999999
+long_horizon_24,CNN-SSC one-step (N=500),11,102.01382
+long_horizon_24,CNN-SSC one-step (N=500),12,102.19839999999999
+long_horizon_24,CNN-SSC one-step (N=500),13,74.73114
+long_horizon_24,CNN-SSC one-step (N=500),14,48.29806
+long_horizon_24,CNN-SSC one-step (N=500),15,41.66146
+long_horizon_24,CNN-SSC one-step (N=500),16,34.88422
+long_horizon_24,CNN-SSC one-step (N=500),17,34.68936
+long_horizon_24,CNN-SSC one-step (N=500),18,79.99552
+long_horizon_24,CNN-SSC one-step (N=500),19,103.58998
+long_horizon_24,CNN-SSC one-step (N=500),20,104.667
+long_horizon_24,CNN-SSC one-step (N=500),21,60.72416
+long_horizon_24,CNN-SSC one-step (N=500),22,43.927839999999996
+long_horizon_24,CNN-SSC one-step (N=500),23,41.79846
+long_horizon_24,CNN-MPC H=1 (N=200),0,48.663599999999995
+long_horizon_24,CNN-MPC H=1 (N=200),1,66.58576
+long_horizon_24,CNN-MPC H=1 (N=200),2,159.02867999999998
+long_horizon_24,CNN-MPC H=1 (N=200),3,202.5144
+long_horizon_24,CNN-MPC H=1 (N=200),4,189.633
+long_horizon_24,CNN-MPC H=1 (N=200),5,108.3634
+long_horizon_24,CNN-MPC H=1 (N=200),6,52.273559999999996
+long_horizon_24,CNN-MPC H=1 (N=200),7,42.04561999999999
+long_horizon_24,CNN-MPC H=1 (N=200),8,35.0049
+long_horizon_24,CNN-MPC H=1 (N=200),9,34.160940000000004
+long_horizon_24,CNN-MPC H=1 (N=200),10,77.49602
+long_horizon_24,CNN-MPC H=1 (N=200),11,101.9217
+long_horizon_24,CNN-MPC H=1 (N=200),12,101.8072
+long_horizon_24,CNN-MPC H=1 (N=200),13,73.3652
+long_horizon_24,CNN-MPC H=1 (N=200),14,47.50926
+long_horizon_24,CNN-MPC H=1 (N=200),15,41.48088
+long_horizon_24,CNN-MPC H=1 (N=200),16,34.888040000000004
+long_horizon_24,CNN-MPC H=1 (N=200),17,34.68408
+long_horizon_24,CNN-MPC H=1 (N=200),18,79.9188
+long_horizon_24,CNN-MPC H=1 (N=200),19,103.18158
+long_horizon_24,CNN-MPC H=1 (N=200),20,103.89538
+long_horizon_24,CNN-MPC H=1 (N=200),21,59.5213
+long_horizon_24,CNN-MPC H=1 (N=200),22,44.874559999999995
+long_horizon_24,CNN-MPC H=1 (N=200),23,41.7052
+long_horizon_24,CNN-MPC H=1 (N=500),0,49.4218
+long_horizon_24,CNN-MPC H=1 (N=500),1,66.12012
+long_horizon_24,CNN-MPC H=1 (N=500),2,159.17596
+long_horizon_24,CNN-MPC H=1 (N=500),3,202.55919999999998
+long_horizon_24,CNN-MPC H=1 (N=500),4,188.8174
+long_horizon_24,CNN-MPC H=1 (N=500),5,106.7208
+long_horizon_24,CNN-MPC H=1 (N=500),6,53.36578
+long_horizon_24,CNN-MPC H=1 (N=500),7,42.37618
+long_horizon_24,CNN-MPC H=1 (N=500),8,35.30386
+long_horizon_24,CNN-MPC H=1 (N=500),9,34.43716
+long_horizon_24,CNN-MPC H=1 (N=500),10,77.69847999999999
+long_horizon_24,CNN-MPC H=1 (N=500),11,102.23228
+long_horizon_24,CNN-MPC H=1 (N=500),12,103.2384
+long_horizon_24,CNN-MPC H=1 (N=500),13,75.66516
+long_horizon_24,CNN-MPC H=1 (N=500),14,47.74961999999999
+long_horizon_24,CNN-MPC H=1 (N=500),15,41.61774
+long_horizon_24,CNN-MPC H=1 (N=500),16,34.88586
+long_horizon_24,CNN-MPC H=1 (N=500),17,34.68404
+long_horizon_24,CNN-MPC H=1 (N=500),18,79.9188
+long_horizon_24,CNN-MPC H=1 (N=500),19,103.10097999999999
+long_horizon_24,CNN-MPC H=1 (N=500),20,103.55059999999999
+long_horizon_24,CNN-MPC H=1 (N=500),21,59.53778
+long_horizon_24,CNN-MPC H=1 (N=500),22,44.721759999999996
+long_horizon_24,CNN-MPC H=1 (N=500),23,41.7526
+high_backorder,Random,0,221.1816
+high_backorder,Random,1,517.96644
+high_backorder,Random,2,811.4348
+high_backorder,Random,3,953.90384
+high_backorder,Random,4,858.8407199999999
+high_backorder,Random,5,774.7040400000001
+high_backorder,Random,6,837.9561600000001
+high_backorder,Random,7,1120.6151599999998
+high_backorder,Random,8,1404.5121199999999
+high_backorder,Random,9,1544.0723600000001
+high_backorder,Random,10,1473.77876
+high_backorder,Random,11,1371.85224
+high_backorder,Static sQ (fixed),0,46.3604
+high_backorder,Static sQ (fixed),1,100.6612
+high_backorder,Static sQ (fixed),2,171.56920000000002
+high_backorder,Static sQ (fixed),3,139.02360000000002
+high_backorder,Static sQ (fixed),4,54.18224
+high_backorder,Static sQ (fixed),5,29.11876
+high_backorder,Static sQ (fixed),6,25.75316
+high_backorder,Static sQ (fixed),7,108.50448
+high_backorder,Static sQ (fixed),8,149.90832
+high_backorder,Static sQ (fixed),9,116.76440000000001
+high_backorder,Static sQ (fixed),10,46.36904
+high_backorder,Static sQ (fixed),11,25.36392
+high_backorder,Tuned sQ (DE),0,46.3604
+high_backorder,Tuned sQ (DE),1,95.7464
+high_backorder,Tuned sQ (DE),2,166.91279999999998
+high_backorder,Tuned sQ (DE),3,134.78220000000002
+high_backorder,Tuned sQ (DE),4,53.0904
+high_backorder,Tuned sQ (DE),5,37.4704
+high_backorder,Tuned sQ (DE),6,22.900760000000002
+high_backorder,Tuned sQ (DE),7,34.24448
+high_backorder,Tuned sQ (DE),8,41.72968
+high_backorder,Tuned sQ (DE),9,39.42772
+high_backorder,Tuned sQ (DE),10,38.12372
+high_backorder,Tuned sQ (DE),11,28.10048
+high_backorder,"Base-stock (s,S)",0,46.3604
+high_backorder,"Base-stock (s,S)",1,95.7464
+high_backorder,"Base-stock (s,S)",2,166.91279999999998
+high_backorder,"Base-stock (s,S)",3,134.78220000000002
+high_backorder,"Base-stock (s,S)",4,53.0904
+high_backorder,"Base-stock (s,S)",5,37.3108
+high_backorder,"Base-stock (s,S)",6,22.15496
+high_backorder,"Base-stock (s,S)",7,30.16048
+high_backorder,"Base-stock (s,S)",8,41.64432
+high_backorder,"Base-stock (s,S)",9,38.48448
+high_backorder,"Base-stock (s,S)",10,38.05796
+high_backorder,"Base-stock (s,S)",11,26.982200000000002
+high_backorder,DataDrivenSQ,0,46.3604
+high_backorder,DataDrivenSQ,1,95.7464
+high_backorder,DataDrivenSQ,2,166.91279999999998
+high_backorder,DataDrivenSQ,3,134.78220000000002
+high_backorder,DataDrivenSQ,4,51.83812
+high_backorder,DataDrivenSQ,5,25.94796
+high_backorder,DataDrivenSQ,6,29.02656
+high_backorder,DataDrivenSQ,7,38.27476
+high_backorder,DataDrivenSQ,8,49.24552
+high_backorder,DataDrivenSQ,9,45.37072
+high_backorder,DataDrivenSQ,10,26.868560000000002
+high_backorder,DataDrivenSQ,11,23.44464
+high_backorder,Seasonal heuristic,0,46.3604
+high_backorder,Seasonal heuristic,1,147.9424
+high_backorder,Seasonal heuristic,2,515.57
+high_backorder,Seasonal heuristic,3,824.8
+high_backorder,Seasonal heuristic,4,849.22
+high_backorder,Seasonal heuristic,5,658.03
+high_backorder,Seasonal heuristic,6,535.3191999999999
+high_backorder,Seasonal heuristic,7,705.28
+high_backorder,Seasonal heuristic,8,1083.97
+high_backorder,Seasonal heuristic,9,1397.4
+high_backorder,Seasonal heuristic,10,1430.72
+high_backorder,Seasonal heuristic,11,1236.43
+high_backorder,PPO production,0,137.3584
+high_backorder,PPO production,1,128.3976
+high_backorder,PPO production,2,189.8112
+high_backorder,PPO production,3,166.76
+high_backorder,PPO production,4,74.59039999999999
+high_backorder,PPO production,5,41.95032
+high_backorder,PPO production,6,31.59748
+high_backorder,PPO production,7,34.323080000000004
+high_backorder,PPO production,8,41.6768
+high_backorder,PPO production,9,48.18612
+high_backorder,PPO production,10,39.30028
+high_backorder,PPO production,11,34.93372
+high_backorder,DRLBD,0,50.006800000000005
+high_backorder,DRLBD,1,93.3118
+high_backorder,DRLBD,2,163.5326
+high_backorder,DRLBD,3,121.62711999999999
+high_backorder,DRLBD,4,39.806
+high_backorder,DRLBD,5,32.209
+high_backorder,DRLBD,6,32.4504
+high_backorder,DRLBD,7,40.686800000000005
+high_backorder,DRLBD,8,52.04208
+high_backorder,DRLBD,9,45.56684
+high_backorder,DRLBD,10,34.86192
+high_backorder,DRLBD,11,31.13468
+high_backorder,CNN-SSC one-step (N=200),0,49.1074
+high_backorder,CNN-SSC one-step (N=200),1,106.9782
+high_backorder,CNN-SSC one-step (N=200),2,181.4268
+high_backorder,CNN-SSC one-step (N=200),3,160.0574
+high_backorder,CNN-SSC one-step (N=200),4,63.6952
+high_backorder,CNN-SSC one-step (N=200),5,38.36684
+high_backorder,CNN-SSC one-step (N=200),6,30.686760000000003
+high_backorder,CNN-SSC one-step (N=200),7,34.0892
+high_backorder,CNN-SSC one-step (N=200),8,42.32896
+high_backorder,CNN-SSC one-step (N=200),9,45.27792
+high_backorder,CNN-SSC one-step (N=200),10,39.959160000000004
+high_backorder,CNN-SSC one-step (N=200),11,34.88496
+high_backorder,CNN-SSC one-step (N=500),0,50.627199999999995
+high_backorder,CNN-SSC one-step (N=500),1,112.0998
+high_backorder,CNN-SSC one-step (N=500),2,190.2216
+high_backorder,CNN-SSC one-step (N=500),3,172.2022
+high_backorder,CNN-SSC one-step (N=500),4,70.23903999999999
+high_backorder,CNN-SSC one-step (N=500),5,38.8972
+high_backorder,CNN-SSC one-step (N=500),6,30.72172
+high_backorder,CNN-SSC one-step (N=500),7,34.20368
+high_backorder,CNN-SSC one-step (N=500),8,42.012519999999995
+high_backorder,CNN-SSC one-step (N=500),9,43.03451999999999
+high_backorder,CNN-SSC one-step (N=500),10,39.856
+high_backorder,CNN-SSC one-step (N=500),11,35.03136
+high_backorder,CNN-MPC H=3 (N=200),0,56.46112
+high_backorder,CNN-MPC H=3 (N=200),1,101.14580000000001
+high_backorder,CNN-MPC H=3 (N=200),2,176.42072
+high_backorder,CNN-MPC H=3 (N=200),3,155.70432
+high_backorder,CNN-MPC H=3 (N=200),4,56.3286
+high_backorder,CNN-MPC H=3 (N=200),5,37.600480000000005
+high_backorder,CNN-MPC H=3 (N=200),6,29.758200000000002
+high_backorder,CNN-MPC H=3 (N=200),7,40.98172
+high_backorder,CNN-MPC H=3 (N=200),8,53.684239999999996
+high_backorder,CNN-MPC H=3 (N=200),9,49.613
+high_backorder,CNN-MPC H=3 (N=200),10,41.305879999999995
+high_backorder,CNN-MPC H=3 (N=200),11,35.42676
+high_backorder,CNN-MPC H=3 (N=500),0,55.06496
+high_backorder,CNN-MPC H=3 (N=500),1,100.22456
+high_backorder,CNN-MPC H=3 (N=500),2,175.19932
+high_backorder,CNN-MPC H=3 (N=500),3,155.73463999999998
+high_backorder,CNN-MPC H=3 (N=500),4,57.4606
+high_backorder,CNN-MPC H=3 (N=500),5,37.55532
+high_backorder,CNN-MPC H=3 (N=500),6,29.89168
+high_backorder,CNN-MPC H=3 (N=500),7,40.789199999999994
+high_backorder,CNN-MPC H=3 (N=500),8,55.6526
+high_backorder,CNN-MPC H=3 (N=500),9,48.4124
+high_backorder,CNN-MPC H=3 (N=500),10,41.57916
+high_backorder,CNN-MPC H=3 (N=500),11,35.3666

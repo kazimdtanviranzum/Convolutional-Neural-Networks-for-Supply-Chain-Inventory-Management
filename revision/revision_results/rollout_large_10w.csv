@@ -1,0 +1,3 @@
+setting,rollout,N,mean_cost,ci_lo,ci_hi
+large_10w,"default rollout (trigger D, fill head-room)",200,6962.743,6803.655472537414,7121.830527462586
+large_10w,tuned base-stock rollout,200,8459.66808,8246.950868516373,8672.385291483626

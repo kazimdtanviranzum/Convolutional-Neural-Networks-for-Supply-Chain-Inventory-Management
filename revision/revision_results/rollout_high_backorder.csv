@@ -1,0 +1,3 @@
+setting,rollout,N,mean_cost,ci_lo,ci_hi
+high_backorder,"default rollout (trigger D, fill head-room)",200,834.4308399999999,798.4533291285695,870.4083508714302
+high_backorder,tuned base-stock rollout,200,784.71664,750.2334196437358,819.1998603562641

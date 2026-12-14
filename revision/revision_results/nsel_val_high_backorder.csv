@@ -1,0 +1,6 @@
+setting,N,val_cost
+high_backorder,25,845.0350000000001
+high_backorder,50,834.8105
+high_backorder,100,862.3563333333334
+high_backorder,200,847.4750000000001
+high_backorder,500,846.3059999999999
